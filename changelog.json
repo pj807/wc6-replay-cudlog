@@ -1,5 +1,13 @@
 [
   {
+    "v": "1.1.1",
+    "date": "2026-12-20",
+    "title": "Send times in 12-hour ET",
+    "items": [
+      "Message by message shows send times as 9:00 AM ET / 2:00 PM ET (was 09:00 / 14:00)."
+    ]
+  },
+  {
     "v": "1.1",
     "date": "2026-12-20",
     "title": "Dec 20 – 29 sends + out-of-date flags",

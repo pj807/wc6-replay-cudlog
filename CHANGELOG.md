@@ -4,6 +4,10 @@ The version only changes when the page itself changes. Daily data refreshes keep
 New features go up a minor number (1.1, 1.2). Fixes go up a patch number (1.0.1).
 The "What's new" panel on the page reads `changelog.json`, so update both files together.
 
+## v1.1.1 · Send times in 12-hour ET · Dec 20, 2026
+
+- Message by message shows send times as 9:00 AM ET / 2:00 PM ET (was 09:00 / 14:00).
+
 ## v1.1 · Dec 20 – 29 sends + out-of-date flags · Dec 20, 2026
 
 - **Dec 20 – 29 sends added:** workflows 1.7 – 1.12 (Seg 1/2/3 × Email/Text), 10 sends each, read from GHL step by step (wait-until date + time, cross-checked with the step names). Last send found: Dec 29, 7:00 AM ET. Plan: 66 steps in 12 workflows.
