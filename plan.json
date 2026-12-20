@@ -1,5 +1,5 @@
 {
- "read_at_utc": "2026-12-20T12:56:07.971Z",
+ "read_at_utc": "2026-12-20T13:07:08.996Z",
  "folder_id": "38050eff-931e-4dbb-a82a-6931d52d02fa",
  "folder_name": "2.0 - New Campaign",
  "folder_ids": [
@@ -7,11 +7,13 @@
   "11bdb405-8c2f-490b-bbfc-53dbbc533981",
   "202b60ce-c424-4b18-8b66-560b78f72f33",
   "2e800d9b-c36e-4ae6-8dea-2856fdaa5a3d",
+  "43b2307c-25a3-4692-95c0-a4edf7948fc0",
   "43ef54d8-5426-455a-9617-b0bd8d30702e",
   "4596c3d4-f76b-44aa-a731-0e9badf32805",
   "494205d9-a7b4-4e34-9448-6cdf1d6998f8",
   "582dda16-b6cd-4b7e-a654-52c95c04768c",
   "6bb11b51-d872-42fd-8840-b94a73152a89",
+  "7c8bd686-28fc-4ecc-8397-18c94233350e",
   "9151ab55-fd5a-45cf-a01a-375ff5d7b4a0",
   "a4d1d866-173a-475d-a9ce-90c1481795a0",
   "ac1282a2-9175-4b03-901e-bbb3dc19cef4",
@@ -155,12 +157,12 @@
   },
   {
    "id": "e4336638-1183-40dd-8919-afc95b84c75f",
-   "name": "1.7 - WC6 Replay Dec 20-29 - Seg 1 Email",
+   "name": "1.7 - WC6 Replay Dec 20 - Jan 2 - Seg 1 Email",
    "label": "1.7 Email",
    "seg": "s1",
    "ch": "email",
-   "version": 4,
-   "updated_at": "2026-12-20T12:33:31.188Z",
+   "version": 5,
+   "updated_at": "2026-12-20T13:03:03.533Z",
    "status": "draft",
    "steps": [
     {
@@ -252,17 +254,26 @@
      "time": "07:00",
      "on_enroll": false,
      "subject": "It took me four years to make this decision."
+    },
+    {
+     "id": "60f01430-db16-434f-a6b3-06cc8c95ef13",
+     "name": "Email - Jan 2 - Seg 1",
+     "ch": "email",
+     "date": "2027-01-02",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "You've got 48 hours before the world comes calling."
     }
    ]
   },
   {
    "id": "d354e527-7d5e-4f7a-ba98-23416d5e404e",
-   "name": "1.8 - WC6 Replay Dec 20-29 - Seg 1 Text",
+   "name": "1.8 - WC6 Replay Dec 20 - Jan 2 - Seg 1 Text",
    "label": "1.8 Text",
    "seg": "s1",
    "ch": "sms",
-   "version": 4,
-   "updated_at": "2026-12-20T12:33:34.006Z",
+   "version": 5,
+   "updated_at": "2026-12-20T13:03:06.087Z",
    "status": "draft",
    "steps": [
     {
@@ -374,17 +385,28 @@
      "text": "Brother, in 2022 I heard God say, \"Give Warrior back to Me.\" Four years later, we completed the final WarriorCon. What decision are you still negotiating with? ",
      "key": "brother, in 2022 i heard god say, \"give warrior ba",
      "code": "wc-replay1-dec29"
+    },
+    {
+     "id": "f7882292-acd0-4b2b-b437-f27d6657ef88",
+     "name": "SMS - Jan 2 - Seg 1",
+     "ch": "sms",
+     "date": "2027-01-02",
+     "time": "07:00",
+     "on_enroll": false,
+     "text": "Brother, before Monday arrives, carve out 60-90 minutes this weekend to review your PIT, PEAK, PIVOT and first Weekly War of 2027. Your WarriorCon 6 replay is w",
+     "key": "brother, before monday arrives, carve out 60-90 mi",
+     "code": "wc-replay1-jan02"
     }
    ]
   },
   {
    "id": "43ef54d8-5426-455a-9617-b0bd8d30702e",
-   "name": "1.9 - WC6 Replay Dec 20-29 - Seg 2 Email",
+   "name": "1.9 - WC6 Replay Dec 20 - Jan 2 - Seg 2 Email",
    "label": "1.9 Email",
    "seg": "s2",
    "ch": "email",
-   "version": 4,
-   "updated_at": "2026-12-20T12:33:37.770Z",
+   "version": 5,
+   "updated_at": "2026-12-20T13:03:36.155Z",
    "status": "draft",
    "steps": [
     {
@@ -476,17 +498,26 @@
      "time": "07:00",
      "on_enroll": false,
      "subject": "How many times have you Stacked about the same decision?"
+    },
+    {
+     "id": "b17a1819-ab9f-4559-8189-edec9735a090",
+     "name": "Email - Jan 2 - Seg 2",
+     "ch": "email",
+     "date": "2027-01-02",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "What if Monday morning was different this year?"
     }
    ]
   },
   {
    "id": "202b60ce-c424-4b18-8b66-560b78f72f33",
-   "name": "1.10 - WC6 Replay Dec 20-29 - Seg 2 Text",
+   "name": "1.10 - WC6 Replay Dec 20 - Jan 2 - Seg 2 Text",
    "label": "1.10 Text",
    "seg": "s2",
    "ch": "sms",
-   "version": 4,
-   "updated_at": "2026-12-20T12:33:40.610Z",
+   "version": 5,
+   "updated_at": "2026-12-20T13:03:38.564Z",
    "status": "draft",
    "steps": [
     {
@@ -598,17 +629,28 @@
      "text": "Brother, how many times have you Stacked about the same problem? What if you've already discovered the answer and now it's time to make the decision? Watch this",
      "key": "brother, how many times have you stacked about the",
      "code": "wc-replay2-dec29"
+    },
+    {
+     "id": "42d1dc80-257b-495b-9fdc-e5005ae53906",
+     "name": "SMS - Jan 2 - Seg 2",
+     "ch": "sms",
+     "date": "2027-01-02",
+     "time": "07:00",
+     "on_enroll": false,
+     "text": "Brother, imagine opening ONE PIVOT Monday morning with your 12-week game, January targets and Weekly War already established. You've got the technology. You've ",
+     "key": "brother, imagine opening one pivot monday morning ",
+     "code": "wc-replay2-jan02"
     }
    ]
   },
   {
    "id": "494205d9-a7b4-4e34-9448-6cdf1d6998f8",
-   "name": "1.11 - WC6 Replay Dec 20-29 - Seg 3 Email",
+   "name": "1.11 - WC6 Replay Dec 20 - Jan 2 - Seg 3 Email",
    "label": "1.11 Email",
    "seg": "s3",
    "ch": "email",
-   "version": 4,
-   "updated_at": "2026-12-20T12:33:46.233Z",
+   "version": 5,
+   "updated_at": "2026-12-20T13:03:42.609Z",
    "status": "draft",
    "steps": [
     {
@@ -700,17 +742,26 @@
      "time": "07:00",
      "on_enroll": false,
      "subject": "\"Give Warrior back to Me.\""
+    },
+    {
+     "id": "bedb3316-9b78-4432-b519-f95802df1e8f",
+     "name": "Email - Jan 2 - Seg 3",
+     "ch": "email",
+     "date": "2027-01-02",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "You didn't get around to it, did you?"
     }
    ]
   },
   {
    "id": "a4d1d866-173a-475d-a9ce-90c1481795a0",
-   "name": "1.12 - WC6 Replay Dec 20-29 - Seg 3 Text",
+   "name": "1.12 - WC6 Replay Dec 20 - Jan 2 - Seg 3 Text",
    "label": "1.12 Text",
    "seg": "s3",
    "ch": "sms",
-   "version": 4,
-   "updated_at": "2026-12-20T12:33:50.795Z",
+   "version": 5,
+   "updated_at": "2026-12-20T13:03:58.181Z",
    "status": "draft",
    "steps": [
     {
@@ -822,6 +873,17 @@
      "text": "Brother, in 2022 I heard God say, \"Give Warrior back to Me.\" Five words that changed my life. What decision have you been avoiding that could change yours in 20",
      "key": "brother, in 2022 i heard god say, \"give warrior ba",
      "code": "wc-replay3-dec29"
+    },
+    {
+     "id": "0b319781-0b53-47a5-a9f2-ac8c707d6469",
+     "name": "SMS - Jan 2 - Seg 3",
+     "ch": "sms",
+     "date": "2027-01-02",
+     "time": "07:00",
+     "on_enroll": false,
+     "text": "Brother, never got around to mapping your 2027 over the holidays? You've still got the weekend. Before Monday takes over, give yourself a few hours to begin. I'",
+     "key": "brother, never got around to mapping your 2027 ove",
+     "code": "wc-replay3-jan02"
     }
    ]
   }
