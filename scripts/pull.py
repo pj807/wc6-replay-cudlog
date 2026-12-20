@@ -229,17 +229,18 @@ CODE_RX = re.compile(r"wc-replay[a-z0-9-]*", re.I)
 
 
 def sms_step(body):
-    """The plan step a text belongs to: its own replay link code first (if only one step uses it), then its opening words."""
+    """The plan step a text belongs to. Each replay text has its own link code (wc-replayN or wc-replayN-decDD), so the
+    code decides first; a text whose code isn't in the plan is never matched by its words (it's 'not in the plan').
+    Texts with no link (e.g. Dec 25 Seg 1) match only plan steps that have no link, by their opening words, and only
+    if exactly one step fits (two Dec 29 texts open with the same words)."""
     t = norm(body)
     m = CODE_RX.search(t)
-    if m and len(SMS_BY_CODE.get(m.group(0).lower(), [])) == 1:
-        s = SMS_BY_CODE[m.group(0).lower()][0]
-        if t.startswith(s["key"][:25]):
-            return s
-    for s in STEPS:
-        if s["ch"] == "sms" and s.get("key") and t.startswith(s["key"]):
-            return s
-    return None
+    if m:
+        c = SMS_BY_CODE.get(m.group(0).lower().rstrip("-."), [])
+        hits = [s for s in c if t.startswith(s["key"][:12])]
+        return hits[0] if len(hits) == 1 else None
+    hits = [s for s in STEPS if s["ch"] == "sms" and not s.get("code") and s.get("key") and t.startswith(s["key"])]
+    return hits[0] if len(hits) == 1 else None
 
 
 # ---------------------------------------------------------------- texts
@@ -374,19 +375,40 @@ def signups(api, prev_state, today, yday, first_run_of_day):
 
 
 # ---------------------------------------------------------------- plan check
-def check_workflows(api, wfs, email_extra, unplanned_sms, step_rows, now):
-    items = []
+def is_test(name):
+    """TEST workflows send only to PJ/Garrett: left out by ID (config 'excluded') and by name."""
+    return (name or "").strip().upper().startswith(CFG.get("exclude_name_prefix", "TEST").upper())
+
+
+def suggest(name):
+    """Segment and channel a workflow's name points to ('... Seg 2 Text' -> s2, sms). A suggestion for PJ only."""
+    m = re.search(r"\bseg(?:ment)?[ -]?([0-9])\b", name or "", re.I)
+    seg = f"s{m.group(1)}" if m and f"s{m.group(1)}" in SEG else None
+    ch = "sms" if re.search(r"\b(text|sms)\b", name or "", re.I) else "email" if re.search(r"\bemails?\b", name or "", re.I) else None
+    return seg, ch
+
+
+def not_on_dashboard(wfs):
+    """Every workflow that could belong to this campaign (name looks like it OR created on/after the campaign start;
+    published or draft) and isn't in config.json. Never counted until PJ confirms its segment."""
     known = {w["id"] for w in CFG["workflows"]}
     excluded = set(CFG["excluded"])
     rx = re.compile(CFG["watch_name"], re.I)
-    for w in wfs:
-        if w["id"] in known or w["id"] in excluded:
+    out = []
+    for w in sorted(wfs, key=lambda w: w.get("createdAt") or ""):
+        if w["id"] in known or w["id"] in excluded or is_test(w.get("name")):
             continue
-        if (w.get("createdAt") or "") >= CFG["watch_created_since"] and rx.search(w.get("name") or ""):
-            items.append({"kind": "new", "id": w["id"], "name": w["name"], "status": w.get("status"),
-                          "created": w.get("createdAt"),
-                          "text": f"New workflow not labelled yet: {w['name']} ({w.get('status')}, created {et_stamp(ts(w['createdAt']))}). "
-                                  f"Which segment is it — Seg 1, 2, 3 or a new one?"})
+        if not ((w.get("createdAt") or "") >= CFG["watch_created_since"] or rx.search(w.get("name") or "")):
+            continue
+        seg, ch = suggest(w.get("name"))
+        out.append({"id": w["id"], "name": w.get("name") or "", "status": w.get("status") or "?",
+                    "created": w.get("createdAt"), "created_label": et_stamp(ts(w["createdAt"])) if w.get("createdAt") else "?",
+                    "suggested_seg": seg, "suggested_label": SEG[seg]["short"] if seg else None, "suggested_ch": ch})
+    return out
+
+
+def check_workflows(api, wfs, email_extra, unplanned_sms, step_rows, now):
+    items = []
     by_id = {w["id"]: w for w in wfs}
     for pw in PLAN["workflows"]:
         w = by_id.get(pw["id"])
@@ -398,7 +420,7 @@ def check_workflows(api, wfs, email_extra, unplanned_sms, step_rows, now):
         if newer_v or newer_u:
             items.append({"kind": "edited", "id": pw["id"], "name": w["name"],
                           "text": f"{w['name']} was edited on {et_stamp(ts(w['updatedAt']))} after the plan was read (new steps?)"})
-        if w.get("status") != "published":
+        if w.get("status") != "published" and pw.get("status") == "published":
             items.append({"kind": "status", "id": pw["id"], "name": w["name"], "text": f"{w['name']} is now '{w.get('status')}', not published"})
     for wid, n in email_extra.items():
         pw = next(p for p in PLAN["workflows"] if p["id"] == wid)
@@ -408,7 +430,7 @@ def check_workflows(api, wfs, email_extra, unplanned_sms, step_rows, now):
         items.append({"kind": "unplanned_sms", "id": None, "name": code,
                       "count": n, "text": f"Replay texts ({code}) that don't match a planned step are going out (not counted until the plan is re-read)"})
     for r in step_rows:
-        if r["status"] != "sent" and r.get("date") and not r.get("on_enroll") and now > send_at(r["date"], r.get("time")) + timedelta(hours=3):
+        if r["status"] == "scheduled" and r.get("date") and not r.get("on_enroll") and now > send_at(r["date"], r.get("time")) + timedelta(hours=3):
             items.append({"kind": "not_sent", "id": r["wf"], "name": r["wf_label"],
                           "count": r["sent"], "text": f"{r['wf_label']} {'email' if r['ch'] == 'email' else 'text'} planned {day_label(r['date'])}, {clock(r.get('time'))} hasn't gone out (under {CFG['sent_min']} sends 3 hours later)"})
     return items
@@ -481,10 +503,20 @@ def main():
     if stop:
         raise SystemExit(stop)
 
+    wf_status = {w["id"]: w.get("status") for w in wfs}
     for r in rows:
-        r["status"] = "sent" if r["sent"] >= CFG["sent_min"] or (r.get("unplanned") and r["sent"]) else "scheduled"
+        r["wf_status"] = wf_status.get(r["wf"]) or "missing"
+        if r["sent"] >= CFG["sent_min"] or (r.get("unplanned") and r["sent"]):
+            r["status"] = "sent"
+        elif r["wf_status"] == "draft":
+            r["status"] = "draft"     # workflow still Draft: "Draft — not sending yet", never a missed send
+        else:
+            r["status"] = "scheduled"
 
     plan_items = check_workflows(api, wfs, email_extra, unplanned_sms, rows, now)
+    new_wfs = not_on_dashboard(wfs)
+    for n in new_wfs:
+        log(f"! Not on the dashboard yet: {n['name']} ({n['status']}, created {n['created_label']}) — suggested {n['suggested_label'] or 'segment unclear'}")
 
     # ---- sign-ups + text clicks
     su, new_state = signups(api, state, today, yday, first_run_of_day)
@@ -520,12 +552,15 @@ def main():
         "today": today, "yesterday": yday, "campaign_start": CFG["campaign_start"], "campaign_end": CFG["campaign_end"],
         "days_to_go": max(0, (end - today_et).days), "update_times_et": CFG["update_times_et"],
         "thresholds": TH, "email_whole_send_share": SR["email_whole_send_share"],
-        "segments": [{k: s.get(k) for k in ("key", "name", "short", "contacts", "link", "signups_tracked", "note")} for s in SEGS],
+        "segments": [{k: s.get(k) for k in ("key", "name", "short", "contacts", "link", "signups_tracked", "note", "email_note")} for s in SEGS],
         "workflow_links": {w["id"]: f"{CFG['ghl_links']['base']}/automation/workflow/{w['id']}" for w in PLAN["workflows"]},
         "signup_offer": SU["offer"], "price_per_month": SU["price_per_month"], "trial_days": SU["trial_days"],
         "todate": todate, "yesterday_totals": frozen["yesterday_totals"], "messages": rows, "days": days,
         "signups": {k: v for k, v in su.items()}, "text_clicks": clicks, "summary": summary, "left": left,
         "today_so_far": t0,
+        "not_on_dashboard": {"count": len(new_wfs), "items": new_wfs, "rule": "name contains Replay / Seg N (or similar), or created on/after "
+                             + day_label(CFG["watch_created_since"], False) + "; TEST workflows and 1.6 auto-remove left out"},
+        "schedule": {"update_times_et": CFG["update_times_et"], "stale_after_min": CFG.get("stale_after_min", 45)},
         "plan_check": {"stale": bool(plan_items), "items": plan_items, "read_at_utc": PLAN["read_at_utc"],
                        "read_label": et_stamp(ts(PLAN["read_at_utc"])), "folder": CFG["folder"]["name"]},
         "flags": sorted(set(FLAGS)), "frozen": frozen, "report": frozen["report"], "report_as_of": frozen["as_of"],
@@ -631,24 +666,31 @@ def safety_check(prev, rows):
 
 
 def text_clicks(api, prev):
-    want = {s["sms_code"]: s["key"] for s in SEGS if s.get("sms_code")}
+    """Redirect clicks, totals only: wc-replayN (Dec 19) and wc-replayN-decDD (one per segment per day). N = segment."""
+    crx = re.compile(CFG["text_clicks"]["code_rx"])
+    want = {s["code"]: s for s in STEPS if s["ch"] == "sms" and s.get("code") and crx.match(s["code"])}
     try:
         rd = api.redirects()
     except Refused as e:
         log(f"Text clicks: pending — the key can't read redirects (HTTP {e}; needs {CFG['text_clicks']['scope']}).")
         return {"status": "pending", "why": f"The read-only key needs the GHL permission {CFG['text_clicks']['scope']} (HTTP {e})."}
-    by = {}
+    by_code = {}
     for r in rd or []:
         path = (r.get("path") or r.get("slug") or "").strip("/").lower()
-        if path in want:
-            n = r.get("clicks") if r.get("clicks") is not None else r.get("clickCount") if r.get("clickCount") is not None else r.get("hits")
-            if isinstance(n, int):
-                by[want[path]] = n
-    if len(by) < len(want):
-        log(f"Text clicks: GHL returned no click count for {sorted(set(want) - {k for k, v in want.items() if v in by})}; pending.")
+        n = r.get("clicks") if r.get("clicks") is not None else r.get("clickCount") if r.get("clickCount") is not None else r.get("hits")
+        if crx.match(path) and isinstance(n, int):
+            by_code[path] = n
+    live = [c for c in want if c in by_code]
+    if not live:
+        log("Text clicks: GHL returned no click counts for the replay redirects; pending.")
         return {"status": "pending", "why": "GHL's redirect list didn't include a click count."}
-    log(f"Text clicks (redirects): {by}")
-    return {"status": "ok", "by_seg": by}
+    by_seg, by_day, by_step = collections.Counter(), collections.defaultdict(collections.Counter), {}
+    for c in live:
+        st = want[c]
+        by_seg[st["seg"]] += by_code[c]; by_day[st["date"]][st["seg"]] += by_code[c]; by_step[st["id"]] = by_code[c]
+    log(f"Text clicks (redirects): {dict(by_seg)} · {len(live)} of {len(want)} redirects found")
+    return {"status": "ok", "by_seg": dict(by_seg), "by_day": {d: dict(v) for d, v in sorted(by_day.items())}, "by_step": by_step,
+            "missing": sorted(set(want) - set(live))}
 
 
 def compute_left(rows, now):
@@ -661,14 +703,15 @@ def compute_left(rows, now):
         for ch in ("email", "sms"):
             p = [r for r in planned if r["ch"] == ch and (not r.get("date") or r["date"] <= CFG["campaign_end"])]
             sent = [r for r in p if r["status"] == "sent"]
-            L[ch] = {"planned": len(p), "sent": len(sent), "left": len(p) - len(sent),
+            L[ch] = {"planned": len(p), "sent": len(sent), "left": len(p) - len(sent), "draft": sum(r["status"] == "draft" for r in p),
                      "last": max((r["date"] for r in p if r.get("date")), default=None)}
         nxt = sorted([r for r in planned if r["status"] != "sent" and r.get("date")], key=lambda r: (r["date"], r.get("time") or ""))
         n = nxt[0] if nxt else None
         L["next"] = {"date": n["date"], "time": n.get("time"), "label": f"{day_label(n['date'])}, {clock(n.get('time'))}",
-                     "ch": n["ch"], "text": n["text"][:90], "step": n["wf_label"]} if n else None
-        L["upcoming"] = [{"date": r["date"], "label": f"{day_label(r['date'])}, {clock(r.get('time'))}", "ch": r["ch"], "text": r["text"][:90]}
-                         for r in nxt[:8]]
+                     "ch": n["ch"], "text": n["text"][:90], "step": n["wf_label"], "draft": n["status"] == "draft"} if n else None
+        L["upcoming"] = [{"date": r["date"], "label": f"{day_label(r['date'])}, {clock(r.get('time'))}", "ch": r["ch"], "text": r["text"][:90],
+                          "step": r["wf_label"], "draft": r["status"] == "draft"}
+                         for r in nxt]
         out[k] = L
     return {"until": CFG["campaign_end"], "plan_read_at": PLAN["read_at_utc"], "segments": out}
 
@@ -753,7 +796,9 @@ def render_report(F, today_et):
     for s in SEGS:
         x = L["segments"][s["key"]]
         e, t = x["email"]["left"], x["sms"]["left"]
-        lines.append(f"{s['short']}: " + (f"{pl(e, 'email')} · {pl(t, 'text')} — next: {x['next']['label']}" if x["next"] else "no more sends scheduled yet"))
+        nx = x["next"]
+        lines.append(f"{s['short']}: " + (f"{pl(e, 'email')} · {pl(t, 'text')} — next: {nx['label']}" + (" (Draft — not sending yet)" if nx.get("draft") else "")
+                                          if nx else "no more sends scheduled yet"))
     parts = " · ".join(f"{s['short']}: {fmt(su['by_seg_yday'].get(s['key'], 0))}" for s in SEGS if s.get("signups_tracked"))
     lines += ["", f"SIGN-UPS (30-day free trial): {fmt(su['yesterday'])} yesterday · {fmt(su['to_yday'])} to date — {parts} · "
                   f"not in a segment: {fmt(su['by_seg_yday'].get('none', 0))}"]

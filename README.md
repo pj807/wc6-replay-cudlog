@@ -8,12 +8,12 @@ schedule, safety checks and privacy scan. The WC6 KPI dashboard, its repo and it
 
 | Segment | Who | Contacts | Email workflow | Text workflow | Link |
 |---|---|---|---|---|---|
-| Seg 1 | WC6 ticket holders | 341 | 1.0 | 1.1 | One Pivot app (App Store); text link wc-replay1 |
-| Seg 2 | One Pivot subscribers, no WC6 | 108 | 1.2 | 1.3 | warriorcon6.com/on-demand#invitation; wc-replay2 |
-| Seg 3 | General database | 230,037 | 1.4 | 1.5 | warriorcon6.com/on-demand#invitation; wc-replay3 |
+| Seg 1 | WC6 ticket holders | 341 | 1.0, 1.7 | 1.1, 1.8 | One Pivot app (App Store); text link wc-replay1 |
+| Seg 2 | One Pivot subscribers, no WC6 | 108 | 1.2, 1.9 | 1.3, 1.10 | warriorcon6.com/on-demand#invitation; wc-replay2 |
+| Seg 3 | General database | 230,037 | 1.4, 1.11 | 1.5, 1.12 | warriorcon6.com/on-demand#invitation; wc-replay3 |
 
-All in the GHL folder **"2.0 - New Campaign"** (Wake Up Warrior sub-account). 1.6 (auto-remove buyers) and the TEST workflow send
-nothing to the campaign and are left out. Workflow IDs are in `config.json`; step IDs in `plan.json`.
+All in the GHL folder **"2.0 - New Campaign"** (Wake Up Warrior sub-account). 1.0 – 1.5 sent Dec 19, 2:00 PM ET; 1.7 – 1.12 send Dec 20 (9:30 AM ET) to Dec 29 (7:00 AM ET), one email + one text per
+segment per day, links wc-replayN-decDD. 1.6 (auto-remove buyers) and the TEST workflows send nothing to the campaign and are left out. Workflow IDs are in `config.json`; step IDs in `plan.json`.
 
 ## How it updates
 
@@ -73,13 +73,25 @@ gh workflow disable "Daily refresh" -R pj807/wc6-replay-cudlog
 `plan.json` is the send plan, read from GHL in Chrome (read-only GETs). Runs never change it. Each step's date comes from
 the wait step before it; a step with no wait sends on enrollment (Dec 19, 2:00 PM ET). A step counts as sent at 10+ sends.
 
-**Every run** checks, through the official API, and flags (amber box on the page + GitHub issue "WC6 Replay plan out of date" tagging @pj807):
+**Every run** checks, through the official API, and flags:
 
-- a planned workflow edited after the plan was read (new steps for Dec 20 – Jan 2 show up this way), or no longer published;
-- a **new workflow** not in `config.json` whose name looks like part of the campaign (replay / on demand / home study / pivot
-  protocol / seg N) and that was created on or after Dec 19. The official API has no folders, so the Chrome re-read checks the folder itself;
-- email sends from a step not in the plan, or replay texts that don't match a planned step;
-- a planned send that hasn't gone out 3 hours after its time.
+- **Plan out of date** (amber box in What's left + GitHub issue "WC6 Replay plan out of date" tagging @pj807): a planned workflow
+  edited after the plan was read (new steps, e.g. the Jan 2 sends, show up this way), or unpublished after being live;
+  email sends from a step not in the plan; replay texts whose link code isn't in the plan; a planned send that hasn't gone
+  out 3 hours after its time (published workflows only).
+- **Not on the dashboard yet** (amber box at the top + GitHub issue "WC6 Replay: workflow not on the dashboard yet" tagging @pj807):
+  any workflow whose name says Replay or Seg 1/2/3, **or** that was created on/after Dec 19, published **or draft**, that
+  isn't in `config.json` → `workflows` or `excluded`. Shows name, status, created date and a suggested segment from its name.
+  Never counted until PJ confirms the segment. TEST workflows are left out by ID and by any name starting with "TEST".
+  The official API has no folders, so this is by name/date; the Chrome re-read checks the folder itself.
+- **Drafts:** steps of a workflow that's still Draft show "Draft — not sending yet" (never "missed"). Numbers start when contacts are enrolled.
+
+### Data out of date + failed runs
+
+- The page shows a red **Data out of date** banner when the newest data is older than the last scheduled update
+  (1am / 7am / 1pm / 7pm ET) and that update is 45+ minutes late, or today's 7am ET update didn't happen. It shows the last update in ET.
+- The report strip still says ✓ Ready to send / Not updated yet / Out of date (7am ET run only).
+- A failed run opens (or comments on) the GitHub issue **"WC6 Replay update failed"** tagging @pj807. The next good run closes it.
 
 ### Re-read the WC6 Replay plan (what Claude Code does for "Re-read the WC6 Replay plan: …")
 

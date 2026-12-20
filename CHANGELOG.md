@@ -4,6 +4,17 @@ The version only changes when the page itself changes. Daily data refreshes keep
 New features go up a minor number (1.1, 1.2). Fixes go up a patch number (1.0.1).
 The "What's new" panel on the page reads `changelog.json`, so update both files together.
 
+## v1.1 · Dec 20 – 29 sends + out-of-date flags · Dec 20, 2026
+
+- **Dec 20 – 29 sends added:** workflows 1.7 – 1.12 (Seg 1/2/3 × Email/Text), 10 sends each, read from GHL step by step (wait-until date + time, cross-checked with the step names). Last send found: Dec 29, 7:00 AM ET. Plan: 66 steps in 12 workflows.
+- **Draft sends:** steps in a Draft workflow show "Draft — not sending yet" in What's left and the report, never as missed sends or "plan out of date".
+- **Data out of date banner** (top of the page): shown when the newest data is older than the last scheduled update (1/7am, 1/7pm ET) and that update is 45+ minutes late, or when today's 7am ET update didn't happen. Shows the last update in ET. The report strip (Ready to send / Not updated yet / Out of date) is unchanged.
+- **Failed run → GitHub issue** "WC6 Replay update failed" tagging @pj807; closed by the next good run.
+- **Not on the dashboard yet:** every run lists workflows whose name says Replay or Seg 1/2/3, or that were created on/after Dec 19 (published or draft). Any not in `config.json` → amber box (name, status, created, suggested segment) + GitHub issue tagging @pj807 + copy-paste update command. Never counted until PJ confirms the segment. TEST workflows are left out by ID (6bb11b51, 9151ab55, ac1282a2) and by name; the old WC5 "2.2 … WC5 Replay Experience" draft is excluded by ID.
+- **Text matching** is by link code first (each day has its own wc-replayN-decDD), so two texts that open with the same words (Dec 29 Seg 1 and Seg 3) can't be mixed up. The Dec 25 Seg 1 text has no link and matches by its words.
+- **Text clicks** mapped per segment and day from the redirects (pending until the key has `funnels/redirect.readonly`).
+- **Seg 3 email reach** note: of 230,037, about 98,600 have email DND on and about 20,500 an invalid email (account-wide read-only counts), so ~110,000 were reachable and 108,487 got the email.
+
 ## v1.0 · WarriorCon 6 Replay dashboard · Dec 20, 2026
 
 - **New dashboard** for the WC6 Replay campaign (first sends Dec 19, 2:00 PM ET), copied from the WC6 KPI dashboard (v1.8): same look, same sections in the same order, same daily report, same 4-a-day schedule, safety checks and privacy scan. The WC6 KPI dashboard, its repo and its Action were not changed.

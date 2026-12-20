@@ -14,7 +14,7 @@ on:
 
 permissions:
   contents: write
-  issues: write   # plan check notice only (opens/updates/closes the "WC6 Replay plan out of date" issue)
+  issues: write   # notices only: "plan out of date", "workflow not on the dashboard yet", "update failed" (each tags @pj807)
 
 concurrency:
   group: daily-refresh
@@ -71,11 +71,20 @@ jobs:
           path: data/raw/state.json
           key: replay-state-${{ github.run_id }}
 
-      # Plan check notice: a new replay workflow, an edited one, or sends not in the plan open a
-      # "WC6 Replay plan out of date" issue so GitHub emails PJ. Closed again once the plan is re-read. Never fails the update.
+      # Notices (GitHub issues that tag @pj807, so GitHub emails PJ): an edited workflow or sends not in the plan
+      # ("plan out of date"), a replay workflow not in config.json ("not on the dashboard yet"). Closed again when fixed.
+      # Also closes the "update failed" issue after a good run. Never fails the update.
       - name: Plan check notice
         if: success()
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 -I scripts/plan_notice.py
+
+      # A failed run opens (or comments on) "WC6 Replay update failed", tagging @pj807. The page keeps the last good numbers.
+      - name: Failure notice
+        if: failure()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I scripts/plan_notice.py --failed

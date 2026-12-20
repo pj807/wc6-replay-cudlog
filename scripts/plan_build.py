@@ -10,7 +10,7 @@ Each step's date comes from the wait step(s) before it; a step with no wait send
 A wait this script can't read prints CHECK BY HAND: fix the date in plan.json by hand.
 Workflows in the folder that aren't in config.json (and aren't excluded) are listed for PJ to label. Never guessed.
 """
-import json, os, re, sys
+import collections, json, os, re, sys
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
@@ -45,6 +45,14 @@ DATE_RX = re.compile(r"(20\d\d-\d\d-\d\d)(?:[T ](\d\d:\d\d))?")
 
 def wait_moment(a):
     """(date 'YYYY-MM-DD' in ET, 'HH:MM' ET or None) from a wait step's attributes, or None if it can't be read."""
+    if a.get("type") == "specific_date" and isinstance(a.get("specificDate"), str) and re.match(r"20\d\d-\d\d-\d\d$", a["specificDate"]):
+        # "Wait until date/time" (GHL builder): date + 12-hour clock, in the workflow's timezone (ET for this campaign;
+        # the step names say "... AM ET" and are cross-checked below)
+        h = a.get("specificTimeHour")
+        if isinstance(h, int):
+            h = h % 12 + (12 if str(a.get("specificTimePeriod", "")).upper() == "PM" else 0)
+            return a["specificDate"], f"{h:02d}:{int(a.get('specificTimeMinute') or 0):02d}"
+        return a["specificDate"], None
     blob = json.dumps(a)
     tz = ZoneInfo(a.get("timezone") or a.get("timeZone") or CFG["display_timezone"]) if isinstance(a.get("timezone") or a.get("timeZone"), str) else ET
     # epoch milliseconds (GHL sometimes stores the wait-until moment this way)
@@ -70,6 +78,24 @@ def wait_moment(a):
     return d, hm
 
 
+def is_test(name):
+    """TEST workflows (test sends to PJ/Garrett only) are never campaign sends: by name as well as by ID."""
+    return bool(re.match(r"\s*test\b", name or "", re.I))
+
+
+MON = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+
+
+def name_date(name, near):
+    """'Email - Dec 21 - Seg 1' -> '2026-12-21' (year from the nearest date to 'near')."""
+    m = re.search(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? (\d{1,2})\b", name or "", re.I)
+    if not m:
+        return None
+    y = int(near[:4])
+    cands = [f"{yy}-{MON[m.group(1).lower()]:02d}-{int(m.group(2)):02d}" for yy in (y - 1, y, y + 1)]
+    return min(cands, key=lambda c: abs((datetime.fromisoformat(c) - datetime.fromisoformat(near)).days))
+
+
 def build(read, cfg):
     known = {w["id"]: w for w in cfg["workflows"]}
     excluded = cfg["excluded"]
@@ -79,7 +105,7 @@ def build(read, cfg):
         if f.get("type") == "directory":
             unknown.append((f["id"], f["name"], "a sub-folder (not read)"))
             continue
-        if f["id"] in known or f["id"] in excluded:
+        if f["id"] in known or f["id"] in excluded or is_test(f.get("name")):
             continue
         w = read["workflows"].get(f["id"]) or {}
         msgs = [t for t in w.get("templates", []) if t["type"] in MSG]
@@ -105,17 +131,24 @@ def build(read, cfg):
             if t["type"] not in MSG:
                 continue
             row = {"id": t["id"], "name": t["name"], "ch": t["type"], "date": date, "time": hm, "on_enroll": on_enroll}
+            nd = name_date(t["name"], date or start_et.date().isoformat())
+            if nd and date and nd != date:
+                check.append(f"CHECK BY HAND: {w['name']} · step '{t['name']}' — its name says {nd}, its wait step says {date}.")
             if t["type"] == "email":
                 row["subject"] = a.get("subject") or ""
             else:
                 body = a.get("body") or a.get("message") or ""
                 row["text"] = " ".join(body.split())[:160]
                 row["key"] = norm(body)[:50]
-                code = re.search(r"wc-[a-z]+\d*[a-z]?\d*", body, re.I)
+                code = re.search(r"wc-[a-z0-9]+(?:-[a-z0-9]+)*", body, re.I)
                 row["code"] = code.group(0).lower() if code else None
             if t["type"] != meta["ch"]:
                 check.append(f"{w['name']}: step '{t['name']}' is {t['type']}, but the workflow is labelled {meta['ch']} (emails and texts live in separate workflows).")
             steps.append(row)
+        keys = collections.Counter(x["key"][:25] for x in steps if x.get("key"))
+        for x in steps:
+            if x.get("key") and keys[x["key"][:25]] > 1 and not x.get("code"):
+                check.append(f"CHECK BY HAND: {w['name']} · '{x['name']}' has no link code and starts like another text: texts may be matched to the wrong day.")
         wfs.append({"id": wid, "name": w["name"], "label": meta["label"], "seg": meta["seg"], "ch": meta["ch"],
                     "version": w.get("version"), "updated_at": w.get("updatedAt"), "status": w.get("status"), "steps": steps})
     plan = {"read_at_utc": read["read_at_utc"], "folder_id": read.get("folder_id"), "folder_name": read.get("folder_name"),

@@ -1,5 +1,18 @@
 [
   {
+    "v": "1.1",
+    "date": "2026-12-20",
+    "title": "Dec 20 – 29 sends + out-of-date flags",
+    "items": [
+      "<b>Dec 20 – 29 sends added:</b> workflows 1.7 – 1.12 (Seg 1/2/3 × Email/Text), 60 sends, one row each by date (Dec 20 9:30 AM ET, then Dec 21 – 29 7:00 AM ET).",
+      "<b>Draft sends</b> show as \"Draft — not sending yet\" in What's left, never as missed. Numbers fill in once contacts are enrolled.",
+      "<b>Data out of date banner</b> at the top when an update is 45+ minutes late or today's 7am ET update didn't happen, with the last update time in ET. A failed update also opens a GitHub issue for PJ.",
+      "<b>Not on the dashboard yet:</b> any workflow named Replay / Seg 1-3, or created since Dec 19 (published or draft), that isn't counted gets an amber box, a GitHub issue and a copy-paste update command. TEST workflows are left out by ID and by name.",
+      "<b>Text clicks</b> per day and segment from the 30 new wc-replayN-decDD redirects (still \"pending\" until the GHL key can read redirects).",
+      "<b>Seg 3 email reach</b> explained under its table: most of the 230,037 have email DND on or an invalid email."
+    ]
+  },
+  {
     "v": "1.0",
     "date": "2026-12-20",
     "title": "WarriorCon 6 Replay dashboard",

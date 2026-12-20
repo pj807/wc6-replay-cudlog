@@ -9,25 +9,33 @@
   "campaign_end": "2027-01-02",
   "report_end": "2027-01-03",
   "_report_end": "The Action runs until the Jan 3, 7:00 AM ET report (covering Jan 2). Turn-off step: README 'Turning it off'.",
-  "update_times_et": ["01:00", "07:00", "13:00", "19:00"],
+  "update_times_et": [
+    "01:00",
+    "07:00",
+    "13:00",
+    "19:00"
+  ],
   "folder": {
     "id": "38050eff-931e-4dbb-a82a-6931d52d02fa",
     "name": "2.0 - New Campaign",
-    "_how": "Every workflow in this folder that sends email or text must be in 'workflows' (with a segment) or in 'excluded'. The official API has no folders, so each run flags workflows not in config whose name matches 'watch_name' and that were created on or after 'watch_created_since'. The Chrome plan read lists the folder itself."
+    "_how": "Every workflow in this folder that sends email or text must be in 'workflows' (with a segment) or in 'excluded'. The official API has no folders, so each run lists every workflow that could belong to the campaign: name matches 'watch_name' OR created on/after 'watch_created_since' (published or draft). Any not in config -> 'Not on the dashboard yet' box + GitHub issue; never counted until PJ confirms its segment. The Chrome plan read lists the folder itself."
   },
-  "watch_name": "replay|on.?demand|home.?study|pivot.?protocol|\\bseg ?[0-9]",
+  "watch_name": "replay|\\bseg(ment)? ?[1-3]\\b",
   "watch_created_since": "2026-12-19",
   "excluded": {
     "b2304db4-bd7a-4c55-b801-8bcd0ed3aae6": "1.6 - WC6 Replay Buyer > Remove from Seg 2 + 3 (sends nothing)",
     "ac1282a2-9175-4b03-901e-bbb3dc19cef4": "TEST - WC6 Replay Emails Seg 1-3 (test sends to PJ/Garrett only)",
-    "ac220e27-8f93-4461-b89b-1da39b467664": "3.0 - WC6 Home Study Access Email (buyer access email; used as the sign-up cross-check, not campaign sends)"
+    "ac220e27-8f93-4461-b89b-1da39b467664": "3.0 - WC6 Home Study Access Email (buyer access email; used as the sign-up cross-check, not campaign sends)",
+    "6bb11b51-d872-42fd-8840-b94a73152a89": "TEST - WC6 Replay Dec 20 emails (test sends to PJ/Garrett only)",
+    "9151ab55-fd5a-45cf-a01a-375ff5d7b4a0": "TEST - WC6 Replay Dec 21-29 emails (test sends to PJ/Garrett only)",
+    "b4e39063-032b-433d-81c9-27282f2fcf8f": "2.2 - Add to WC5 > Activate WC5 Replay Experience (WC5, Dec 2025, draft; not this campaign \u2014 name only matches 'Replay')"
   },
   "segments": [
     {
       "key": "s1",
       "name": "WC6 ticket holders",
       "short": "Seg 1",
-      "report_title": "SEG 1 · WC6 TICKET HOLDERS",
+      "report_title": "SEG 1 \u00b7 WC6 TICKET HOLDERS",
       "contacts": 341,
       "smart_list": "O4aO9E5tYsmRdlnKL4OE",
       "link": "One Pivot app (App Store)",
@@ -39,7 +47,7 @@
       "key": "s2",
       "name": "One Pivot, no WC6",
       "short": "Seg 2",
-      "report_title": "SEG 2 · ONE PIVOT, NO WC6",
+      "report_title": "SEG 2 \u00b7 ONE PIVOT, NO WC6",
       "contacts": 108,
       "smart_list": "Gw7Fx5N16ugOnrucPBsL",
       "link": "warriorcon6.com/on-demand#invitation",
@@ -50,23 +58,91 @@
       "key": "s3",
       "name": "General database",
       "short": "Seg 3",
-      "report_title": "SEG 3 · GENERAL DATABASE",
+      "report_title": "SEG 3 \u00b7 GENERAL DATABASE",
       "contacts": 230037,
       "smart_list": "LbdTptiZV2moR4uNZ3Ri",
       "link": "warriorcon6.com/on-demand#invitation",
       "sms_code": "wc-replay3",
       "signups_tracked": true,
-      "note": "About 857 of these contacts are tagged spam. They're still in the segment (not removed)."
+      "note": "About 857 of these contacts are tagged spam. They're still in the segment (not removed).",
+      "email_note": "Why the Dec 19 email reached 108,487 of 230,037: GHL skips contacts it can't email. Seg 3 is nearly the whole account, and account-wide about 98,600 contacts have email DND on (unsubscribed or turned off) and about 20,500 have an email GHL marked invalid; ~450 have no email. That leaves about 110,000 reachable, so the 108,487 sends are close to everyone GHL could email (the execution log shows the rest as 'Skipped \u2014 DND is on for Email'). Read-only check, Dec 20.",
+      "email_reachable_approx": 110450
     }
   ],
   "_contacts": "Smart-list sizes at the Dec 19, 2:00 PM ET send (no overlap). Fixed; only change by hand.",
   "workflows": [
-    {"id": "582dda16-b6cd-4b7e-a654-52c95c04768c", "seg": "s1", "ch": "email", "label": "1.0 Email"},
-    {"id": "2e800d9b-c36e-4ae6-8dea-2856fdaa5a3d", "seg": "s1", "ch": "sms", "label": "1.1 Text"},
-    {"id": "0c10944f-96bd-451e-bd73-fb3ef309f73e", "seg": "s2", "ch": "email", "label": "1.2 Email"},
-    {"id": "11bdb405-8c2f-490b-bbfc-53dbbc533981", "seg": "s2", "ch": "sms", "label": "1.3 Text"},
-    {"id": "cf480a96-8071-436b-a21c-fcd9b31835d4", "seg": "s3", "ch": "email", "label": "1.4 Email"},
-    {"id": "4596c3d4-f76b-44aa-a731-0e9badf32805", "seg": "s3", "ch": "sms", "label": "1.5 Text"}
+    {
+      "id": "582dda16-b6cd-4b7e-a654-52c95c04768c",
+      "seg": "s1",
+      "ch": "email",
+      "label": "1.0 Email"
+    },
+    {
+      "id": "2e800d9b-c36e-4ae6-8dea-2856fdaa5a3d",
+      "seg": "s1",
+      "ch": "sms",
+      "label": "1.1 Text"
+    },
+    {
+      "id": "0c10944f-96bd-451e-bd73-fb3ef309f73e",
+      "seg": "s2",
+      "ch": "email",
+      "label": "1.2 Email"
+    },
+    {
+      "id": "11bdb405-8c2f-490b-bbfc-53dbbc533981",
+      "seg": "s2",
+      "ch": "sms",
+      "label": "1.3 Text"
+    },
+    {
+      "id": "cf480a96-8071-436b-a21c-fcd9b31835d4",
+      "seg": "s3",
+      "ch": "email",
+      "label": "1.4 Email"
+    },
+    {
+      "id": "4596c3d4-f76b-44aa-a731-0e9badf32805",
+      "seg": "s3",
+      "ch": "sms",
+      "label": "1.5 Text"
+    },
+    {
+      "id": "e4336638-1183-40dd-8919-afc95b84c75f",
+      "seg": "s1",
+      "ch": "email",
+      "label": "1.7 Email"
+    },
+    {
+      "id": "d354e527-7d5e-4f7a-ba98-23416d5e404e",
+      "seg": "s1",
+      "ch": "sms",
+      "label": "1.8 Text"
+    },
+    {
+      "id": "43ef54d8-5426-455a-9617-b0bd8d30702e",
+      "seg": "s2",
+      "ch": "email",
+      "label": "1.9 Email"
+    },
+    {
+      "id": "202b60ce-c424-4b18-8b66-560b78f72f33",
+      "seg": "s2",
+      "ch": "sms",
+      "label": "1.10 Text"
+    },
+    {
+      "id": "494205d9-a7b4-4e34-9448-6cdf1d6998f8",
+      "seg": "s3",
+      "ch": "email",
+      "label": "1.11 Email"
+    },
+    {
+      "id": "a4d1d866-173a-475d-a9ce-90c1481795a0",
+      "seg": "s3",
+      "ch": "sms",
+      "label": "1.12 Text"
+    }
   ],
   "_workflows": "To add a new workflow PJ has labelled: python3 -I scripts/plan_build.py <read> --write --new <id>=<seg>:<email|sms>:\"<label>\". A new segment needs its own entry in 'segments' first.",
   "signups": {
@@ -81,8 +157,9 @@
     "access_subject": "How to open your WarriorCon 6 Home Study"
   },
   "text_clicks": {
-    "_how": "Click counts on the GHL redirects go.wakeupwarrior.com/wc-replay1/2/3 (direct 301s, totals only). The read-only key needs the 'funnels/redirect.readonly' permission; until then the page shows 'pending'. Nothing else changes when it's added.",
-    "scope": "funnels/redirect.readonly"
+    "_how": "Click counts on the GHL redirects go.wakeupwarrior.com/wc-replayN (Dec 19) and wc-replayN-decDD (one per segment per day, N = segment), direct 301s, totals only. The read-only key needs the 'funnels/redirect.readonly' permission; until then the page shows 'pending'. Nothing else changes when it's added.",
+    "scope": "funnels/redirect.readonly",
+    "code_rx": "^wc-replay([0-9])(?:-([a-z]{3})([0-9]{1,2}))?$"
   },
   "thresholds": {
     "_how": "A number turns red when it goes past these (percent). Unsub/opened/clicked = of delivered; bounce = of sent; text not delivered = of sent; opt-outs = of delivered.",
@@ -116,5 +193,9 @@
   "ghl_links": {
     "base": "https://app.gohighlevel.com/v2/location/BDeGaczWUBVqlvyWoI7l",
     "_how": "Workflow links open the builder (singular /automation/workflow/<id>): turn on Stats view and click Unsubscribed, Bounced or Failed on a step."
-  }
+  },
+  "exclude_name_prefix": "TEST",
+  "_exclude_name_prefix": "Any workflow whose name starts with TEST is left out (test sends only), even if its ID isn't listed in 'excluded'.",
+  "stale_after_min": 45,
+  "_stale_after_min": "The page shows the 'data out of date' banner when the newest data is older than the last scheduled update (1am/7am/1pm/7pm ET) and that update is this many minutes late."
 }
