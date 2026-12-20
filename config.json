@@ -24,10 +24,10 @@
   "watch_created_since": "2026-12-19",
   "excluded": {
     "b2304db4-bd7a-4c55-b801-8bcd0ed3aae6": "1.6 - WC6 Replay Buyer > Remove from Seg 2 + 3 (sends nothing)",
-    "ac1282a2-9175-4b03-901e-bbb3dc19cef4": "TEST - WC6 Replay Emails Seg 1-3 (test sends to PJ/Garrett only)",
+    "ac1282a2-9175-4b03-901e-bbb3dc19cef4": "TEST - WC6 Replay Emails Seg 1-3 (test sends to PJ/Garrett only) \u2014 deleted in GHL Dec 20",
     "ac220e27-8f93-4461-b89b-1da39b467664": "3.0 - WC6 Home Study Access Email (buyer access email; used as the sign-up cross-check, not campaign sends)",
-    "6bb11b51-d872-42fd-8840-b94a73152a89": "TEST - WC6 Replay Dec 20 emails (test sends to PJ/Garrett only)",
-    "9151ab55-fd5a-45cf-a01a-375ff5d7b4a0": "TEST - WC6 Replay Dec 21-29 emails (test sends to PJ/Garrett only)",
+    "6bb11b51-d872-42fd-8840-b94a73152a89": "TEST - WC6 Replay Dec 20 emails (test sends to PJ/Garrett only) \u2014 deleted in GHL Dec 20",
+    "9151ab55-fd5a-45cf-a01a-375ff5d7b4a0": "TEST - WC6 Replay Dec 21-29 emails (test sends to PJ/Garrett only) \u2014 deleted in GHL Dec 20",
     "b4e39063-032b-433d-81c9-27282f2fcf8f": "2.2 - Add to WC5 > Activate WC5 Replay Experience (WC5, Dec 2025, draft; not this campaign \u2014 name only matches 'Replay')"
   },
   "segments": [
@@ -144,7 +144,7 @@
       "label": "1.12 Text"
     }
   ],
-  "_workflows": "To add a new workflow PJ has labelled: python3 -I scripts/plan_build.py <read> --write --new <id>=<seg>:<email|sms>:\"<label>\". A new segment needs its own entry in 'segments' first.",
+  "_workflows": "To add a new workflow PJ has labelled: python3 -I scripts/plan_build.py <read> --write --new <id>=<seg>:<email|sms>:\"<label>\". A new segment needs its own entry in 'segments' first. 1.7-1.12 published Dec 20: 14 sends each, Dec 20 9:00 AM ET then Dec 21 - Jan 2 7:00 AM ET (Seg 3 enrolled by 2 bulk actions from ~8:35 AM ET).",
   "signups": {
     "tag": "wc6_home_study_course",
     "label": "Replay sign-ups",
@@ -195,7 +195,7 @@
     "_how": "Workflow links open the builder (singular /automation/workflow/<id>): turn on Stats view and click Unsubscribed, Bounced or Failed on a step."
   },
   "exclude_name_prefix": "TEST",
-  "_exclude_name_prefix": "Any workflow whose name starts with TEST is left out (test sends only), even if its ID isn't listed in 'excluded'.",
+  "_exclude_name_prefix": "Any workflow whose name starts with TEST is left out (test sends only), even if its ID isn't listed in 'excluded'. All TEST workflows were deleted Dec 20; the rule stays.",
   "stale_after_min": 45,
   "_stale_after_min": "The page shows the 'data out of date' banner when the newest data is older than the last scheduled update (1am/7am/1pm/7pm ET) and that update is this many minutes late."
 }

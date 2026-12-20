@@ -1,5 +1,5 @@
 {
- "read_at_utc": "2026-12-20T13:07:08.996Z",
+ "read_at_utc": "2026-12-20T13:41:57.011Z",
  "folder_id": "38050eff-931e-4dbb-a82a-6931d52d02fa",
  "folder_name": "2.0 - New Campaign",
  "folder_ids": [
@@ -7,16 +7,11 @@
   "11bdb405-8c2f-490b-bbfc-53dbbc533981",
   "202b60ce-c424-4b18-8b66-560b78f72f33",
   "2e800d9b-c36e-4ae6-8dea-2856fdaa5a3d",
-  "43b2307c-25a3-4692-95c0-a4edf7948fc0",
   "43ef54d8-5426-455a-9617-b0bd8d30702e",
   "4596c3d4-f76b-44aa-a731-0e9badf32805",
   "494205d9-a7b4-4e34-9448-6cdf1d6998f8",
   "582dda16-b6cd-4b7e-a654-52c95c04768c",
-  "6bb11b51-d872-42fd-8840-b94a73152a89",
-  "7c8bd686-28fc-4ecc-8397-18c94233350e",
-  "9151ab55-fd5a-45cf-a01a-375ff5d7b4a0",
   "a4d1d866-173a-475d-a9ce-90c1481795a0",
-  "ac1282a2-9175-4b03-901e-bbb3dc19cef4",
   "b2304db4-bd7a-4c55-b801-8bcd0ed3aae6",
   "cf480a96-8071-436b-a21c-fcd9b31835d4",
   "d354e527-7d5e-4f7a-ba98-23416d5e404e",
@@ -161,16 +156,16 @@
    "label": "1.7 Email",
    "seg": "s1",
    "ch": "email",
-   "version": 5,
-   "updated_at": "2026-12-20T13:03:03.533Z",
-   "status": "draft",
+   "version": 10,
+   "updated_at": "2026-12-20T13:31:48.454Z",
+   "status": "published",
    "steps": [
     {
      "id": "1ed33888-7fd2-4633-8df8-729000ae0998",
      "name": "Email - Dec 20 - Seg 1",
      "ch": "email",
      "date": "2026-12-20",
-     "time": "09:30",
+     "time": "09:00",
      "on_enroll": false,
      "subject": "I wish I had this 14 years ago."
     },
@@ -256,6 +251,33 @@
      "subject": "It took me four years to make this decision."
     },
     {
+     "id": "4566a396-7ed1-4b83-baab-584fab805798",
+     "name": "Email - Dec 30 - Seg 1",
+     "ch": "email",
+     "date": "2026-12-30",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "It's Tuesday, February 16th, 2027."
+    },
+    {
+     "id": "91f37a30-f53c-4548-b3d0-6a934bc1add5",
+     "name": "Email - Dec 31 - Seg 1",
+     "ch": "email",
+     "date": "2026-12-31",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "Thank you for being part of the ending."
+    },
+    {
+     "id": "6c778adf-5140-4782-8a02-276ff72902a0",
+     "name": "Email - Jan 1 - Seg 1",
+     "ch": "email",
+     "date": "2027-01-01",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "Day One."
+    },
+    {
      "id": "60f01430-db16-434f-a6b3-06cc8c95ef13",
      "name": "Email - Jan 2 - Seg 1",
      "ch": "email",
@@ -272,16 +294,16 @@
    "label": "1.8 Text",
    "seg": "s1",
    "ch": "sms",
-   "version": 5,
-   "updated_at": "2026-12-20T13:03:06.087Z",
-   "status": "draft",
+   "version": 8,
+   "updated_at": "2026-12-20T13:27:05.515Z",
+   "status": "published",
    "steps": [
     {
      "id": "3cfb3c82-11ec-4cc5-8505-8e9e5e3cb072",
      "name": "SMS - Dec 20 - Seg 1",
      "ch": "sms",
      "date": "2026-12-20",
-     "time": "09:30",
+     "time": "09:00",
      "on_enroll": false,
      "text": "Brother, I wish I had in 2012 what you have access to today. Your WarriorCon 6 replay is waiting inside ONE PIVOT. Take an hour this Sunday and return to your g",
      "key": "brother, i wish i had in 2012 what you have access",
@@ -387,6 +409,39 @@
      "code": "wc-replay1-dec29"
     },
     {
+     "id": "2d55dbe0-5132-4c62-b274-dc7de0dff2a9",
+     "name": "SMS - Dec 30 - Seg 1",
+     "ch": "sms",
+     "date": "2026-12-30",
+     "time": "07:00",
+     "on_enroll": false,
+     "text": "Brother, imagine it's a Tuesday morning in February. The excitement of January is gone. What system is waiting to remind you of the decisions you made in Decemb",
+     "key": "brother, imagine it's a tuesday morning in februar",
+     "code": "wc-replay1-dec30"
+    },
+    {
+     "id": "cb9a656b-c6f6-4454-bc9b-2cf76f312758",
+     "name": "SMS - Dec 31 - Seg 1",
+     "ch": "sms",
+     "date": "2026-12-31",
+     "time": "07:00",
+     "on_enroll": false,
+     "text": "Brother, tonight I close out 14 years of Warrior. Thank you for being part of that journey. Before midnight, revisit your PIVOT Decision and ask yourself... Wha",
+     "key": "brother, tonight i close out 14 years of warrior. ",
+     "code": "wc-replay1-dec31"
+    },
+    {
+     "id": "1f16fe27-4539-4571-88ea-da675b1b57e9",
+     "name": "SMS - Jan 1 - Seg 1",
+     "ch": "sms",
+     "date": "2027-01-01",
+     "time": "07:00",
+     "on_enroll": false,
+     "text": "Happy New Year, brother. Today is DAY ONE. Open ONE PIVOT, revisit your game, complete your first Stack of 2027 and execute ONE action that demonstrates your co",
+     "key": "happy new year, brother. today is day one. open on",
+     "code": "wc-replay1-jan01"
+    },
+    {
      "id": "f7882292-acd0-4b2b-b437-f27d6657ef88",
      "name": "SMS - Jan 2 - Seg 1",
      "ch": "sms",
@@ -405,16 +460,16 @@
    "label": "1.9 Email",
    "seg": "s2",
    "ch": "email",
-   "version": 5,
-   "updated_at": "2026-12-20T13:03:36.155Z",
-   "status": "draft",
+   "version": 10,
+   "updated_at": "2026-12-20T13:31:52.399Z",
+   "status": "published",
    "steps": [
     {
      "id": "20ea5909-61d8-4e74-a693-ea4af640e1e4",
      "name": "Email - Dec 20 - Seg 2",
      "ch": "email",
      "date": "2026-12-20",
-     "time": "09:30",
+     "time": "09:00",
      "on_enroll": false,
      "subject": "What if Stacking was only the beginning?"
     },
@@ -500,6 +555,33 @@
      "subject": "How many times have you Stacked about the same decision?"
     },
     {
+     "id": "459811f9-9e94-4fdd-b84c-ea7c0c11b610",
+     "name": "Email - Dec 30 - Seg 2",
+     "ch": "email",
+     "date": "2026-12-30",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "What will your Stack look like on February 16th?"
+    },
+    {
+     "id": "57a3ec6a-d5d6-4c66-971d-f4ac79112360",
+     "name": "Email - Dec 31 - Seg 2",
+     "ch": "email",
+     "date": "2026-12-31",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "One final Stack before midnight."
+    },
+    {
+     "id": "45fd402c-b82d-4e86-980c-b55bed1d7668",
+     "name": "Email - Jan 1 - Seg 2",
+     "ch": "email",
+     "date": "2027-01-01",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "Your first Stack of 2027."
+    },
+    {
      "id": "b17a1819-ab9f-4559-8189-edec9735a090",
      "name": "Email - Jan 2 - Seg 2",
      "ch": "email",
@@ -516,16 +598,16 @@
    "label": "1.10 Text",
    "seg": "s2",
    "ch": "sms",
-   "version": 5,
-   "updated_at": "2026-12-20T13:03:38.564Z",
-   "status": "draft",
+   "version": 8,
+   "updated_at": "2026-12-20T13:27:18.903Z",
+   "status": "published",
    "steps": [
     {
      "id": "64420de0-8830-4442-9421-3c7ae3d5be5d",
      "name": "SMS - Dec 20 - Seg 2",
      "ch": "sms",
      "date": "2026-12-20",
-     "time": "09:30",
+     "time": "09:00",
      "on_enroll": false,
      "text": "Brother, what if the Stack you completed this morning was connected to the life you're committed to creating over the next 12 months? You're already holding the",
      "key": "brother, what if the stack you completed this morn",
@@ -631,6 +713,39 @@
      "code": "wc-replay2-dec29"
     },
     {
+     "id": "0bb0a1b9-a0e3-46f4-870d-e00b3963a71d",
+     "name": "SMS - Dec 30 - Seg 2",
+     "ch": "sms",
+     "date": "2026-12-30",
+     "time": "07:00",
+     "on_enroll": false,
+     "text": "Brother, imagine opening ONE PIVOT on a stressful Tuesday in February and having your daily Stack connected to every target you established in December. That's ",
+     "key": "brother, imagine opening one pivot on a stressful ",
+     "code": "wc-replay2-dec30"
+    },
+    {
+     "id": "684944a7-0904-4f49-9959-b0914dd9cbd3",
+     "name": "SMS - Dec 31 - Seg 2",
+     "ch": "sms",
+     "date": "2026-12-31",
+     "time": "07:00",
+     "on_enroll": false,
+     "text": "Brother, one final Stack before midnight. What am I unwilling to carry into 2027? What am I afraid to release? And who could I become if I finally let it go? Th",
+     "key": "brother, one final stack before midnight. what am ",
+     "code": "wc-replay2-dec31"
+    },
+    {
+     "id": "3632f62b-f152-4aeb-8a4e-e8c2ca7b89d6",
+     "name": "SMS - Jan 1 - Seg 2",
+     "ch": "sms",
+     "date": "2027-01-01",
+     "time": "07:00",
+     "on_enroll": false,
+     "text": "Happy New Year, brother. Before your first Stack of 2027, ask yourself... What game am I playing this year? You've already got the weapon. Let me show you how t",
+     "key": "happy new year, brother. before your first stack o",
+     "code": "wc-replay2-jan01"
+    },
+    {
      "id": "42d1dc80-257b-495b-9fdc-e5005ae53906",
      "name": "SMS - Jan 2 - Seg 2",
      "ch": "sms",
@@ -649,16 +764,16 @@
    "label": "1.11 Email",
    "seg": "s3",
    "ch": "email",
-   "version": 5,
-   "updated_at": "2026-12-20T13:03:42.609Z",
-   "status": "draft",
+   "version": 10,
+   "updated_at": "2026-12-20T13:31:57.819Z",
+   "status": "published",
    "steps": [
     {
      "id": "e9aeac4a-c4bd-444a-81c7-bf6bcb5cde1f",
      "name": "Email - Dec 20 - Seg 3",
      "ch": "email",
      "date": "2026-12-20",
-     "time": "09:30",
+     "time": "09:00",
      "on_enroll": false,
      "subject": "You've probably experienced a piece of it."
     },
@@ -744,6 +859,33 @@
      "subject": "\"Give Warrior back to Me.\""
     },
     {
+     "id": "38a14551-5d7b-436c-91f5-64303cc38938",
+     "name": "Email - Dec 30 - Seg 3",
+     "ch": "email",
+     "date": "2026-12-30",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "January 1st is the easy part."
+    },
+    {
+     "id": "6d7841c3-dc77-49fc-b31a-fae19d2174b3",
+     "name": "Email - Dec 31 - Seg 3",
+     "ch": "email",
+     "date": "2026-12-31",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "My final letter of 2026."
+    },
+    {
+     "id": "24cd2a80-e7a9-4015-80c0-b11239af81b1",
+     "name": "Email - Jan 1 - Seg 3",
+     "ch": "email",
+     "date": "2027-01-01",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "365 days. One life. What are you going to do with it?"
+    },
+    {
      "id": "bedb3316-9b78-4432-b519-f95802df1e8f",
      "name": "Email - Jan 2 - Seg 3",
      "ch": "email",
@@ -760,16 +902,16 @@
    "label": "1.12 Text",
    "seg": "s3",
    "ch": "sms",
-   "version": 5,
-   "updated_at": "2026-12-20T13:03:58.181Z",
-   "status": "draft",
+   "version": 8,
+   "updated_at": "2026-12-20T13:27:39.644Z",
+   "status": "published",
    "steps": [
     {
      "id": "a38ede87-cd25-4617-96d6-60423f142eac",
      "name": "SMS - Dec 20 - Seg 3",
      "ch": "sms",
      "date": "2026-12-20",
-     "time": "09:30",
+     "time": "09:00",
      "on_enroll": false,
      "text": "Brother, whether you discovered Warrior 14 years ago or 14 days ago, you've never experienced what we just brought together. Take a few minutes this Sunday and ",
      "key": "brother, whether you discovered warrior 14 years a",
@@ -873,6 +1015,39 @@
      "text": "Brother, in 2022 I heard God say, \"Give Warrior back to Me.\" Five words that changed my life. What decision have you been avoiding that could change yours in 20",
      "key": "brother, in 2022 i heard god say, \"give warrior ba",
      "code": "wc-replay3-dec29"
+    },
+    {
+     "id": "dc24d967-cdd3-4db9-a44e-ec24c93ed560",
+     "name": "SMS - Dec 30 - Seg 3",
+     "ch": "sms",
+     "date": "2026-12-30",
+     "time": "07:00",
+     "on_enroll": false,
+     "text": "Brother, January 1st is the easy part. I'm more interested in what happens on a stressful Tuesday morning in February when the motivation disappears. That's why",
+     "key": "brother, january 1st is the easy part. i'm more in",
+     "code": "wc-replay3-dec30"
+    },
+    {
+     "id": "026893a5-3ea0-43c9-8b25-883479dca187",
+     "name": "SMS - Dec 31 - Seg 3",
+     "ch": "sms",
+     "date": "2026-12-31",
+     "time": "07:00",
+     "on_enroll": false,
+     "text": "Brother, tonight I close a 14-year chapter of my life called Wake Up Warrior. Before we cross into another year, I have one question for you... What are you unw",
+     "key": "brother, tonight i close a 14-year chapter of my l",
+     "code": "wc-replay3-dec31"
+    },
+    {
+     "id": "6272fea0-4082-4d6f-ace3-27520a04a65b",
+     "name": "SMS - Jan 1 - Seg 3",
+     "ch": "sms",
+     "date": "2027-01-01",
+     "time": "07:00",
+     "on_enroll": false,
+     "text": "Happy New Year, brother. Yesterday I closed 14 years of Warrior. Today I begin a new chapter with ONE PIVOT. You've got 365 days ahead of you. What game are you",
+     "key": "happy new year, brother. yesterday i closed 14 yea",
+     "code": "wc-replay3-jan01"
     },
     {
      "id": "0b319781-0b53-47a5-a9f2-ac8c707d6469",
