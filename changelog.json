@@ -1,0 +1,15 @@
+[
+  {
+    "v": "1.0",
+    "date": "2026-12-20",
+    "title": "WarriorCon 6 Replay dashboard",
+    "items": [
+      "<b>New dashboard</b> for the WC6 Replay campaign (first sends Dec 19, 2:00 PM ET), built on the WC6 KPI dashboard's design and daily report.",
+      "<b>Segment switch:</b> All / Seg 1 (WC6 ticket holders) / Seg 2 (One Pivot, no WC6) / Seg 3 (general database). Tiles, tables, chart and message list follow it.",
+      "<b>Replay sign-ups</b> (30-day free trial, then $95/month): contacts tagged wc6_home_study_course since the first send, by segment plus \"not in a segment\". Seg 1 links to the One Pivot app, so its sign-ups aren't tracked.",
+      "<b>Texts:</b> sent, delivered and not delivered from each text's real status, split into GHL's Texas SMS safeguard vs carrier / other. Text link clicks show \"pending\" until the GHL key can read redirects.",
+      "<b>What's left</b> reads the plan from the folder \"2.0 - New Campaign\". New steps or new workflows are flagged on the page (amber box) and by a GitHub notice until the plan is re-read.",
+      "Garrett's report is ready by 7:00am ET (8:00pm Manila) every day until Jan 3 (covering Jan 2)."
+    ]
+  }
+]

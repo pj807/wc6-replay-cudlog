@@ -1,0 +1,81 @@
+# Refreshes the WC6 Replay dashboard every 6 hours (data ready by 7am, 1pm, 7pm and 1am ET), and on demand ("Run workflow").
+# Same schedule as the WC6 KPI dashboard. GitHub schedules use UTC; Dec-Jan is EST (UTC-5). Each run starts 45 minutes early
+# because GitHub often starts scheduled runs late.
+# TURN OFF after the Jan 3, 7:00 AM ET report (covering Jan 2):  gh workflow disable "Daily refresh" -R pj807/wc6-replay-cudlog
+name: Daily refresh
+
+on:
+  schedule:
+    - cron: "15 11 * * *"   # 6:15am ET -> data by 7am ET (8pm Manila). Main run: sets yesterday + Garrett's report
+    - cron: "15 17 * * *"   # 12:15pm ET -> data by 1pm
+    - cron: "15 23 * * *"   # 6:15pm ET -> data by 7pm
+    - cron: "15 5 * * *"    # 12:15am ET -> data by 1am (still the previous day in Pacific time)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write   # plan check notice only (opens/updates/closes the "WC6 Replay plan out of date" issue)
+
+concurrency:
+  group: daily-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Private run state (when a sign-up was first seen, for sign-ups GHL can't date). Never committed:
+      # it lives only in the Action cache, which isn't public.
+      - name: Restore private state
+        uses: actions/cache/restore@v4
+        with:
+          path: data/raw/state.json
+          key: replay-state-${{ github.run_id }}
+          restore-keys: replay-state-
+
+      # Read-only GHL key, stored as the repo secret GHL_TOKEN. Never printed.
+      # TEAM_TEST_EMAILS = team/test sign-ups to leave out (secret, so no email is ever in the repo or the log).
+      - name: Pull fresh numbers from GHL
+        env:
+          GHL_TOKEN: ${{ secrets.GHL_TOKEN }}
+          TEAM_TEST_EMAILS: ${{ secrets.TEAM_TEST_EMAILS }}
+        run: python3 -I scripts/pull.py || { echo "First try stopped; trying again in 3 minutes."; sleep 180; python3 -I scripts/pull.py; }
+
+      # If anything private slipped in, the run stops here and nothing is published.
+      - name: Privacy scan
+        run: python3 -I scripts/privacy_scan.py index.html data.json summary.json report.txt config.json changelog.json plan.json
+
+      # Only the three data files change. If any step above failed, this never runs, so the last good data stays live.
+      - name: Publish
+        run: |
+          git config user.name "wc6-replay-refresh-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json summary.json report.txt
+          git diff --cached --quiet && { echo "No changes."; exit 0; }
+          python3 -I scripts/privacy_scan.py
+          git commit -q -m "Daily numbers $(date -u '+%Y-%m-%d %H:%M') UTC"
+          git pull -q --rebase -X theirs
+          git push
+
+      - name: Save private state
+        if: success()
+        uses: actions/cache/save@v4
+        with:
+          path: data/raw/state.json
+          key: replay-state-${{ github.run_id }}
+
+      # Plan check notice: a new replay workflow, an edited one, or sends not in the plan open a
+      # "WC6 Replay plan out of date" issue so GitHub emails PJ. Closed again once the plan is re-read. Never fails the update.
+      - name: Plan check notice
+        if: success()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I scripts/plan_notice.py

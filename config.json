@@ -1,0 +1,120 @@
+{
+  "_note": "WC6 Replay campaign dashboard settings. Totals only. Emails are matched by workflow step ID (GHL per-step stats), never by subject (the TEST workflow reuses the same subjects). Steps and dates come from plan.json (read-only plan read in Chrome); runs never change plan.json.",
+  "location_id": "BDeGaczWUBVqlvyWoI7l",
+  "timezone": "America/Los_Angeles",
+  "display_timezone": "America/New_York",
+  "campaign_start": "2026-12-19",
+  "campaign_start_utc": "2026-12-19T19:00:00.000Z",
+  "_campaign_start_utc": "First sends Dec 19, 2:00 PM ET. Texts, emails and sign-ups before this moment are not counted.",
+  "campaign_end": "2027-01-02",
+  "report_end": "2027-01-03",
+  "_report_end": "The Action runs until the Jan 3, 7:00 AM ET report (covering Jan 2). Turn-off step: README 'Turning it off'.",
+  "update_times_et": ["01:00", "07:00", "13:00", "19:00"],
+  "folder": {
+    "id": "38050eff-931e-4dbb-a82a-6931d52d02fa",
+    "name": "2.0 - New Campaign",
+    "_how": "Every workflow in this folder that sends email or text must be in 'workflows' (with a segment) or in 'excluded'. The official API has no folders, so each run flags workflows not in config whose name matches 'watch_name' and that were created on or after 'watch_created_since'. The Chrome plan read lists the folder itself."
+  },
+  "watch_name": "replay|on.?demand|home.?study|pivot.?protocol|\\bseg ?[0-9]",
+  "watch_created_since": "2026-12-19",
+  "excluded": {
+    "b2304db4-bd7a-4c55-b801-8bcd0ed3aae6": "1.6 - WC6 Replay Buyer > Remove from Seg 2 + 3 (sends nothing)",
+    "ac1282a2-9175-4b03-901e-bbb3dc19cef4": "TEST - WC6 Replay Emails Seg 1-3 (test sends to PJ/Garrett only)",
+    "ac220e27-8f93-4461-b89b-1da39b467664": "3.0 - WC6 Home Study Access Email (buyer access email; used as the sign-up cross-check, not campaign sends)"
+  },
+  "segments": [
+    {
+      "key": "s1",
+      "name": "WC6 ticket holders",
+      "short": "Seg 1",
+      "report_title": "SEG 1 · WC6 TICKET HOLDERS",
+      "contacts": 341,
+      "smart_list": "O4aO9E5tYsmRdlnKL4OE",
+      "link": "One Pivot app (App Store)",
+      "sms_code": "wc-replay1",
+      "signups_tracked": false,
+      "_signups_tracked": "Seg 1's link goes to the One Pivot app, so sign-ups happen in the app and aren't tracked."
+    },
+    {
+      "key": "s2",
+      "name": "One Pivot, no WC6",
+      "short": "Seg 2",
+      "report_title": "SEG 2 · ONE PIVOT, NO WC6",
+      "contacts": 108,
+      "smart_list": "Gw7Fx5N16ugOnrucPBsL",
+      "link": "warriorcon6.com/on-demand#invitation",
+      "sms_code": "wc-replay2",
+      "signups_tracked": true
+    },
+    {
+      "key": "s3",
+      "name": "General database",
+      "short": "Seg 3",
+      "report_title": "SEG 3 · GENERAL DATABASE",
+      "contacts": 230037,
+      "smart_list": "LbdTptiZV2moR4uNZ3Ri",
+      "link": "warriorcon6.com/on-demand#invitation",
+      "sms_code": "wc-replay3",
+      "signups_tracked": true,
+      "note": "About 857 of these contacts are tagged spam. They're still in the segment (not removed)."
+    }
+  ],
+  "_contacts": "Smart-list sizes at the Dec 19, 2:00 PM ET send (no overlap). Fixed; only change by hand.",
+  "workflows": [
+    {"id": "582dda16-b6cd-4b7e-a654-52c95c04768c", "seg": "s1", "ch": "email", "label": "1.0 Email"},
+    {"id": "2e800d9b-c36e-4ae6-8dea-2856fdaa5a3d", "seg": "s1", "ch": "sms", "label": "1.1 Text"},
+    {"id": "0c10944f-96bd-451e-bd73-fb3ef309f73e", "seg": "s2", "ch": "email", "label": "1.2 Email"},
+    {"id": "11bdb405-8c2f-490b-bbfc-53dbbc533981", "seg": "s2", "ch": "sms", "label": "1.3 Text"},
+    {"id": "cf480a96-8071-436b-a21c-fcd9b31835d4", "seg": "s3", "ch": "email", "label": "1.4 Email"},
+    {"id": "4596c3d4-f76b-44aa-a731-0e9badf32805", "seg": "s3", "ch": "sms", "label": "1.5 Text"}
+  ],
+  "_workflows": "To add a new workflow PJ has labelled: python3 -I scripts/plan_build.py <read> --write --new <id>=<seg>:<email|sms>:\"<label>\". A new segment needs its own entry in 'segments' first.",
+  "signups": {
+    "tag": "wc6_home_study_course",
+    "label": "Replay sign-ups",
+    "offer": "WC6 Home Study (replay): 30-day free trial, then $95/month",
+    "trial_days": 30,
+    "price_per_month": 95,
+    "_how": "A sign-up = a contact whose wc6_home_study_course tag was added on or after the campaign start (Weston's checkout adds it; there's no GHL order). The tag had 0 contacts on Dec 19. GHL gives no tag-added date, so the date is the first time the 3.0 access email (sent when the tag is added) went to that contact; if there's none, the first run that sees the tag. Segment = the replay emails/texts the contact got (no overlap); none = 'not in a segment'. Each man once. Team/test contacts are left out by email address, kept OUT of the repo: GitHub secret TEAM_TEST_EMAILS and data/raw/team_test_emails.txt on the Mac (comma or line separated).",
+    "access_workflow": "ac220e27-8f93-4461-b89b-1da39b467664",
+    "access_step": "77ffe676-3248-4442-bfe1-38eb6a104a62",
+    "access_subject": "How to open your WarriorCon 6 Home Study"
+  },
+  "text_clicks": {
+    "_how": "Click counts on the GHL redirects go.wakeupwarrior.com/wc-replay1/2/3 (direct 301s, totals only). The read-only key needs the 'funnels/redirect.readonly' permission; until then the page shows 'pending'. Nothing else changes when it's added.",
+    "scope": "funnels/redirect.readonly"
+  },
+  "thresholds": {
+    "_how": "A number turns red when it goes past these (percent). Unsub/opened/clicked = of delivered; bounce = of sent; text not delivered = of sent; opt-outs = of delivered.",
+    "email_unsub_pct": 0.5,
+    "email_bounce_pct": 2,
+    "sms_optout_pct": 1,
+    "sms_failed_pct": 5
+  },
+  "summary_rules": {
+    "_how": "The three summary lines are picked by these fixed rules every refresh (no AI).",
+    "email_whole_send_share": 0.95,
+    "headline": {
+      "_how": "Replay sign-ups yesterday (Seg 2 + Seg 3 + not in a segment), with the total to date."
+    },
+    "win": {
+      "_how": "1) the segment with the best email click rate to date (min_sends+ delivered); else 2) the best open rate among emails with min_sends+; else 3) the best text delivery rate.",
+      "min_sends": 100
+    },
+    "watch": {
+      "_how": "The metric furthest past its red line in thresholds (to date, by segment and channel), e.g. texts not delivered > 5%. Names the main cause (Texas SMS safeguard vs carrier/other) when one is half or more. If none: 'Nothing needs attention today.'"
+    }
+  },
+  "sent_min": 10,
+  "safety": {
+    "_how": "Stop (publish nothing) if an email step's sends go down by more than the larger of the two margins, if texts sent to date drop by more than the larger of the two margins, or if GHL errors / returns short data.",
+    "sent_drop_ok_count": 5,
+    "sent_drop_ok_pct": 0.5,
+    "texts_drop_ok_count": 10,
+    "texts_drop_ok_pct": 0.1
+  },
+  "ghl_links": {
+    "base": "https://app.gohighlevel.com/v2/location/BDeGaczWUBVqlvyWoI7l",
+    "_how": "Workflow links open the builder (singular /automation/workflow/<id>): turn on Stats view and click Unsubscribed, Bounced or Failed on a step."
+  }
+}
