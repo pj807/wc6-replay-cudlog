@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T02:01:47Z",
- "as_of": "Dec 20, 9:01pm ET",
- "today": "2026-12-20",
- "yesterday": "2026-12-19",
+ "generated_at": "2026-12-21T12:54:19Z",
+ "as_of": "Dec 21, 7:54am ET",
+ "today": "2026-12-21",
+ "yesterday": "2026-12-20",
  "campaign_start": "2026-12-19",
  "campaign_end": "2027-01-02",
- "days_to_go": 13,
+ "days_to_go": 12,
  "update_times_et": [
   "01:00",
   "07:00",
@@ -72,68 +72,68 @@
  "todate": {
   "s1": {
    "email": {
-    "sent": 618,
-    "rated": 618,
-    "delivered": 612,
-    "opened": 254,
-    "clicked": 42,
+    "sent": 927,
+    "rated": 927,
+    "delivered": 919,
+    "opened": 330,
+    "clicked": 49,
     "unsub": 0,
-    "bounced": 6,
-    "ghl_sent": 618,
-    "emails": 2,
-    "whole": 2
+    "bounced": 8,
+    "ghl_sent": 927,
+    "emails": 3,
+    "whole": 3
    },
    "sms": {
-    "sent": 516,
-    "delivered": 462,
-    "failed": 53,
-    "blocked_tx": 32,
+    "sent": 772,
+    "delivered": 686,
+    "failed": 78,
+    "blocked_tx": 48,
     "optouts": 1,
-    "texts": 2
+    "texts": 3
    }
   },
   "s2": {
    "email": {
-    "sent": 182,
-    "rated": 182,
-    "delivered": 182,
-    "opened": 46,
+    "sent": 273,
+    "rated": 273,
+    "delivered": 273,
+    "opened": 59,
     "clicked": 8,
     "unsub": 0,
     "bounced": 0,
-    "ghl_sent": 182,
-    "emails": 2,
-    "whole": 2
+    "ghl_sent": 273,
+    "emails": 3,
+    "whole": 3
    },
    "sms": {
-    "sent": 126,
-    "delivered": 113,
-    "failed": 12,
-    "blocked_tx": 12,
+    "sent": 189,
+    "delivered": 168,
+    "failed": 18,
+    "blocked_tx": 18,
     "optouts": 0,
-    "texts": 2
+    "texts": 3
    }
   },
   "s3": {
    "email": {
-    "sent": 216875,
-    "rated": 216875,
-    "delivered": 214715,
-    "opened": 12241,
-    "clicked": 249,
-    "unsub": 107,
-    "bounced": 2139,
-    "ghl_sent": 216875,
-    "emails": 2,
-    "whole": 2
+    "sent": 242170,
+    "rated": 242170,
+    "delivered": 239693,
+    "opened": 14484,
+    "clicked": 284,
+    "unsub": 114,
+    "bounced": 2438,
+    "ghl_sent": 242170,
+    "emails": 5,
+    "whole": 5
    },
    "sms": {
-    "sent": 11886,
-    "delivered": 9542,
-    "failed": 2270,
-    "blocked_tx": 1750,
-    "optouts": 16,
-    "texts": 2
+    "sent": 14614,
+    "delivered": 11725,
+    "failed": 2798,
+    "blocked_tx": 2195,
+    "optouts": 19,
+    "texts": 3
    }
   }
  },
@@ -143,8 +143,8 @@
     "sent": 309,
     "rated": 309,
     "delivered": 306,
-    "opened": 128,
-    "clicked": 28,
+    "opened": 115,
+    "clicked": 11,
     "unsub": 0,
     "bounced": 3,
     "ghl_sent": 309,
@@ -152,11 +152,11 @@
     "whole": 1
    },
    "sms": {
-    "sent": 259,
+    "sent": 257,
     "delivered": 231,
-    "failed": 28,
+    "failed": 25,
     "blocked_tx": 16,
-    "optouts": 0,
+    "optouts": 1,
     "texts": 1
    }
   },
@@ -165,8 +165,8 @@
     "sent": 91,
     "rated": 91,
     "delivered": 91,
-    "opened": 23,
-    "clicked": 5,
+    "opened": 25,
+    "clicked": 3,
     "unsub": 0,
     "bounced": 0,
     "ghl_sent": 91,
@@ -175,7 +175,7 @@
    },
    "sms": {
     "sent": 63,
-    "delivered": 57,
+    "delivered": 56,
     "failed": 6,
     "blocked_tx": 6,
     "optouts": 0,
@@ -184,24 +184,24 @@
   },
   "s3": {
    "email": {
-    "sent": 108487,
-    "rated": 108487,
-    "delivered": 107389,
-    "opened": 6412,
-    "clicked": 126,
-    "unsub": 48,
-    "bounced": 1094,
-    "ghl_sent": 108487,
+    "sent": 108388,
+    "rated": 108388,
+    "delivered": 107299,
+    "opened": 6436,
+    "clicked": 117,
+    "unsub": 57,
+    "bounced": 1079,
+    "ghl_sent": 108390,
     "emails": 1,
     "whole": 1
    },
    "sms": {
-    "sent": 4868,
-    "delivered": 3894,
-    "failed": 936,
-    "blocked_tx": 705,
-    "optouts": 5,
-    "texts": 1
+    "sent": 9364,
+    "delivered": 7521,
+    "failed": 1786,
+    "blocked_tx": 1427,
+    "optouts": 13,
+    "texts": 2
    }
   }
  },
@@ -219,7 +219,7 @@
    "on_enroll": true,
    "sent": 309,
    "delivered": 306,
-   "opened": 148,
+   "opened": 150,
    "clicked": 33,
    "unsub": 0,
    "bounced": 3,
@@ -244,7 +244,7 @@
    "on_enroll": true,
    "sent": 91,
    "delivered": 91,
-   "opened": 24,
+   "opened": 25,
    "clicked": 5,
    "unsub": 0,
    "bounced": 0,
@@ -269,9 +269,9 @@
    "on_enroll": true,
    "sent": 108487,
    "delivered": 107387,
-   "opened": 7007,
-   "clicked": 141,
-   "unsub": 55,
+   "opened": 7247,
+   "clicked": 144,
+   "unsub": 56,
    "bounced": 1096,
    "complaints": 2,
    "days": {
@@ -294,8 +294,8 @@
    "on_enroll": false,
    "sent": 309,
    "delivered": 306,
-   "opened": 106,
-   "clicked": 9,
+   "opened": 115,
+   "clicked": 11,
    "unsub": 0,
    "bounced": 3,
    "complaints": 0,
@@ -317,17 +317,19 @@
    "date": "2026-12-21",
    "time": "07:00",
    "on_enroll": false,
-   "sent": 0,
-   "delivered": 0,
-   "opened": 0,
-   "clicked": 0,
+   "sent": 309,
+   "delivered": 307,
+   "opened": 65,
+   "clicked": 5,
    "unsub": 0,
-   "bounced": 0,
+   "bounced": 2,
    "complaints": 0,
-   "days": {},
+   "days": {
+    "2026-12-21": 309
+   },
    "day": "2026-12-21",
    "wf_status": "published",
-   "status": "scheduled"
+   "status": "sent"
   },
   {
    "id": "43c7e8e0-e30c-4daf-af65-53668f9be26e",
@@ -618,7 +620,7 @@
    "on_enroll": false,
    "sent": 91,
    "delivered": 91,
-   "opened": 22,
+   "opened": 25,
    "clicked": 3,
    "unsub": 0,
    "bounced": 0,
@@ -641,17 +643,19 @@
    "date": "2026-12-21",
    "time": "07:00",
    "on_enroll": false,
-   "sent": 0,
-   "delivered": 0,
-   "opened": 0,
+   "sent": 91,
+   "delivered": 91,
+   "opened": 9,
    "clicked": 0,
    "unsub": 0,
    "bounced": 0,
    "complaints": 0,
-   "days": {},
+   "days": {
+    "2026-12-21": 91
+   },
    "day": "2026-12-21",
    "wf_status": "published",
-   "status": "scheduled"
+   "status": "sent"
   },
   {
    "id": "0361c924-6536-4da3-9034-c9d6682a3995",
@@ -940,15 +944,16 @@
    "date": "2026-12-20",
    "time": "09:00",
    "on_enroll": false,
-   "sent": 108388,
-   "delivered": 107328,
-   "opened": 5234,
-   "clicked": 108,
-   "unsub": 52,
-   "bounced": 1043,
+   "sent": 108390,
+   "delivered": 107299,
+   "opened": 6436,
+   "clicked": 117,
+   "unsub": 57,
+   "bounced": 1079,
    "complaints": 0,
    "days": {
-    "2026-12-20": 108388
+    "2026-12-20": 108388,
+    "2026-12-21": 2
    },
    "day": "2026-12-20",
    "wf_status": "published",
@@ -965,17 +970,19 @@
    "date": "2026-12-21",
    "time": "07:00",
    "on_enroll": false,
-   "sent": 0,
-   "delivered": 0,
-   "opened": 0,
-   "clicked": 0,
-   "unsub": 0,
-   "bounced": 0,
+   "sent": 25265,
+   "delivered": 24981,
+   "opened": 801,
+   "clicked": 23,
+   "unsub": 1,
+   "bounced": 261,
    "complaints": 0,
-   "days": {},
+   "days": {
+    "2026-12-21": 25265
+   },
    "day": "2026-12-21",
    "wf_status": "published",
-   "status": "scheduled"
+   "status": "sent"
   },
   {
    "id": "df0814c7-9392-4c76-aea0-cc6fcbdd35ee",
@@ -988,15 +995,17 @@
    "date": "2026-12-22",
    "time": "07:00",
    "on_enroll": false,
-   "sent": 0,
-   "delivered": 0,
+   "sent": 1,
+   "delivered": 1,
    "opened": 0,
    "clicked": 0,
    "unsub": 0,
    "bounced": 0,
    "complaints": 0,
-   "days": {},
-   "day": "2026-12-22",
+   "days": {
+    "2026-12-21": 1
+   },
+   "day": "2026-12-21",
    "wf_status": "published",
    "status": "scheduled"
   },
@@ -1254,6 +1263,32 @@
    "status": "scheduled"
   },
   {
+   "id": "494205d9-a7b4-4e34-9448-6cdf1d6998f8:unplanned",
+   "wf": "494205d9-a7b4-4e34-9448-6cdf1d6998f8",
+   "wf_label": "1.11 Email",
+   "seg": "s3",
+   "ch": "email",
+   "name": "Not in the plan yet",
+   "text": "Emails from a step added after the last plan read",
+   "date": null,
+   "time": null,
+   "on_enroll": false,
+   "sent": 27,
+   "delivered": 25,
+   "opened": 0,
+   "clicked": 0,
+   "unsub": 0,
+   "bounced": 2,
+   "complaints": 0,
+   "days": {
+    "2026-12-21": 27
+   },
+   "day": "2026-12-21",
+   "unplanned": true,
+   "wf_status": "published",
+   "status": "sent"
+  },
+  {
    "id": "5bb629d4-da1f-476a-8cf0-afdbd8f34f75",
    "wf": "2e800d9b-c36e-4ae6-8dea-2856fdaa5a3d",
    "wf_label": "1.1 Text",
@@ -1326,14 +1361,14 @@
    "time": "14:00",
    "on_enroll": true,
    "sent": 7134,
-   "delivered": 5721,
+   "delivered": 5722,
    "failed": 1376,
    "blocked_tx": 1066,
    "optouts": 8,
    "days": {
     "2026-12-19": [
      4868,
-     3899,
+     3900,
      939,
      705,
      5
@@ -1392,15 +1427,23 @@
    "date": "2026-12-21",
    "time": "07:00",
    "on_enroll": false,
-   "sent": 0,
-   "delivered": 0,
-   "failed": 0,
-   "blocked_tx": 0,
+   "sent": 256,
+   "delivered": 224,
+   "failed": 25,
+   "blocked_tx": 16,
    "optouts": 0,
-   "days": {},
+   "days": {
+    "2026-12-21": [
+     256,
+     224,
+     25,
+     16,
+     0
+    ]
+   },
    "day": "2026-12-21",
    "wf_status": "published",
-   "status": "scheduled"
+   "status": "sent"
   },
   {
    "id": "014cb7a2-44df-4374-99c0-2a81f4db0a2b",
@@ -1708,15 +1751,23 @@
    "date": "2026-12-21",
    "time": "07:00",
    "on_enroll": false,
-   "sent": 0,
-   "delivered": 0,
-   "failed": 0,
-   "blocked_tx": 0,
+   "sent": 63,
+   "delivered": 55,
+   "failed": 6,
+   "blocked_tx": 6,
    "optouts": 0,
-   "days": {},
+   "days": {
+    "2026-12-21": [
+     63,
+     55,
+     6,
+     6,
+     0
+    ]
+   },
    "day": "2026-12-21",
    "wf_status": "published",
-   "status": "scheduled"
+   "status": "sent"
   },
   {
    "id": "3d67c10f-c718-44ff-9f4d-53a42fbf19d5",
@@ -1994,18 +2045,18 @@
    "date": "2026-12-20",
    "time": "09:00",
    "on_enroll": false,
-   "sent": 4752,
-   "delivered": 3821,
-   "failed": 894,
-   "blocked_tx": 684,
-   "optouts": 8,
+   "sent": 7098,
+   "delivered": 5699,
+   "failed": 1349,
+   "blocked_tx": 1066,
+   "optouts": 10,
    "days": {
     "2026-12-20": [
-     4752,
-     3821,
-     894,
-     684,
-     8
+     7098,
+     5699,
+     1349,
+     1066,
+     10
     ]
    },
    "day": "2026-12-20",
@@ -2024,15 +2075,23 @@
    "date": "2026-12-21",
    "time": "07:00",
    "on_enroll": false,
-   "sent": 0,
-   "delivered": 0,
-   "failed": 0,
-   "blocked_tx": 0,
-   "optouts": 0,
-   "days": {},
+   "sent": 382,
+   "delivered": 304,
+   "failed": 73,
+   "blocked_tx": 63,
+   "optouts": 1,
+   "days": {
+    "2026-12-21": [
+     382,
+     304,
+     73,
+     63,
+     1
+    ]
+   },
    "day": "2026-12-21",
    "wf_status": "published",
-   "status": "scheduled"
+   "status": "sent"
   },
   {
    "id": "df5607e7-8c59-4ea5-a69a-e97b547a635b",
@@ -2304,14 +2363,21 @@
    "d": "2026-12-19",
    "e": 108887,
    "t": 5190,
-   "c": 179,
+   "c": 182,
    "su": 0
   },
   {
    "d": "2026-12-20",
    "e": 108788,
-   "t": 7338,
-   "c": 120,
+   "t": 9684,
+   "c": 131,
+   "su": 0
+  },
+  {
+   "d": "2026-12-21",
+   "e": 25695,
+   "t": 701,
+   "c": 28,
    "su": 0
   }
  ],
@@ -2353,17 +2419,17 @@
  "summary": {
   "headline": {
    "big": "0 replay sign-ups yesterday",
-   "sub": "0 to date (30-day free trial, then $95/month) \u00b7 Sat Dec 19",
+   "sub": "0 to date (30-day free trial, then $95/month) \u00b7 Sun Dec 20",
    "cmp": "No one has the wc6_home_study_course tag yet. Seg 1 signs up inside the app (not tracked)."
   },
   "win": {
-   "big": "Seg 1 clicks best: 6.86%",
+   "big": "Seg 1 clicks best: 5.33%",
    "rule": "best segment by email click rate",
-   "sub": "WC6 ticket holders \u00b7 42 clicks of 612 delivered emails \u00b7 41.5% opened"
+   "sub": "WC6 ticket holders \u00b7 49 clicks of 919 delivered emails \u00b7 35.9% opened"
   },
   "watch": {
    "big": "Seg 3 texts not delivered: 19.1%",
-   "sub": "Above the 5% line \u00b7 2,270 of 11,886 texts \u2014 mostly GHL's Texas SMS safeguard (1,750)",
+   "sub": "Above the 5% line \u00b7 2,798 of 14,614 texts \u2014 mostly GHL's Texas SMS safeguard (2,195)",
    "rule": "furthest past its red line"
   }
  },
@@ -2374,44 +2440,28 @@
    "s1": {
     "email": {
      "planned": 15,
-     "sent": 2,
-     "left": 13,
+     "sent": 3,
+     "left": 12,
      "draft": 0,
      "last": "2027-01-02"
     },
     "sms": {
      "planned": 15,
-     "sent": 2,
-     "left": 13,
+     "sent": 3,
+     "left": 12,
      "draft": 0,
      "last": "2027-01-02"
     },
     "next": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "time": "07:00",
-     "label": "Mon Dec 21, 7:00 AM ET",
+     "label": "Tue Dec 22, 7:00 AM ET",
      "ch": "email",
-     "text": "Would you run your business this way?",
+     "text": "Did you tell the whole truth?",
      "step": "1.7 Email",
      "draft": false
     },
     "upcoming": [
-     {
-      "date": "2026-12-21",
-      "label": "Mon Dec 21, 7:00 AM ET",
-      "ch": "email",
-      "text": "Would you run your business this way?",
-      "step": "1.7 Email",
-      "draft": false
-     },
-     {
-      "date": "2026-12-21",
-      "label": "Mon Dec 21, 7:00 AM ET",
-      "ch": "sms",
-      "text": "Brother, if you presented your 2027 life plan to yourself as the CEO of your life, would y",
-      "step": "1.8 Text",
-      "draft": false
-     },
      {
       "date": "2026-12-22",
       "label": "Tue Dec 22, 7:00 AM ET",
@@ -2609,44 +2659,28 @@
    "s2": {
     "email": {
      "planned": 15,
-     "sent": 2,
-     "left": 13,
+     "sent": 3,
+     "left": 12,
      "draft": 0,
      "last": "2027-01-02"
     },
     "sms": {
      "planned": 15,
-     "sent": 2,
-     "left": 13,
+     "sent": 3,
+     "left": 12,
      "draft": 0,
      "last": "2027-01-02"
     },
     "next": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "time": "07:00",
-     "label": "Mon Dec 21, 7:00 AM ET",
+     "label": "Tue Dec 22, 7:00 AM ET",
      "ch": "email",
-     "text": "You have a business plan. Where's your life plan?",
+     "text": "What if you're Stacking about the wrong problem?",
      "step": "1.9 Email",
      "draft": false
     },
     "upcoming": [
-     {
-      "date": "2026-12-21",
-      "label": "Mon Dec 21, 7:00 AM ET",
-      "ch": "email",
-      "text": "You have a business plan. Where's your life plan?",
-      "step": "1.9 Email",
-      "draft": false
-     },
-     {
-      "date": "2026-12-21",
-      "label": "Mon Dec 21, 7:00 AM ET",
-      "ch": "sms",
-      "text": "Brother, you've probably spent hours planning your business for 2027. How much time have y",
-      "step": "1.10 Text",
-      "draft": false
-     },
      {
       "date": "2026-12-22",
       "label": "Tue Dec 22, 7:00 AM ET",
@@ -2844,44 +2878,28 @@
    "s3": {
     "email": {
      "planned": 15,
-     "sent": 2,
-     "left": 13,
+     "sent": 3,
+     "left": 12,
      "draft": 0,
      "last": "2027-01-02"
     },
     "sms": {
      "planned": 15,
-     "sent": 2,
-     "left": 13,
+     "sent": 3,
+     "left": 12,
      "draft": 0,
      "last": "2027-01-02"
     },
     "next": {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "time": "07:00",
-     "label": "Mon Dec 21, 7:00 AM ET",
+     "label": "Tue Dec 22, 7:00 AM ET",
      "ch": "email",
-     "text": "How much time did you spend planning your business for 2027?",
+     "text": "I'm doing this for my family.",
      "step": "1.11 Email",
      "draft": false
     },
     "upcoming": [
-     {
-      "date": "2026-12-21",
-      "label": "Mon Dec 21, 7:00 AM ET",
-      "ch": "email",
-      "text": "How much time did you spend planning your business for 2027?",
-      "step": "1.11 Email",
-      "draft": false
-     },
-     {
-      "date": "2026-12-21",
-      "label": "Mon Dec 21, 7:00 AM ET",
-      "ch": "sms",
-      "text": "Brother, how much time have you spent planning your business for 2027? Now answer that sam",
-      "step": "1.12 Text",
-      "draft": false
-     },
      {
       "date": "2026-12-22",
       "label": "Tue Dec 22, 7:00 AM ET",
@@ -3080,8 +3098,8 @@
  },
  "today_so_far": {
   "signups": 0,
-  "emails": 108788,
-  "texts": 7338
+  "emails": 25695,
+  "texts": 701
  },
  "not_on_dashboard": {
   "count": 0,
@@ -3098,8 +3116,16 @@
   "stale_after_min": 45
  },
  "plan_check": {
-  "stale": false,
-  "items": [],
+  "stale": true,
+  "items": [
+   {
+    "kind": "unplanned_email",
+    "id": "494205d9-a7b4-4e34-9448-6cdf1d6998f8",
+    "name": "1.11 - WC6 Replay Dec 20 - Jan 2 - Seg 3 Email",
+    "count": 27,
+    "text": "1.11 - WC6 Replay Dec 20 - Jan 2 - Seg 3 Email is sending emails from a step not in the plan (counted in its segment as 'Not in the plan yet')"
+   }
+  ],
   "read_at_utc": "2026-12-20T13:41:57.011Z",
   "read_label": "Dec 20, 8:41am ET",
   "folder": "2.0 - New Campaign"
@@ -3107,17 +3133,17 @@
  "flags": [],
  "frozen": {
   "format": 1,
-  "at": "2026-12-20T11:39:40Z",
-  "as_of": "Dec 20, 6:39am ET",
-  "yesterday": "2026-12-19",
+  "at": "2026-12-21T12:54:19Z",
+  "as_of": "Dec 21, 7:54am ET",
+  "yesterday": "2026-12-20",
   "yesterday_totals": {
    "s1": {
     "email": {
      "sent": 309,
      "rated": 309,
      "delivered": 306,
-     "opened": 128,
-     "clicked": 28,
+     "opened": 115,
+     "clicked": 11,
      "unsub": 0,
      "bounced": 3,
      "ghl_sent": 309,
@@ -3125,11 +3151,11 @@
      "whole": 1
     },
     "sms": {
-     "sent": 259,
+     "sent": 257,
      "delivered": 231,
-     "failed": 28,
+     "failed": 25,
      "blocked_tx": 16,
-     "optouts": 0,
+     "optouts": 1,
      "texts": 1
     }
    },
@@ -3138,8 +3164,8 @@
      "sent": 91,
      "rated": 91,
      "delivered": 91,
-     "opened": 23,
-     "clicked": 5,
+     "opened": 25,
+     "clicked": 3,
      "unsub": 0,
      "bounced": 0,
      "ghl_sent": 91,
@@ -3148,7 +3174,7 @@
     },
     "sms": {
      "sent": 63,
-     "delivered": 57,
+     "delivered": 56,
      "failed": 6,
      "blocked_tx": 6,
      "optouts": 0,
@@ -3157,163 +3183,772 @@
    },
    "s3": {
     "email": {
-     "sent": 108487,
-     "rated": 108487,
-     "delivered": 107389,
-     "opened": 6412,
-     "clicked": 126,
-     "unsub": 48,
-     "bounced": 1094,
-     "ghl_sent": 108487,
+     "sent": 108388,
+     "rated": 108388,
+     "delivered": 107299,
+     "opened": 6436,
+     "clicked": 117,
+     "unsub": 57,
+     "bounced": 1079,
+     "ghl_sent": 108390,
      "emails": 1,
      "whole": 1
     },
     "sms": {
-     "sent": 4868,
-     "delivered": 3894,
-     "failed": 936,
-     "blocked_tx": 705,
-     "optouts": 5,
-     "texts": 1
+     "sent": 9364,
+     "delivered": 7521,
+     "failed": 1786,
+     "blocked_tx": 1427,
+     "optouts": 13,
+     "texts": 2
     }
    }
   },
   "to_yday": {
    "s1": {
     "email": {
-     "sent": 309,
-     "rated": 309,
-     "delivered": 306,
-     "opened": 128,
-     "clicked": 28,
+     "sent": 618,
+     "rated": 618,
+     "delivered": 612,
+     "opened": 265,
+     "clicked": 44,
      "unsub": 0,
-     "bounced": 3,
-     "ghl_sent": 309,
-     "emails": 1,
-     "whole": 1
+     "bounced": 6,
+     "ghl_sent": 618,
+     "emails": 2,
+     "whole": 2
     },
     "sms": {
-     "sent": 259,
-     "delivered": 231,
-     "failed": 28,
-     "blocked_tx": 16,
-     "optouts": 0,
-     "texts": 1
+     "sent": 516,
+     "delivered": 462,
+     "failed": 53,
+     "blocked_tx": 32,
+     "optouts": 1,
+     "texts": 2
     }
    },
    "s2": {
     "email": {
-     "sent": 91,
-     "rated": 91,
-     "delivered": 91,
-     "opened": 23,
-     "clicked": 5,
+     "sent": 182,
+     "rated": 182,
+     "delivered": 182,
+     "opened": 50,
+     "clicked": 8,
      "unsub": 0,
      "bounced": 0,
-     "ghl_sent": 91,
-     "emails": 1,
-     "whole": 1
+     "ghl_sent": 182,
+     "emails": 2,
+     "whole": 2
     },
     "sms": {
-     "sent": 63,
-     "delivered": 57,
-     "failed": 6,
-     "blocked_tx": 6,
+     "sent": 126,
+     "delivered": 113,
+     "failed": 12,
+     "blocked_tx": 12,
      "optouts": 0,
-     "texts": 1
+     "texts": 2
     }
    },
    "s3": {
     "email": {
-     "sent": 108487,
-     "rated": 108487,
-     "delivered": 107389,
-     "opened": 6412,
-     "clicked": 126,
-     "unsub": 48,
-     "bounced": 1094,
-     "ghl_sent": 108487,
-     "emails": 1,
-     "whole": 1
+     "sent": 216875,
+     "rated": 216875,
+     "delivered": 214686,
+     "opened": 13683,
+     "clicked": 261,
+     "unsub": 113,
+     "bounced": 2175,
+     "ghl_sent": 216877,
+     "emails": 2,
+     "whole": 2
     },
     "sms": {
-     "sent": 4868,
-     "delivered": 3894,
-     "failed": 936,
-     "blocked_tx": 705,
-     "optouts": 5,
-     "texts": 1
+     "sent": 14232,
+     "delivered": 11421,
+     "failed": 2725,
+     "blocked_tx": 2132,
+     "optouts": 18,
+     "texts": 2
     }
    }
   },
   "left": {
    "until": "2027-01-02",
-   "plan_read_at": "2026-12-20T11:17:21.734Z",
+   "plan_read_at": "2026-12-20T13:41:57.011Z",
    "segments": {
     "s1": {
      "email": {
-      "planned": 1,
-      "sent": 1,
-      "left": 0,
-      "last": "2026-12-19"
+      "planned": 15,
+      "sent": 3,
+      "left": 12,
+      "draft": 0,
+      "last": "2027-01-02"
      },
      "sms": {
-      "planned": 1,
-      "sent": 1,
-      "left": 0,
-      "last": "2026-12-19"
+      "planned": 15,
+      "sent": 3,
+      "left": 12,
+      "draft": 0,
+      "last": "2027-01-02"
      },
-     "next": null,
-     "upcoming": []
+     "next": {
+      "date": "2026-12-22",
+      "time": "07:00",
+      "label": "Tue Dec 22, 7:00 AM ET",
+      "ch": "email",
+      "text": "Did you tell the whole truth?",
+      "step": "1.7 Email",
+      "draft": false
+     },
+     "upcoming": [
+      {
+       "date": "2026-12-22",
+       "label": "Tue Dec 22, 7:00 AM ET",
+       "ch": "email",
+       "text": "Did you tell the whole truth?",
+       "step": "1.7 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-22",
+       "label": "Tue Dec 22, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, when you completed your Fact Maps, did you tell the whole truth? Or only what you",
+       "step": "1.8 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-23",
+       "label": "Wed Dec 23, 7:00 AM ET",
+       "ch": "email",
+       "text": "What did your Mirror expose?",
+       "step": "1.7 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-23",
+       "label": "Wed Dec 23, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, what did your PIT Mirror reveal that you immediately wanted to defend or explain ",
+       "step": "1.8 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-24",
+       "label": "Thu Dec 24, 7:00 AM ET",
+       "ch": "email",
+       "text": "What did it cost you to win this year?",
+       "step": "1.7 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-24",
+       "label": "Thu Dec 24, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, a Christmas Eve question I've been asking myself... What did it cost me to win th",
+       "step": "1.8 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-25",
+       "label": "Fri Dec 25, 7:00 AM ET",
+       "ch": "email",
+       "text": "The greatest gift under my tree this morning.",
+       "step": "1.7 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-25",
+       "label": "Fri Dec 25, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Merry Christmas, brother. I'm grateful God allowed our paths to intersect during this fina",
+       "step": "1.8 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-26",
+       "label": "Sat Dec 26, 7:00 AM ET",
+       "ch": "email",
+       "text": "Did you give yourself permission to dream?",
+       "step": "1.7 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-26",
+       "label": "Sat Dec 26, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, go back and look at your PEAK Map today. Did you write down what you actually des",
+       "step": "1.8 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-27",
+       "label": "Sun Dec 27, 7:00 AM ET",
+       "ch": "email",
+       "text": "It's December 31, 2027.",
+       "step": "1.7 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-27",
+       "label": "Sun Dec 27, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, imagine it's December 31, 2027, and you've just experienced the greatest year of ",
+       "step": "1.8 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-28",
+       "label": "Mon Dec 28, 7:00 AM ET",
+       "ch": "email",
+       "text": "You can have it all. But can you change it all at once?",
+       "step": "1.7 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-28",
+       "label": "Mon Dec 28, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, have you remained committed to the ONE PIVOT you declared during WarriorCon 6? Or",
+       "step": "1.8 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-29",
+       "label": "Tue Dec 29, 7:00 AM ET",
+       "ch": "email",
+       "text": "It took me four years to make this decision.",
+       "step": "1.7 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-29",
+       "label": "Tue Dec 29, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, in 2022 I heard God say, \"Give Warrior back to Me.\" Four years later, we complete",
+       "step": "1.8 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-30",
+       "label": "Wed Dec 30, 7:00 AM ET",
+       "ch": "email",
+       "text": "It's Tuesday, February 16th, 2027.",
+       "step": "1.7 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-30",
+       "label": "Wed Dec 30, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, imagine it's a Tuesday morning in February. The excitement of January is gone. Wh",
+       "step": "1.8 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-31",
+       "label": "Thu Dec 31, 7:00 AM ET",
+       "ch": "email",
+       "text": "Thank you for being part of the ending.",
+       "step": "1.7 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-31",
+       "label": "Thu Dec 31, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, tonight I close out 14 years of Warrior. Thank you for being part of that journey",
+       "step": "1.8 Text",
+       "draft": false
+      },
+      {
+       "date": "2027-01-01",
+       "label": "Fri Jan 1, 7:00 AM ET",
+       "ch": "email",
+       "text": "Day One.",
+       "step": "1.7 Email",
+       "draft": false
+      },
+      {
+       "date": "2027-01-01",
+       "label": "Fri Jan 1, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Happy New Year, brother. Today is DAY ONE. Open ONE PIVOT, revisit your game, complete you",
+       "step": "1.8 Text",
+       "draft": false
+      },
+      {
+       "date": "2027-01-02",
+       "label": "Sat Jan 2, 7:00 AM ET",
+       "ch": "email",
+       "text": "You've got 48 hours before the world comes calling.",
+       "step": "1.7 Email",
+       "draft": false
+      },
+      {
+       "date": "2027-01-02",
+       "label": "Sat Jan 2, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, before Monday arrives, carve out 60-90 minutes this weekend to review your PIT, P",
+       "step": "1.8 Text",
+       "draft": false
+      }
+     ]
     },
     "s2": {
      "email": {
-      "planned": 1,
-      "sent": 1,
-      "left": 0,
-      "last": "2026-12-19"
+      "planned": 15,
+      "sent": 3,
+      "left": 12,
+      "draft": 0,
+      "last": "2027-01-02"
      },
      "sms": {
-      "planned": 1,
-      "sent": 1,
-      "left": 0,
-      "last": "2026-12-19"
+      "planned": 15,
+      "sent": 3,
+      "left": 12,
+      "draft": 0,
+      "last": "2027-01-02"
      },
-     "next": null,
-     "upcoming": []
+     "next": {
+      "date": "2026-12-22",
+      "time": "07:00",
+      "label": "Tue Dec 22, 7:00 AM ET",
+      "ch": "email",
+      "text": "What if you're Stacking about the wrong problem?",
+      "step": "1.9 Email",
+      "draft": false
+     },
+     "upcoming": [
+      {
+       "date": "2026-12-22",
+       "label": "Tue Dec 22, 7:00 AM ET",
+       "ch": "email",
+       "text": "What if you're Stacking about the wrong problem?",
+       "step": "1.9 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-22",
+       "label": "Tue Dec 22, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, what if the problem you're Stacking about in BUSINESS is connected to something h",
+       "step": "1.10 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-23",
+       "label": "Wed Dec 23, 7:00 AM ET",
+       "ch": "email",
+       "text": "What your wife can see that you can't.",
+       "step": "1.9 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-23",
+       "label": "Wed Dec 23, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, you can see your wife's blind spots. She can probably see yours. But what happens",
+       "step": "1.10 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-24",
+       "label": "Thu Dec 24, 7:00 AM ET",
+       "ch": "email",
+       "text": "A Stack I would invite you to do this Christmas Eve.",
+       "step": "1.9 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-24",
+       "label": "Thu Dec 24, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, I have one invitation for you this Christmas Eve. Open ONE PIVOT and Stack on thi",
+       "step": "1.10 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-25",
+       "label": "Fri Dec 25, 7:00 AM ET",
+       "ch": "email",
+       "text": "Before you ask God for anything else\u2026",
+       "step": "1.9 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-25",
+       "label": "Fri Dec 25, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Merry Christmas, brother. A question for your Stack today... What are you experiencing in ",
+       "step": "1.10 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-26",
+       "label": "Sat Dec 26, 7:00 AM ET",
+       "ch": "email",
+       "text": "Have you ever Stacked about a dream?",
+       "step": "1.9 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-26",
+       "label": "Sat Dec 26, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, when was the last time you opened ONE PIVOT to investigate a dream instead of a p",
+       "step": "1.10 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-27",
+       "label": "Sun Dec 27, 7:00 AM ET",
+       "ch": "email",
+       "text": "A Stack from December 31, 2027.",
+       "step": "1.9 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-27",
+       "label": "Sun Dec 27, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, try something different with your Stack today. Imagine it's December 31, 2027. Wr",
+       "step": "1.10 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-28",
+       "label": "Mon Dec 28, 7:00 AM ET",
+       "ch": "email",
+       "text": "What if your Stacks were all pointing toward ONE thing?",
+       "step": "1.9 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-28",
+       "label": "Mon Dec 28, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, look back at your last 90 days of Stacking. What have you actually been building?",
+       "step": "1.10 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-29",
+       "label": "Tue Dec 29, 7:00 AM ET",
+       "ch": "email",
+       "text": "How many times have you Stacked about the same decision?",
+       "step": "1.9 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-29",
+       "label": "Tue Dec 29, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, how many times have you Stacked about the same problem? What if you've already di",
+       "step": "1.10 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-30",
+       "label": "Wed Dec 30, 7:00 AM ET",
+       "ch": "email",
+       "text": "What will your Stack look like on February 16th?",
+       "step": "1.9 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-30",
+       "label": "Wed Dec 30, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, imagine opening ONE PIVOT on a stressful Tuesday in February and having your dail",
+       "step": "1.10 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-31",
+       "label": "Thu Dec 31, 7:00 AM ET",
+       "ch": "email",
+       "text": "One final Stack before midnight.",
+       "step": "1.9 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-31",
+       "label": "Thu Dec 31, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, one final Stack before midnight. What am I unwilling to carry into 2027? What am ",
+       "step": "1.10 Text",
+       "draft": false
+      },
+      {
+       "date": "2027-01-01",
+       "label": "Fri Jan 1, 7:00 AM ET",
+       "ch": "email",
+       "text": "Your first Stack of 2027.",
+       "step": "1.9 Email",
+       "draft": false
+      },
+      {
+       "date": "2027-01-01",
+       "label": "Fri Jan 1, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Happy New Year, brother. Before your first Stack of 2027, ask yourself... What game am I p",
+       "step": "1.10 Text",
+       "draft": false
+      },
+      {
+       "date": "2027-01-02",
+       "label": "Sat Jan 2, 7:00 AM ET",
+       "ch": "email",
+       "text": "What if Monday morning was different this year?",
+       "step": "1.9 Email",
+       "draft": false
+      },
+      {
+       "date": "2027-01-02",
+       "label": "Sat Jan 2, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, imagine opening ONE PIVOT Monday morning with your 12-week game, January targets ",
+       "step": "1.10 Text",
+       "draft": false
+      }
+     ]
     },
     "s3": {
      "email": {
-      "planned": 1,
-      "sent": 1,
-      "left": 0,
-      "last": "2026-12-19"
+      "planned": 15,
+      "sent": 3,
+      "left": 12,
+      "draft": 0,
+      "last": "2027-01-02"
      },
      "sms": {
-      "planned": 1,
-      "sent": 1,
-      "left": 0,
-      "last": "2026-12-19"
+      "planned": 15,
+      "sent": 3,
+      "left": 12,
+      "draft": 0,
+      "last": "2027-01-02"
      },
-     "next": null,
-     "upcoming": []
+     "next": {
+      "date": "2026-12-22",
+      "time": "07:00",
+      "label": "Tue Dec 22, 7:00 AM ET",
+      "ch": "email",
+      "text": "I'm doing this for my family.",
+      "step": "1.11 Email",
+      "draft": false
+     },
+     "upcoming": [
+      {
+       "date": "2026-12-22",
+       "label": "Tue Dec 22, 7:00 AM ET",
+       "ch": "email",
+       "text": "I'm doing this for my family.",
+       "step": "1.11 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-22",
+       "label": "Tue Dec 22, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, \"I'm doing this for my family\" can be one of the most dangerous stories a success",
+       "step": "1.12 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-23",
+       "label": "Wed Dec 23, 7:00 AM ET",
+       "ch": "email",
+       "text": "The most expensive thing you can't see.",
+       "step": "1.11 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-23",
+       "label": "Wed Dec 23, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, one of the most valuable things men have paid me $100K a year for is a mirror. So",
+       "step": "1.12 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-24",
+       "label": "Thu Dec 24, 7:00 AM ET",
+       "ch": "email",
+       "text": "I can't get yesterday back.",
+       "step": "1.11 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-24",
+       "label": "Thu Dec 24, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, this is my first Christmas as a grandfather. And at 50, I'm asking myself a diffe",
+       "step": "1.12 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-25",
+       "label": "Fri Dec 25, 7:00 AM ET",
+       "ch": "email",
+       "text": "You are living inside of an answered prayer.",
+       "step": "1.11 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-25",
+       "label": "Fri Dec 25, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Merry Christmas, brother. Somewhere inside the life you're living today is something you o",
+       "step": "1.12 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-26",
+       "label": "Sat Dec 26, 7:00 AM ET",
+       "ch": "email",
+       "text": "When did you stop dreaming?",
+       "step": "1.11 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-26",
+       "label": "Sat Dec 26, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, you probably have more resources, experience and influence today than ever before",
+       "step": "1.12 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-27",
+       "label": "Sun Dec 27, 7:00 AM ET",
+       "ch": "email",
+       "text": "It's December 31, 2027. What happened?",
+       "step": "1.11 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-27",
+       "label": "Sun Dec 27, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, imagine it's December 31, 2027. You're scrolling through pictures on your phone, ",
+       "step": "1.12 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-28",
+       "label": "Mon Dec 28, 7:00 AM ET",
+       "ch": "email",
+       "text": "Why you keep changing everything and changing nothing.",
+       "step": "1.11 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-28",
+       "label": "Mon Dec 28, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, before you create another list of 27 things you're going to change in 2027, what ",
+       "step": "1.12 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-29",
+       "label": "Tue Dec 29, 7:00 AM ET",
+       "ch": "email",
+       "text": "\"Give Warrior back to Me.\"",
+       "step": "1.11 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-29",
+       "label": "Tue Dec 29, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, in 2022 I heard God say, \"Give Warrior back to Me.\" Five words that changed my li",
+       "step": "1.12 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-30",
+       "label": "Wed Dec 30, 7:00 AM ET",
+       "ch": "email",
+       "text": "January 1st is the easy part.",
+       "step": "1.11 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-30",
+       "label": "Wed Dec 30, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, January 1st is the easy part. I'm more interested in what happens on a stressful ",
+       "step": "1.12 Text",
+       "draft": false
+      },
+      {
+       "date": "2026-12-31",
+       "label": "Thu Dec 31, 7:00 AM ET",
+       "ch": "email",
+       "text": "My final letter of 2026.",
+       "step": "1.11 Email",
+       "draft": false
+      },
+      {
+       "date": "2026-12-31",
+       "label": "Thu Dec 31, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, tonight I close a 14-year chapter of my life called Wake Up Warrior. Before we cr",
+       "step": "1.12 Text",
+       "draft": false
+      },
+      {
+       "date": "2027-01-01",
+       "label": "Fri Jan 1, 7:00 AM ET",
+       "ch": "email",
+       "text": "365 days. One life. What are you going to do with it?",
+       "step": "1.11 Email",
+       "draft": false
+      },
+      {
+       "date": "2027-01-01",
+       "label": "Fri Jan 1, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Happy New Year, brother. Yesterday I closed 14 years of Warrior. Today I begin a new chapt",
+       "step": "1.12 Text",
+       "draft": false
+      },
+      {
+       "date": "2027-01-02",
+       "label": "Sat Jan 2, 7:00 AM ET",
+       "ch": "email",
+       "text": "You didn't get around to it, did you?",
+       "step": "1.11 Email",
+       "draft": false
+      },
+      {
+       "date": "2027-01-02",
+       "label": "Sat Jan 2, 7:00 AM ET",
+       "ch": "sms",
+       "text": "Brother, never got around to mapping your 2027 over the holidays? You've still got the wee",
+       "step": "1.12 Text",
+       "draft": false
+      }
+     ]
     }
    }
   },
   "summary": {
    "headline": {
     "big": "0 replay sign-ups yesterday",
-    "sub": "0 to date (30-day free trial, then $95/month) \u00b7 Sat Dec 19",
+    "sub": "0 to date (30-day free trial, then $95/month) \u00b7 Sun Dec 20",
     "cmp": "No one has the wc6_home_study_course tag yet. Seg 1 signs up inside the app (not tracked)."
    },
    "win": {
-    "big": "Seg 1 clicks best: 9.15%",
+    "big": "Seg 1 clicks best: 5.33%",
     "rule": "best segment by email click rate",
-    "sub": "WC6 ticket holders \u00b7 28 clicks of 306 delivered emails \u00b7 41.8% opened"
+    "sub": "WC6 ticket holders \u00b7 49 clicks of 919 delivered emails \u00b7 35.9% opened"
    },
    "watch": {
-    "big": "Seg 3 texts not delivered: 19.2%",
-    "sub": "Above the 5% line \u00b7 1,373 of 7,134 texts \u2014 mostly GHL's Texas SMS safeguard (1,066)",
+    "big": "Seg 3 texts not delivered: 19.1%",
+    "sub": "Above the 5% line \u00b7 2,798 of 14,614 texts \u2014 mostly GHL's Texas SMS safeguard (2,195)",
     "rule": "furthest past its red line"
    }
   },
@@ -3338,8 +3973,8 @@
     "none": 0
    }
   },
-  "report": "WarriorCon 6 Replay \u2014 report for Sat Dec 19 (updated Dec 20, 6:39am ET)\n\nSUMMARY\n\u2022 0 replay sign-ups yesterday (0 to date, 13 days to go)\n\u2022 Win: Seg 1 clicks best: 9.15% \u2014 WC6 ticket holders \u00b7 28 clicks of 306 delivered emails \u00b7 41.8% opened\n\u2022 Watch: Seg 3 texts not delivered: 19.2% \u2014 Above the 5% line \u00b7 1,373 of 7,134 texts \u2014 mostly GHL's Texas SMS safeguard (1,066)\n\nLEFT TO SEND (until Jan 2)\nSeg 1: no more sends scheduled yet\nSeg 2: no more sends scheduled yet\nSeg 3: no more sends scheduled yet\n\nSIGN-UPS (30-day free trial): 0 yesterday \u00b7 0 to date \u2014 Seg 2: 0 \u00b7 Seg 3: 0 \u00b7 not in a segment: 0\n\nSEG 1 \u00b7 WC6 TICKET HOLDERS (341) \u2014 link to the One Pivot app, sign-ups not tracked\nEmail: 309 sent \u00b7 41.8% opened \u00b7 9.15% clicked \u00b7 Text: 231 delivered \u00b7 clicks pending \u00b7 texts not delivered 10.8% (16 Texas safeguard)\n\nSEG 2 \u00b7 ONE PIVOT, NO WC6 (108) \u2014 0 sign-ups to date\nEmail: 91 sent \u00b7 25.3% opened \u00b7 5.49% clicked \u00b7 Text: 57 delivered \u00b7 clicks pending \u00b7 texts not delivered 9.5% (6 Texas safeguard)\n\nSEG 3 \u00b7 GENERAL DATABASE (230,037) \u2014 0 sign-ups to date\nEmail: 108,487 sent \u00b7 6.0% opened \u00b7 0.12% clicked \u00b7 Text: 3,894 delivered \u00b7 clicks pending \u00b7 texts not delivered 19.2% (705 Texas safeguard)\n(About 857 of these contacts are tagged spam. They're still in the segment (not removed).)\n\n(To date = through the end of yesterday, Pacific. Opens include Apple Mail auto-opens, so clicks are the better signal.)"
+  "report": "WarriorCon 6 Replay \u2014 report for Sun Dec 20 (updated Dec 21, 7:54am ET)\n\nSUMMARY\n\u2022 0 replay sign-ups yesterday (0 to date, 12 days to go)\n\u2022 Win: Seg 1 clicks best: 5.33% \u2014 WC6 ticket holders \u00b7 49 clicks of 919 delivered emails \u00b7 35.9% opened\n\u2022 Watch: Seg 3 texts not delivered: 19.1% \u2014 Above the 5% line \u00b7 2,798 of 14,614 texts \u2014 mostly GHL's Texas SMS safeguard (2,195)\n\nLEFT TO SEND (until Jan 2)\nSeg 1: 12 emails \u00b7 12 texts \u2014 next: Tue Dec 22, 7:00 AM ET\nSeg 2: 12 emails \u00b7 12 texts \u2014 next: Tue Dec 22, 7:00 AM ET\nSeg 3: 12 emails \u00b7 12 texts \u2014 next: Tue Dec 22, 7:00 AM ET\n\nSIGN-UPS (30-day free trial): 0 yesterday \u00b7 0 to date \u2014 Seg 2: 0 \u00b7 Seg 3: 0 \u00b7 not in a segment: 0\n\nSEG 1 \u00b7 WC6 TICKET HOLDERS (341) \u2014 link to the One Pivot app, sign-ups not tracked\nEmail: 618 sent \u00b7 43.3% opened \u00b7 7.19% clicked \u00b7 Text: 462 delivered \u00b7 clicks pending \u00b7 texts not delivered 10.3% (32 Texas safeguard)\n\nSEG 2 \u00b7 ONE PIVOT, NO WC6 (108) \u2014 0 sign-ups to date\nEmail: 182 sent \u00b7 27.5% opened \u00b7 4.40% clicked \u00b7 Text: 113 delivered \u00b7 clicks pending \u00b7 texts not delivered 9.5% (12 Texas safeguard)\n\nSEG 3 \u00b7 GENERAL DATABASE (230,037) \u2014 0 sign-ups to date\nEmail: 216,875 sent \u00b7 6.4% opened \u00b7 0.12% clicked \u00b7 Text: 11,421 delivered \u00b7 clicks pending \u00b7 texts not delivered 19.1% (2,132 Texas safeguard)\n(About 857 of these contacts are tagged spam. They're still in the segment (not removed).)\n\n(To date = through the end of yesterday, Pacific. Opens include Apple Mail auto-opens, so clicks are the better signal.)"
  },
- "report": "WarriorCon 6 Replay \u2014 report for Sat Dec 19 (updated Dec 20, 6:39am ET)\n\nSUMMARY\n\u2022 0 replay sign-ups yesterday (0 to date, 13 days to go)\n\u2022 Win: Seg 1 clicks best: 9.15% \u2014 WC6 ticket holders \u00b7 28 clicks of 306 delivered emails \u00b7 41.8% opened\n\u2022 Watch: Seg 3 texts not delivered: 19.2% \u2014 Above the 5% line \u00b7 1,373 of 7,134 texts \u2014 mostly GHL's Texas SMS safeguard (1,066)\n\nLEFT TO SEND (until Jan 2)\nSeg 1: no more sends scheduled yet\nSeg 2: no more sends scheduled yet\nSeg 3: no more sends scheduled yet\n\nSIGN-UPS (30-day free trial): 0 yesterday \u00b7 0 to date \u2014 Seg 2: 0 \u00b7 Seg 3: 0 \u00b7 not in a segment: 0\n\nSEG 1 \u00b7 WC6 TICKET HOLDERS (341) \u2014 link to the One Pivot app, sign-ups not tracked\nEmail: 309 sent \u00b7 41.8% opened \u00b7 9.15% clicked \u00b7 Text: 231 delivered \u00b7 clicks pending \u00b7 texts not delivered 10.8% (16 Texas safeguard)\n\nSEG 2 \u00b7 ONE PIVOT, NO WC6 (108) \u2014 0 sign-ups to date\nEmail: 91 sent \u00b7 25.3% opened \u00b7 5.49% clicked \u00b7 Text: 57 delivered \u00b7 clicks pending \u00b7 texts not delivered 9.5% (6 Texas safeguard)\n\nSEG 3 \u00b7 GENERAL DATABASE (230,037) \u2014 0 sign-ups to date\nEmail: 108,487 sent \u00b7 6.0% opened \u00b7 0.12% clicked \u00b7 Text: 3,894 delivered \u00b7 clicks pending \u00b7 texts not delivered 19.2% (705 Texas safeguard)\n(About 857 of these contacts are tagged spam. They're still in the segment (not removed).)\n\n(To date = through the end of yesterday, Pacific. Opens include Apple Mail auto-opens, so clicks are the better signal.)",
- "report_as_of": "Dec 20, 6:39am ET"
+ "report": "WarriorCon 6 Replay \u2014 report for Sun Dec 20 (updated Dec 21, 7:54am ET)\n\nSUMMARY\n\u2022 0 replay sign-ups yesterday (0 to date, 12 days to go)\n\u2022 Win: Seg 1 clicks best: 5.33% \u2014 WC6 ticket holders \u00b7 49 clicks of 919 delivered emails \u00b7 35.9% opened\n\u2022 Watch: Seg 3 texts not delivered: 19.1% \u2014 Above the 5% line \u00b7 2,798 of 14,614 texts \u2014 mostly GHL's Texas SMS safeguard (2,195)\n\nLEFT TO SEND (until Jan 2)\nSeg 1: 12 emails \u00b7 12 texts \u2014 next: Tue Dec 22, 7:00 AM ET\nSeg 2: 12 emails \u00b7 12 texts \u2014 next: Tue Dec 22, 7:00 AM ET\nSeg 3: 12 emails \u00b7 12 texts \u2014 next: Tue Dec 22, 7:00 AM ET\n\nSIGN-UPS (30-day free trial): 0 yesterday \u00b7 0 to date \u2014 Seg 2: 0 \u00b7 Seg 3: 0 \u00b7 not in a segment: 0\n\nSEG 1 \u00b7 WC6 TICKET HOLDERS (341) \u2014 link to the One Pivot app, sign-ups not tracked\nEmail: 618 sent \u00b7 43.3% opened \u00b7 7.19% clicked \u00b7 Text: 462 delivered \u00b7 clicks pending \u00b7 texts not delivered 10.3% (32 Texas safeguard)\n\nSEG 2 \u00b7 ONE PIVOT, NO WC6 (108) \u2014 0 sign-ups to date\nEmail: 182 sent \u00b7 27.5% opened \u00b7 4.40% clicked \u00b7 Text: 113 delivered \u00b7 clicks pending \u00b7 texts not delivered 9.5% (12 Texas safeguard)\n\nSEG 3 \u00b7 GENERAL DATABASE (230,037) \u2014 0 sign-ups to date\nEmail: 216,875 sent \u00b7 6.4% opened \u00b7 0.12% clicked \u00b7 Text: 11,421 delivered \u00b7 clicks pending \u00b7 texts not delivered 19.1% (2,132 Texas safeguard)\n(About 857 of these contacts are tagged spam. They're still in the segment (not removed).)\n\n(To date = through the end of yesterday, Pacific. Opens include Apple Mail auto-opens, so clicks are the better signal.)",
+ "report_as_of": "Dec 21, 7:54am ET"
 }
