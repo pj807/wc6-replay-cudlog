@@ -4,6 +4,12 @@ The version only changes when the page itself changes. Daily data refreshes keep
 New features go up a minor number (1.1, 1.2). Fixes go up a patch number (1.0.1).
 The "What's new" panel on the page reads `changelog.json`, so update both files together.
 
+## v1.1.2 · Text matching fix · Dec 22, 2026
+
+- Texts are matched by each step's own link code alone, so editing a text's wording never drops it. GHL gives no step ID on a text.
+- False "Plan out of date" fixed: an old WC6 text (link wc-day26) was flagged because the contact code in its link happened to contain "wC6". Links are no longer searched for words, and other campaigns' links are ignored.
+- An unmatched text keeps the amber flag, which now names the segment it went to.
+
 ## v1.1.1 · Send times in 12-hour ET · Dec 20, 2026
 
 - Message by message shows send times as 9:00 AM ET / 2:00 PM ET (was 09:00 / 14:00).

@@ -1,5 +1,15 @@
 [
   {
+    "v": "1.1.2",
+    "date": "2026-12-22",
+    "title": "Text matching fix",
+    "items": [
+      "Texts are matched by each step's own link, so editing a text's wording never drops it from the counts.",
+      "A text from an older campaign no longer sets off \"Plan out of date\".",
+      "If a text can't be matched, the warning now says which segment it went to."
+    ]
+  },
+  {
     "v": "1.1.1",
     "date": "2026-12-20",
     "title": "Send times in 12-hour ET",

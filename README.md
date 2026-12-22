@@ -45,7 +45,9 @@ gh workflow disable "Daily refresh" -R pj807/wc6-replay-cudlog
   the last update go to the day of that update. The Dec 19/20 split of the first emails was read once from the message export.
   For a date range, opens/clicks/unsubs/bounces count only emails with 95%+ of their sends inside it (same as WC6).
 - **Texts** (1.1, 1.3, 1.5): each text's status in the conversation history (message export), matched to its plan step by
-  its text. Not GHL's SMS Stats panel, which under-counts failures. **Not delivered** = failed + undelivered, split into
+  the step's **own link code** (one per step), so rewording a text never drops it. GHL's message records carry no workflow or
+  step ID (checked Dec 22), so the link code stands in for it; the Dec 25 Seg 1 text has no link and matches by its opening words.
+  Texts with another campaign's link (wc-dayNN etc.) are ignored. Check: `python3 -I scripts/test_text_match.py`. Not GHL's SMS Stats panel, which under-counts failures. **Not delivered** = failed + undelivered, split into
   **GHL's Texas SMS safeguard** and **carrier / other**. Opt-outs = a STOP reply within 24 hours. Each run re-reads the last 3 days.
 - **Text clicks:** the click counts on the GHL redirects wc-replay1/2/3 (direct 301s, totals only, not tied to people).
   **Pending:** the read-only key needs the GHL permission `funnels/redirect.readonly` (HTTP 401 today). Add it with PJ's OK;
@@ -77,7 +79,7 @@ the wait step before it; a step with no wait sends on enrollment (Dec 19, 2:00 P
 
 - **Plan out of date** (amber box in What's left + GitHub issue "WC6 Replay plan out of date" tagging @pj807): a planned workflow
   edited after the plan was read (new steps, e.g. the Jan 2 sends, show up this way), or unpublished after being live;
-  email sends from a step not in the plan; replay texts whose link code isn't in the plan; a planned send that hasn't gone
+  email sends from a step not in the plan; replay texts that fit no planned step (the flag names the segment they went to); a planned send that hasn't gone
   out 3 hours after its time (published workflows only).
 - **Not on the dashboard yet** (amber box at the top + GitHub issue "WC6 Replay: workflow not on the dashboard yet" tagging @pj807):
   any workflow whose name says Replay or Seg 1/2/3, **or** that was created on/after Dec 19, published **or draft**, that

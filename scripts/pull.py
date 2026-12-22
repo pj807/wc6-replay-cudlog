@@ -7,7 +7,7 @@ which is gitignored and kept between GitHub runs in the Action cache.
 - Emails: GHL per-step email stats, matched by workflow step ID (plan.json), never by subject. The workflow's own total
   is read too, so sends from steps added after the last plan read still count (row "not in the plan yet").
 - Texts: the conversation message export (the real status of every text; GHL's SMS Stats panel under-reports),
-  matched to plan steps by their text. Not delivered = failed + undelivered, split into GHL's Texas SMS safeguard
+  matched to plan steps by each step's own link code (GHL gives no step ID on a text). Not delivered = failed + undelivered, split into GHL's Texas SMS safeguard
   and carrier / other.
 - Sign-ups: contacts with the wc6_home_study_course tag (Weston's checkout adds it). Dated by the 3.0 access email.
 
@@ -229,18 +229,44 @@ CODE_RX = re.compile(r"wc-replay[a-z0-9-]*", re.I)
 
 
 def sms_step(body):
-    """The plan step a text belongs to. Each replay text has its own link code (wc-replayN or wc-replayN-decDD), so the
-    code decides first; a text whose code isn't in the plan is never matched by its words (it's 'not in the plan').
+    """The plan step a text belongs to. GHL's message records carry no workflow or step ID (checked 2026-12-22), so the
+    step's own link code (wc-replayN or wc-replayN-decDD, one per step) stands in for it: rewording a text never drops it.
+    The words are only used if two steps ever share a code. A text whose code isn't in the plan is never matched by words.
     Texts with no link (e.g. Dec 25 Seg 1) match only plan steps that have no link, by their opening words, and only
     if exactly one step fits (two Dec 29 texts open with the same words)."""
     t = norm(body)
     m = CODE_RX.search(t)
     if m:
         c = SMS_BY_CODE.get(m.group(0).lower().rstrip("-."), [])
-        hits = [s for s in c if t.startswith(s["key"][:12])]
+        hits = c if len(c) == 1 else [s for s in c if t.startswith(s["key"][:12])]
         return hits[0] if len(hits) == 1 else None
     hits = [s for s in STEPS if s["ch"] == "sms" and not s.get("code") and s.get("key") and t.startswith(s["key"])]
     return hits[0] if len(hits) == 1 else None
+
+
+URL_RX = re.compile(r"(?:https?://)?go\.wakeupwarrior\.com/\S*|https?://\S+", re.I)
+OTHER_CODE_RX = re.compile(r"go\.wakeupwarrior\.com/wc-(?!replay)[a-z0-9-]+", re.I)   # another campaign's link (wc-dayNN, wc-pmNN, wc-bybNN)
+REPLAY_WORDS = re.compile(r"\bwarriorcon 6\b|\bwc6\b|\breplay\b", re.I)
+
+
+def unplanned_label(m):
+    """Label for a workflow text that looks like this campaign but fits no step, or None. Links are removed before looking for
+    words: a link's contact code can contain 'wC6' by chance (that raised a false flag on 2026-12-21)."""
+    body = m.get("body") or ""
+    code = CODE_RX.search(body)
+    if code:
+        return code.group(0).lower().rstrip("-.")
+    if m.get("source") != "workflow" or OTHER_CODE_RX.search(body):
+        return None
+    words = norm(URL_RX.sub(" ", body))
+    return words[:40] if REPLAY_WORDS.search(words) else None
+
+
+def unplanned_seg(label, contact_seg):
+    """Segment of an unmatched text: from its link code (wc-replayN), else from the contact's other replay texts, else None."""
+    m = re.match(r"wc-replay(\d)", label)
+    k = f"s{m.group(1)}" if m else contact_seg
+    return k if k in SEG else None
 
 
 # ---------------------------------------------------------------- texts
@@ -270,11 +296,17 @@ def read_sms_days(api, first_day, last_day, known_days):
 
 
 def sms_days(rows):
-    """Per plan step, per Pacific day: [sent, delivered, not delivered, Texas-blocked, opt-outs]. Unplanned replay texts by code."""
+    """Per plan step, per Pacific day: [sent, delivered, not delivered, Texas-blocked, opt-outs]. Unplanned replay texts by (label, segment)."""
     per = collections.defaultdict(lambda: collections.defaultdict(lambda: [0, 0, 0, 0, 0]))
     unplanned = collections.Counter()
     last_text = {}   # contact -> (time, step id) of the latest replay text, for STOP replies within 24 hours
     rows = sorted(rows, key=lambda m: m.get("dateAdded") or "")
+    contact_seg = {}
+    for m in rows:
+        if m.get("direction") == "outbound" and m.get("contactId"):
+            s = sms_step(m.get("body") or "")
+            if s:
+                contact_seg[m["contactId"]] = s["seg"]
     for m in rows:
         if m.get("dateAdded", "") < START_UTC:
             continue
@@ -282,8 +314,9 @@ def sms_days(rows):
         if m.get("direction") == "outbound":
             s = sms_step(body)
             if not s:
-                if CODE_RX.search(body) or (m.get("source") == "workflow" and re.search(r"warriorcon 6|wc6|replay", body, re.I)):
-                    unplanned[(CODE_RX.search(body).group(0).lower() if CODE_RX.search(body) else norm(body)[:40])] += 1
+                label = unplanned_label(m)
+                if label:
+                    unplanned[(label, unplanned_seg(label, contact_seg.get(m.get("contactId"))))] += 1
                 continue
             d = pt_day(m["dateAdded"])
             v = per[s["id"]][d]
@@ -426,9 +459,10 @@ def check_workflows(api, wfs, email_extra, unplanned_sms, step_rows, now):
         pw = next(p for p in PLAN["workflows"] if p["id"] == wid)
         items.append({"kind": "unplanned_email", "id": wid, "name": pw["name"],
                       "count": n, "text": f"{pw['name']} is sending emails from a step not in the plan (counted in its segment as 'Not in the plan yet')"})
-    for code, n in unplanned_sms.items():
-        items.append({"kind": "unplanned_sms", "id": None, "name": code,
-                      "count": n, "text": f"Replay texts ({code}) that don't match a planned step are going out (not counted until the plan is re-read)"})
+    for (code, seg), n in sorted(unplanned_sms.items(), key=str):
+        to = f"sent to {SEG[seg]['short']}, {SEG[seg]['name']}" if seg else "segment unknown"
+        items.append({"kind": "unplanned_sms", "id": None, "name": code, "seg": seg,
+                      "count": n, "text": f"Replay texts ({code}) that don't match a planned step are going out, {to} (not counted until the plan is re-read)"})
     for r in step_rows:
         if r["status"] == "scheduled" and r.get("date") and not r.get("on_enroll") and now > send_at(r["date"], r.get("time")) + timedelta(hours=3):
             items.append({"kind": "not_sent", "id": r["wf"], "name": r["wf_label"],
@@ -495,8 +529,8 @@ def main():
             days = {d: v for d, v in old.items() if d < first}
             days.update({d: v for d, v in per.get(s["id"], {}).items()})
             rows.append(sms_row(pw, s, days))
-    for code, n in unplanned_sms.items():
-        log(f"! {n} replay texts not matched to a planned step ({code})")
+    for (code, seg), n in unplanned_sms.items():
+        log(f"! {n} replay texts not matched to a planned step ({code}, {SEG[seg]['short'] if seg else 'segment unknown'})")
 
     # ---- safety: nothing may go down
     stop = safety_check(prev, rows)
