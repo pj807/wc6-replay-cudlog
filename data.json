@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T23:35:36Z",
- "as_of": "Dec 21, 6:35pm ET",
+ "generated_at": "2026-12-22T03:55:54Z",
+ "as_of": "Dec 21, 10:55pm ET",
  "today": "2026-12-21",
  "yesterday": "2026-12-20",
  "campaign_start": "2026-12-19",
@@ -75,7 +75,7 @@
     "sent": 927,
     "rated": 927,
     "delivered": 919,
-    "opened": 392,
+    "opened": 402,
     "clicked": 56,
     "unsub": 0,
     "bounced": 8,
@@ -97,7 +97,7 @@
     "sent": 273,
     "rated": 273,
     "delivered": 273,
-    "opened": 70,
+    "opened": 71,
     "clicked": 11,
     "unsub": 0,
     "bounced": 0,
@@ -116,23 +116,23 @@
   },
   "s3": {
    "email": {
-    "sent": 325198,
-    "rated": 325198,
-    "delivered": 321935,
-    "opened": 22785,
-    "clicked": 412,
-    "unsub": 254,
-    "bounced": 3216,
-    "ghl_sent": 325198,
+    "sent": 325201,
+    "rated": 325201,
+    "delivered": 321900,
+    "opened": 23568,
+    "clicked": 416,
+    "unsub": 265,
+    "bounced": 3260,
+    "ghl_sent": 325201,
     "emails": 4,
     "whole": 4
    },
    "sms": {
-    "sent": 19539,
-    "delivered": 15676,
-    "failed": 3728,
-    "blocked_tx": 2915,
-    "optouts": 33,
+    "sent": 21317,
+    "delivered": 17099,
+    "failed": 4077,
+    "blocked_tx": 3198,
+    "optouts": 35,
     "texts": 3
    }
   }
@@ -219,7 +219,7 @@
    "on_enroll": true,
    "sent": 309,
    "delivered": 306,
-   "opened": 157,
+   "opened": 158,
    "clicked": 34,
    "unsub": 0,
    "bounced": 3,
@@ -269,7 +269,7 @@
    "on_enroll": true,
    "sent": 108487,
    "delivered": 107387,
-   "opened": 7479,
+   "opened": 7518,
    "clicked": 144,
    "unsub": 61,
    "bounced": 1096,
@@ -294,7 +294,7 @@
    "on_enroll": false,
    "sent": 309,
    "delivered": 306,
-   "opened": 123,
+   "opened": 126,
    "clicked": 11,
    "unsub": 0,
    "bounced": 3,
@@ -319,7 +319,7 @@
    "on_enroll": false,
    "sent": 309,
    "delivered": 307,
-   "opened": 112,
+   "opened": 118,
    "clicked": 11,
    "unsub": 0,
    "bounced": 2,
@@ -645,7 +645,7 @@
    "on_enroll": false,
    "sent": 91,
    "delivered": 91,
-   "opened": 18,
+   "opened": 19,
    "clicked": 2,
    "unsub": 0,
    "bounced": 0,
@@ -946,9 +946,9 @@
    "on_enroll": false,
    "sent": 108390,
    "delivered": 107297,
-   "opened": 6827,
+   "opened": 6898,
    "clicked": 125,
-   "unsub": 72,
+   "unsub": 74,
    "bounced": 1081,
    "complaints": 0,
    "days": {
@@ -970,15 +970,15 @@
    "date": "2026-12-21",
    "time": "07:00",
    "on_enroll": false,
-   "sent": 108320,
-   "delivered": 107250,
-   "opened": 8479,
-   "clicked": 143,
-   "unsub": 121,
-   "bounced": 1039,
+   "sent": 108323,
+   "delivered": 107215,
+   "opened": 9152,
+   "clicked": 147,
+   "unsub": 130,
+   "bounced": 1083,
    "complaints": 2,
    "days": {
-    "2026-12-21": 108320
+    "2026-12-21": 108323
    },
    "day": "2026-12-21",
    "wf_status": "published",
@@ -1336,14 +1336,14 @@
    "on_enroll": true,
    "sent": 7134,
    "delivered": 5724,
-   "failed": 1377,
+   "failed": 1378,
    "blocked_tx": 1066,
    "optouts": 8,
    "days": {
     "2026-12-19": [
      4868,
      3902,
-     940,
+     941,
      705,
      5
     ],
@@ -2049,18 +2049,18 @@
    "date": "2026-12-21",
    "time": "07:00",
    "on_enroll": false,
-   "sent": 5307,
-   "delivered": 4244,
-   "failed": 1000,
-   "blocked_tx": 783,
-   "optouts": 14,
+   "sent": 7085,
+   "delivered": 5667,
+   "failed": 1348,
+   "blocked_tx": 1066,
+   "optouts": 16,
    "days": {
     "2026-12-21": [
-     5307,
-     4244,
-     1000,
-     783,
-     14
+     7085,
+     5667,
+     1348,
+     1066,
+     16
     ]
    },
    "day": "2026-12-21",
@@ -2349,9 +2349,9 @@
   },
   {
    "d": "2026-12-21",
-   "e": 108723,
-   "t": 5626,
-   "c": 156,
+   "e": 108726,
+   "t": 7404,
+   "c": 160,
    "su": 0
   }
  ],
@@ -2399,11 +2399,11 @@
   "win": {
    "big": "Seg 1 clicks best: 6.09%",
    "rule": "best segment by email click rate",
-   "sub": "WC6 ticket holders \u00b7 56 clicks of 919 delivered emails \u00b7 42.7% opened"
+   "sub": "WC6 ticket holders \u00b7 56 clicks of 919 delivered emails \u00b7 43.7% opened"
   },
   "watch": {
    "big": "Seg 3 texts not delivered: 19.1%",
-   "sub": "Above the 5% line \u00b7 3,728 of 19,539 texts \u2014 mostly GHL's Texas SMS safeguard (2,915)",
+   "sub": "Above the 5% line \u00b7 4,077 of 21,317 texts \u2014 mostly GHL's Texas SMS safeguard (3,198)",
    "rule": "furthest past its red line"
   }
  },
@@ -3072,8 +3072,8 @@
  },
  "today_so_far": {
   "signups": 0,
-  "emails": 108723,
-  "texts": 5626
+  "emails": 108726,
+  "texts": 7404
  },
  "not_on_dashboard": {
   "count": 0,
