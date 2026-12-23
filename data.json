@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T03:19:19Z",
- "as_of": "Dec 22, 10:19pm ET",
- "today": "2026-12-22",
- "yesterday": "2026-12-21",
+ "generated_at": "2026-12-23T12:14:42Z",
+ "as_of": "Dec 23, 7:14am ET",
+ "today": "2026-12-23",
+ "yesterday": "2026-12-22",
  "campaign_start": "2026-12-19",
  "campaign_end": "2027-01-02",
- "days_to_go": 11,
+ "days_to_go": 10,
  "update_times_et": [
   "01:00",
   "07:00",
@@ -72,68 +72,68 @@
  "todate": {
   "s1": {
    "email": {
-    "sent": 1236,
-    "rated": 1236,
-    "delivered": 1227,
-    "opened": 519,
-    "clicked": 65,
+    "sent": 1544,
+    "rated": 1544,
+    "delivered": 1534,
+    "opened": 568,
+    "clicked": 66,
     "unsub": 1,
-    "bounced": 9,
-    "ghl_sent": 1236,
-    "emails": 4,
-    "whole": 4
+    "bounced": 10,
+    "ghl_sent": 1544,
+    "emails": 5,
+    "whole": 5
    },
    "sms": {
-    "sent": 1027,
-    "delivered": 924,
-    "failed": 103,
-    "blocked_tx": 64,
+    "sent": 1282,
+    "delivered": 1150,
+    "failed": 128,
+    "blocked_tx": 80,
     "optouts": 2,
-    "texts": 4
+    "texts": 5
    }
   },
   "s2": {
    "email": {
-    "sent": 364,
-    "rated": 364,
-    "delivered": 363,
-    "opened": 97,
-    "clicked": 12,
+    "sent": 455,
+    "rated": 455,
+    "delivered": 453,
+    "opened": 103,
+    "clicked": 14,
     "unsub": 0,
-    "bounced": 1,
-    "ghl_sent": 364,
-    "emails": 4,
-    "whole": 4
+    "bounced": 2,
+    "ghl_sent": 455,
+    "emails": 5,
+    "whole": 5
    },
    "sms": {
-    "sent": 252,
-    "delivered": 228,
-    "failed": 24,
-    "blocked_tx": 24,
+    "sent": 315,
+    "delivered": 284,
+    "failed": 30,
+    "blocked_tx": 30,
     "optouts": 0,
-    "texts": 4
+    "texts": 5
    }
   },
   "s3": {
    "email": {
-    "sent": 433334,
-    "rated": 433334,
-    "delivered": 428922,
-    "opened": 31071,
-    "clicked": 537,
-    "unsub": 345,
-    "bounced": 4346,
-    "ghl_sent": 433334,
-    "emails": 4,
-    "whole": 4
+    "sent": 440054,
+    "rated": 440054,
+    "delivered": 435576,
+    "opened": 32094,
+    "clicked": 543,
+    "unsub": 348,
+    "bounced": 4401,
+    "ghl_sent": 440054,
+    "emails": 5,
+    "whole": 5
    },
    "sms": {
-    "sent": 28385,
-    "delivered": 22774,
-    "failed": 5448,
-    "blocked_tx": 4264,
-    "optouts": 42,
-    "texts": 4
+    "sent": 28519,
+    "delivered": 22883,
+    "failed": 5487,
+    "blocked_tx": 4289,
+    "optouts": 44,
+    "texts": 5
    }
   }
  },
@@ -142,21 +142,21 @@
    "email": {
     "sent": 309,
     "rated": 309,
-    "delivered": 307,
-    "opened": 118,
-    "clicked": 11,
-    "unsub": 0,
-    "bounced": 2,
+    "delivered": 308,
+    "opened": 115,
+    "clicked": 3,
+    "unsub": 1,
+    "bounced": 1,
     "ghl_sent": 309,
     "emails": 1,
     "whole": 1
    },
    "sms": {
-    "sent": 256,
-    "delivered": 231,
+    "sent": 255,
+    "delivered": 230,
     "failed": 25,
     "blocked_tx": 16,
-    "optouts": 1,
+    "optouts": 0,
     "texts": 1
    }
   },
@@ -164,18 +164,18 @@
    "email": {
     "sent": 91,
     "rated": 91,
-    "delivered": 91,
-    "opened": 19,
-    "clicked": 3,
+    "delivered": 90,
+    "opened": 22,
+    "clicked": 1,
     "unsub": 0,
-    "bounced": 0,
+    "bounced": 1,
     "ghl_sent": 91,
     "emails": 1,
     "whole": 1
    },
    "sms": {
     "sent": 63,
-    "delivered": 56,
+    "delivered": 57,
     "failed": 6,
     "blocked_tx": 6,
     "optouts": 0,
@@ -184,23 +184,23 @@
   },
   "s3": {
    "email": {
-    "sent": 108326,
-    "rated": 108323,
-    "delivered": 107215,
-    "opened": 9975,
-    "clicked": 151,
-    "unsub": 134,
-    "bounced": 1083,
-    "ghl_sent": 108323,
-    "emails": 3,
+    "sent": 108133,
+    "rated": 108133,
+    "delivered": 107025,
+    "opened": 6613,
+    "clicked": 116,
+    "unsub": 49,
+    "bounced": 1084,
+    "ghl_sent": 108134,
+    "emails": 1,
     "whole": 1
    },
    "sms": {
-    "sent": 7085,
-    "delivered": 5671,
-    "failed": 1349,
+    "sent": 7068,
+    "delivered": 5670,
+    "failed": 1347,
     "blocked_tx": 1066,
-    "optouts": 16,
+    "optouts": 9,
     "texts": 1
    }
   }
@@ -219,7 +219,7 @@
    "on_enroll": true,
    "sent": 309,
    "delivered": 306,
-   "opened": 160,
+   "opened": 161,
    "clicked": 37,
    "unsub": 0,
    "bounced": 3,
@@ -269,9 +269,9 @@
    "on_enroll": true,
    "sent": 108487,
    "delivered": 107387,
-   "opened": 7654,
+   "opened": 7684,
    "clicked": 145,
-   "unsub": 67,
+   "unsub": 68,
    "bounced": 1096,
    "complaints": 2,
    "days": {
@@ -344,7 +344,7 @@
    "on_enroll": false,
    "sent": 309,
    "delivered": 308,
-   "opened": 110,
+   "opened": 115,
    "clicked": 3,
    "unsub": 1,
    "bounced": 1,
@@ -367,17 +367,19 @@
    "date": "2026-12-23",
    "time": "07:00",
    "on_enroll": false,
-   "sent": 0,
-   "delivered": 0,
-   "opened": 0,
-   "clicked": 0,
+   "sent": 308,
+   "delivered": 307,
+   "opened": 43,
+   "clicked": 1,
    "unsub": 0,
-   "bounced": 0,
+   "bounced": 1,
    "complaints": 0,
-   "days": {},
+   "days": {
+    "2026-12-23": 308
+   },
    "day": "2026-12-23",
    "wf_status": "published",
-   "status": "scheduled"
+   "status": "sent"
   },
   {
    "id": "72920c10-1c39-4516-8d33-68b921596cec",
@@ -673,7 +675,7 @@
    "sent": 91,
    "delivered": 90,
    "opened": 22,
-   "clicked": 0,
+   "clicked": 1,
    "unsub": 0,
    "bounced": 1,
    "complaints": 0,
@@ -695,17 +697,19 @@
    "date": "2026-12-23",
    "time": "07:00",
    "on_enroll": false,
-   "sent": 0,
-   "delivered": 0,
-   "opened": 0,
-   "clicked": 0,
+   "sent": 91,
+   "delivered": 90,
+   "opened": 6,
+   "clicked": 1,
    "unsub": 0,
-   "bounced": 0,
+   "bounced": 1,
    "complaints": 0,
-   "days": {},
+   "days": {
+    "2026-12-23": 91
+   },
    "day": "2026-12-23",
    "wf_status": "published",
-   "status": "scheduled"
+   "status": "sent"
   },
   {
    "id": "4a20541d-5bd6-4aa9-908c-932e22a0b054",
@@ -950,7 +954,7 @@
    "on_enroll": false,
    "sent": 108390,
    "delivered": 107297,
-   "opened": 7123,
+   "opened": 7160,
    "clicked": 127,
    "unsub": 78,
    "bounced": 1081,
@@ -976,9 +980,9 @@
    "on_enroll": false,
    "sent": 108323,
    "delivered": 107213,
-   "opened": 10358,
-   "clicked": 151,
-   "unsub": 152,
+   "opened": 10483,
+   "clicked": 152,
+   "unsub": 153,
    "bounced": 1085,
    "complaints": 2,
    "days": {
@@ -1001,9 +1005,9 @@
    "on_enroll": false,
    "sent": 108134,
    "delivered": 107025,
-   "opened": 5936,
-   "clicked": 114,
-   "unsub": 48,
+   "opened": 6613,
+   "clicked": 116,
+   "unsub": 49,
    "bounced": 1084,
    "complaints": 1,
    "days": {
@@ -1025,17 +1029,19 @@
    "date": "2026-12-23",
    "time": "07:00",
    "on_enroll": false,
-   "sent": 0,
-   "delivered": 0,
-   "opened": 0,
-   "clicked": 0,
+   "sent": 6720,
+   "delivered": 6654,
+   "opened": 154,
+   "clicked": 3,
    "unsub": 0,
-   "bounced": 0,
+   "bounced": 55,
    "complaints": 0,
-   "days": {},
+   "days": {
+    "2026-12-23": 6720
+   },
    "day": "2026-12-23",
    "wf_status": "published",
-   "status": "scheduled"
+   "status": "sent"
   },
   {
    "id": "e5f8823f-8297-49f3-bd53-8250f4b62187",
@@ -1341,7 +1347,7 @@
    "on_enroll": true,
    "sent": 7134,
    "delivered": 5727,
-   "failed": 1399,
+   "failed": 1402,
    "blocked_tx": 1066,
    "optouts": 8,
    "days": {
@@ -1355,7 +1361,7 @@
     "2026-12-20": [
      2266,
      1824,
-     438,
+     441,
      361,
      3
     ]
@@ -1466,15 +1472,23 @@
    "date": "2026-12-23",
    "time": "07:00",
    "on_enroll": false,
-   "sent": 0,
-   "delivered": 0,
-   "failed": 0,
-   "blocked_tx": 0,
+   "sent": 255,
+   "delivered": 226,
+   "failed": 25,
+   "blocked_tx": 16,
    "optouts": 0,
-   "days": {},
+   "days": {
+    "2026-12-23": [
+     255,
+     226,
+     25,
+     16,
+     0
+    ]
+   },
    "day": "2026-12-23",
    "wf_status": "published",
-   "status": "scheduled"
+   "status": "sent"
   },
   {
    "id": "f4a3d7de-7666-475b-9c6d-a56889d52034",
@@ -1798,15 +1812,23 @@
    "date": "2026-12-23",
    "time": "07:00",
    "on_enroll": false,
-   "sent": 0,
-   "delivered": 0,
-   "failed": 0,
-   "blocked_tx": 0,
+   "sent": 63,
+   "delivered": 56,
+   "failed": 6,
+   "blocked_tx": 6,
    "optouts": 0,
-   "days": {},
+   "days": {
+    "2026-12-23": [
+     63,
+     56,
+     6,
+     6,
+     0
+    ]
+   },
    "day": "2026-12-23",
    "wf_status": "published",
-   "status": "scheduled"
+   "status": "sent"
   },
   {
    "id": "61f28e80-e9ad-4792-9489-56a107297618",
@@ -2101,17 +2123,17 @@
    "time": "07:00",
    "on_enroll": false,
    "sent": 7068,
-   "delivered": 5660,
-   "failed": 1345,
+   "delivered": 5670,
+   "failed": 1347,
    "blocked_tx": 1066,
-   "optouts": 7,
+   "optouts": 9,
    "days": {
     "2026-12-22": [
      7068,
-     5660,
-     1345,
+     5670,
+     1347,
      1066,
-     7
+     9
     ]
    },
    "day": "2026-12-22",
@@ -2130,15 +2152,23 @@
    "date": "2026-12-23",
    "time": "07:00",
    "on_enroll": false,
-   "sent": 0,
-   "delivered": 0,
-   "failed": 0,
-   "blocked_tx": 0,
+   "sent": 134,
+   "delivered": 99,
+   "failed": 34,
+   "blocked_tx": 25,
    "optouts": 0,
-   "days": {},
+   "days": {
+    "2026-12-23": [
+     134,
+     99,
+     34,
+     25,
+     0
+    ]
+   },
    "day": "2026-12-23",
    "wf_status": "published",
-   "status": "scheduled"
+   "status": "sent"
   },
   {
    "id": "eb72648e-1603-48fd-9e2c-689b1d90c543",
@@ -2380,14 +2410,21 @@
    "d": "2026-12-21",
    "e": 108726,
    "t": 7404,
-   "c": 279,
+   "c": 282,
    "su": 0
   },
   {
    "d": "2026-12-22",
    "e": 108533,
    "t": 7386,
-   "c": 3,
+   "c": 4,
+   "su": 0
+  },
+  {
+   "d": "2026-12-23",
+   "e": 7119,
+   "t": 452,
+   "c": 5,
    "su": 0
   }
  ],
@@ -2429,17 +2466,17 @@
  "summary": {
   "headline": {
    "big": "0 replay sign-ups yesterday",
-   "sub": "0 to date (30-day free trial, then $95/month) \u00b7 Mon Dec 21",
+   "sub": "0 to date (30-day free trial, then $95/month) \u00b7 Tue Dec 22",
    "cmp": "No one has the wc6_home_study_course tag yet. Seg 1 signs up inside the app (not tracked)."
   },
   "win": {
-   "big": "Seg 1 clicks best: 5.30%",
+   "big": "Seg 1 clicks best: 4.30%",
    "rule": "best segment by email click rate",
-   "sub": "WC6 ticket holders \u00b7 65 clicks of 1,227 delivered emails \u00b7 42.3% opened"
+   "sub": "WC6 ticket holders \u00b7 66 clicks of 1,534 delivered emails \u00b7 37.0% opened"
   },
   "watch": {
    "big": "Seg 3 texts not delivered: 19.2%",
-   "sub": "Above the 5% line \u00b7 5,448 of 28,385 texts \u2014 mostly GHL's Texas SMS safeguard (4,264)",
+   "sub": "Above the 5% line \u00b7 5,487 of 28,519 texts \u2014 mostly GHL's Texas SMS safeguard (4,289)",
    "rule": "furthest past its red line"
   }
  },
@@ -2450,44 +2487,28 @@
    "s1": {
     "email": {
      "planned": 15,
-     "sent": 4,
-     "left": 11,
+     "sent": 5,
+     "left": 10,
      "draft": 0,
      "last": "2027-01-02"
     },
     "sms": {
      "planned": 15,
-     "sent": 4,
-     "left": 11,
+     "sent": 5,
+     "left": 10,
      "draft": 0,
      "last": "2027-01-02"
     },
     "next": {
-     "date": "2026-12-23",
+     "date": "2026-12-24",
      "time": "07:00",
-     "label": "Wed Dec 23, 7:00 AM ET",
+     "label": "Thu Dec 24, 7:00 AM ET",
      "ch": "email",
-     "text": "What did your Mirror expose?",
+     "text": "What did it cost you to win this year?",
      "step": "1.7 Email",
      "draft": false
     },
     "upcoming": [
-     {
-      "date": "2026-12-23",
-      "label": "Wed Dec 23, 7:00 AM ET",
-      "ch": "email",
-      "text": "What did your Mirror expose?",
-      "step": "1.7 Email",
-      "draft": false
-     },
-     {
-      "date": "2026-12-23",
-      "label": "Wed Dec 23, 7:00 AM ET",
-      "ch": "sms",
-      "text": "Brother, what did your PIT Mirror reveal that you immediately wanted to defend or explain ",
-      "step": "1.8 Text",
-      "draft": false
-     },
      {
       "date": "2026-12-24",
       "label": "Thu Dec 24, 7:00 AM ET",
@@ -2653,44 +2674,28 @@
    "s2": {
     "email": {
      "planned": 15,
-     "sent": 4,
-     "left": 11,
+     "sent": 5,
+     "left": 10,
      "draft": 0,
      "last": "2027-01-02"
     },
     "sms": {
      "planned": 15,
-     "sent": 4,
-     "left": 11,
+     "sent": 5,
+     "left": 10,
      "draft": 0,
      "last": "2027-01-02"
     },
     "next": {
-     "date": "2026-12-23",
+     "date": "2026-12-24",
      "time": "07:00",
-     "label": "Wed Dec 23, 7:00 AM ET",
+     "label": "Thu Dec 24, 7:00 AM ET",
      "ch": "email",
-     "text": "What your wife can see that you can't.",
+     "text": "A Stack I would invite you to do this Christmas Eve.",
      "step": "1.9 Email",
      "draft": false
     },
     "upcoming": [
-     {
-      "date": "2026-12-23",
-      "label": "Wed Dec 23, 7:00 AM ET",
-      "ch": "email",
-      "text": "What your wife can see that you can't.",
-      "step": "1.9 Email",
-      "draft": false
-     },
-     {
-      "date": "2026-12-23",
-      "label": "Wed Dec 23, 7:00 AM ET",
-      "ch": "sms",
-      "text": "Brother, you can see your wife's blind spots. She can probably see yours. But what happens",
-      "step": "1.10 Text",
-      "draft": false
-     },
      {
       "date": "2026-12-24",
       "label": "Thu Dec 24, 7:00 AM ET",
@@ -2856,44 +2861,28 @@
    "s3": {
     "email": {
      "planned": 15,
-     "sent": 4,
-     "left": 11,
+     "sent": 5,
+     "left": 10,
      "draft": 0,
      "last": "2027-01-02"
     },
     "sms": {
      "planned": 15,
-     "sent": 4,
-     "left": 11,
+     "sent": 5,
+     "left": 10,
      "draft": 0,
      "last": "2027-01-02"
     },
     "next": {
-     "date": "2026-12-23",
+     "date": "2026-12-24",
      "time": "07:00",
-     "label": "Wed Dec 23, 7:00 AM ET",
+     "label": "Thu Dec 24, 7:00 AM ET",
      "ch": "email",
-     "text": "The most expensive thing you can't see.",
+     "text": "I can't get yesterday back.",
      "step": "1.11 Email",
      "draft": false
     },
     "upcoming": [
-     {
-      "date": "2026-12-23",
-      "label": "Wed Dec 23, 7:00 AM ET",
-      "ch": "email",
-      "text": "The most expensive thing you can't see.",
-      "step": "1.11 Email",
-      "draft": false
-     },
-     {
-      "date": "2026-12-23",
-      "label": "Wed Dec 23, 7:00 AM ET",
-      "ch": "sms",
-      "text": "Brother, one of the most valuable things men have paid me $100K a year for is a mirror. So",
-      "step": "1.12 Text",
-      "draft": false
-     },
      {
       "date": "2026-12-24",
       "label": "Thu Dec 24, 7:00 AM ET",
@@ -3060,8 +3049,8 @@
  },
  "today_so_far": {
   "signups": 0,
-  "emails": 108533,
-  "texts": 7386
+  "emails": 7119,
+  "texts": 452
  },
  "not_on_dashboard": {
   "count": 0,
@@ -3087,29 +3076,29 @@
  "flags": [],
  "frozen": {
   "format": 1,
-  "at": "2026-12-22T12:37:47Z",
-  "as_of": "Dec 22, 7:37am ET",
-  "yesterday": "2026-12-21",
+  "at": "2026-12-23T12:14:42Z",
+  "as_of": "Dec 23, 7:14am ET",
+  "yesterday": "2026-12-22",
   "yesterday_totals": {
    "s1": {
     "email": {
      "sent": 309,
      "rated": 309,
-     "delivered": 307,
-     "opened": 118,
-     "clicked": 11,
-     "unsub": 0,
-     "bounced": 2,
+     "delivered": 308,
+     "opened": 115,
+     "clicked": 3,
+     "unsub": 1,
+     "bounced": 1,
      "ghl_sent": 309,
      "emails": 1,
      "whole": 1
     },
     "sms": {
-     "sent": 256,
-     "delivered": 231,
+     "sent": 255,
+     "delivered": 230,
      "failed": 25,
      "blocked_tx": 16,
-     "optouts": 1,
+     "optouts": 0,
      "texts": 1
     }
    },
@@ -3117,18 +3106,18 @@
     "email": {
      "sent": 91,
      "rated": 91,
-     "delivered": 91,
-     "opened": 19,
-     "clicked": 3,
+     "delivered": 90,
+     "opened": 22,
+     "clicked": 1,
      "unsub": 0,
-     "bounced": 0,
+     "bounced": 1,
      "ghl_sent": 91,
      "emails": 1,
      "whole": 1
     },
     "sms": {
      "sent": 63,
-     "delivered": 56,
+     "delivered": 57,
      "failed": 6,
      "blocked_tx": 6,
      "optouts": 0,
@@ -3137,23 +3126,23 @@
    },
    "s3": {
     "email": {
-     "sent": 108326,
-     "rated": 108323,
-     "delivered": 107215,
-     "opened": 9975,
-     "clicked": 151,
-     "unsub": 134,
-     "bounced": 1083,
-     "ghl_sent": 108323,
-     "emails": 3,
+     "sent": 108133,
+     "rated": 108133,
+     "delivered": 107025,
+     "opened": 6613,
+     "clicked": 116,
+     "unsub": 49,
+     "bounced": 1084,
+     "ghl_sent": 108134,
+     "emails": 1,
      "whole": 1
     },
     "sms": {
-     "sent": 7085,
-     "delivered": 5671,
-     "failed": 1349,
+     "sent": 7068,
+     "delivered": 5670,
+     "failed": 1347,
      "blocked_tx": 1066,
-     "optouts": 16,
+     "optouts": 9,
      "texts": 1
     }
    }
@@ -3161,116 +3150,100 @@
   "to_yday": {
    "s1": {
     "email": {
-     "sent": 927,
-     "rated": 927,
-     "delivered": 919,
-     "opened": 405,
-     "clicked": 58,
-     "unsub": 0,
-     "bounced": 8,
-     "ghl_sent": 927,
-     "emails": 3,
-     "whole": 3
-    },
-    "sms": {
-     "sent": 772,
-     "delivered": 694,
-     "failed": 78,
-     "blocked_tx": 48,
-     "optouts": 2,
-     "texts": 3
-    }
-   },
-   "s2": {
-    "email": {
-     "sent": 273,
-     "rated": 273,
-     "delivered": 273,
-     "opened": 71,
-     "clicked": 12,
-     "unsub": 0,
-     "bounced": 0,
-     "ghl_sent": 273,
-     "emails": 3,
-     "whole": 3
-    },
-    "sms": {
-     "sent": 189,
-     "delivered": 169,
-     "failed": 18,
-     "blocked_tx": 18,
-     "optouts": 0,
-     "texts": 3
-    }
-   },
-   "s3": {
-    "email": {
-     "sent": 325201,
-     "rated": 325201,
-     "delivered": 339248,
-     "opened": 25117,
-     "clicked": 430,
-     "unsub": 274,
-     "bounced": 3417,
-     "ghl_sent": 342715,
+     "sent": 1236,
+     "rated": 1236,
+     "delivered": 1227,
+     "opened": 525,
+     "clicked": 65,
+     "unsub": 1,
+     "bounced": 9,
+     "ghl_sent": 1236,
      "emails": 4,
      "whole": 4
     },
     "sms": {
-     "sent": 21317,
-     "delivered": 17103,
-     "failed": 4080,
-     "blocked_tx": 3198,
-     "optouts": 35,
-     "texts": 3
+     "sent": 1027,
+     "delivered": 924,
+     "failed": 103,
+     "blocked_tx": 64,
+     "optouts": 2,
+     "texts": 4
+    }
+   },
+   "s2": {
+    "email": {
+     "sent": 364,
+     "rated": 364,
+     "delivered": 363,
+     "opened": 97,
+     "clicked": 13,
+     "unsub": 0,
+     "bounced": 1,
+     "ghl_sent": 364,
+     "emails": 4,
+     "whole": 4
+    },
+    "sms": {
+     "sent": 252,
+     "delivered": 228,
+     "failed": 24,
+     "blocked_tx": 24,
+     "optouts": 0,
+     "texts": 4
+    }
+   },
+   "s3": {
+    "email": {
+     "sent": 433334,
+     "rated": 433334,
+     "delivered": 428922,
+     "opened": 31940,
+     "clicked": 540,
+     "unsub": 348,
+     "bounced": 4346,
+     "ghl_sent": 433334,
+     "emails": 4,
+     "whole": 4
+    },
+    "sms": {
+     "sent": 28385,
+     "delivered": 22784,
+     "failed": 5453,
+     "blocked_tx": 4264,
+     "optouts": 44,
+     "texts": 4
     }
    }
   },
   "left": {
    "until": "2027-01-02",
-   "plan_read_at": "2026-12-20T13:41:57.011Z",
+   "plan_read_at": "2026-12-22T13:33:28.624Z",
    "segments": {
     "s1": {
      "email": {
       "planned": 15,
-      "sent": 4,
-      "left": 11,
+      "sent": 5,
+      "left": 10,
       "draft": 0,
       "last": "2027-01-02"
      },
      "sms": {
       "planned": 15,
-      "sent": 4,
-      "left": 11,
+      "sent": 5,
+      "left": 10,
       "draft": 0,
       "last": "2027-01-02"
      },
      "next": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "time": "07:00",
-      "label": "Wed Dec 23, 7:00 AM ET",
+      "label": "Thu Dec 24, 7:00 AM ET",
       "ch": "email",
-      "text": "What did your Mirror expose?",
+      "text": "What did it cost you to win this year?",
       "step": "1.7 Email",
       "draft": false
      },
      "upcoming": [
-      {
-       "date": "2026-12-23",
-       "label": "Wed Dec 23, 7:00 AM ET",
-       "ch": "email",
-       "text": "What did your Mirror expose?",
-       "step": "1.7 Email",
-       "draft": false
-      },
-      {
-       "date": "2026-12-23",
-       "label": "Wed Dec 23, 7:00 AM ET",
-       "ch": "sms",
-       "text": "Brother, what did your PIT Mirror reveal that you immediately wanted to defend or explain ",
-       "step": "1.8 Text",
-       "draft": false
-      },
       {
        "date": "2026-12-24",
        "label": "Thu Dec 24, 7:00 AM ET",
@@ -3436,44 +3409,28 @@
     "s2": {
      "email": {
       "planned": 15,
-      "sent": 4,
-      "left": 11,
+      "sent": 5,
+      "left": 10,
       "draft": 0,
       "last": "2027-01-02"
      },
      "sms": {
       "planned": 15,
-      "sent": 4,
-      "left": 11,
+      "sent": 5,
+      "left": 10,
       "draft": 0,
       "last": "2027-01-02"
      },
      "next": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "time": "07:00",
-      "label": "Wed Dec 23, 7:00 AM ET",
+      "label": "Thu Dec 24, 7:00 AM ET",
       "ch": "email",
-      "text": "What your wife can see that you can't.",
+      "text": "A Stack I would invite you to do this Christmas Eve.",
       "step": "1.9 Email",
       "draft": false
      },
      "upcoming": [
-      {
-       "date": "2026-12-23",
-       "label": "Wed Dec 23, 7:00 AM ET",
-       "ch": "email",
-       "text": "What your wife can see that you can't.",
-       "step": "1.9 Email",
-       "draft": false
-      },
-      {
-       "date": "2026-12-23",
-       "label": "Wed Dec 23, 7:00 AM ET",
-       "ch": "sms",
-       "text": "Brother, you can see your wife's blind spots. She can probably see yours. But what happens",
-       "step": "1.10 Text",
-       "draft": false
-      },
       {
        "date": "2026-12-24",
        "label": "Thu Dec 24, 7:00 AM ET",
@@ -3639,44 +3596,28 @@
     "s3": {
      "email": {
       "planned": 15,
-      "sent": 4,
-      "left": 11,
+      "sent": 5,
+      "left": 10,
       "draft": 0,
       "last": "2027-01-02"
      },
      "sms": {
       "planned": 15,
-      "sent": 4,
-      "left": 11,
+      "sent": 5,
+      "left": 10,
       "draft": 0,
       "last": "2027-01-02"
      },
      "next": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "time": "07:00",
-      "label": "Wed Dec 23, 7:00 AM ET",
+      "label": "Thu Dec 24, 7:00 AM ET",
       "ch": "email",
-      "text": "The most expensive thing you can't see.",
+      "text": "I can't get yesterday back.",
       "step": "1.11 Email",
       "draft": false
      },
      "upcoming": [
-      {
-       "date": "2026-12-23",
-       "label": "Wed Dec 23, 7:00 AM ET",
-       "ch": "email",
-       "text": "The most expensive thing you can't see.",
-       "step": "1.11 Email",
-       "draft": false
-      },
-      {
-       "date": "2026-12-23",
-       "label": "Wed Dec 23, 7:00 AM ET",
-       "ch": "sms",
-       "text": "Brother, one of the most valuable things men have paid me $100K a year for is a mirror. So",
-       "step": "1.12 Text",
-       "draft": false
-      },
       {
        "date": "2026-12-24",
        "label": "Thu Dec 24, 7:00 AM ET",
@@ -3844,17 +3785,17 @@
   "summary": {
    "headline": {
     "big": "0 replay sign-ups yesterday",
-    "sub": "0 to date (30-day free trial, then $95/month) \u00b7 Mon Dec 21",
+    "sub": "0 to date (30-day free trial, then $95/month) \u00b7 Tue Dec 22",
     "cmp": "No one has the wc6_home_study_course tag yet. Seg 1 signs up inside the app (not tracked)."
    },
    "win": {
-    "big": "Seg 1 clicks best: 4.89%",
+    "big": "Seg 1 clicks best: 4.30%",
     "rule": "best segment by email click rate",
-    "sub": "WC6 ticket holders \u00b7 60 clicks of 1,227 delivered emails \u00b7 38.0% opened"
+    "sub": "WC6 ticket holders \u00b7 66 clicks of 1,534 delivered emails \u00b7 37.0% opened"
    },
    "watch": {
-    "big": "Seg 3 texts not delivered: 19.1%",
-    "sub": "Above the 5% line \u00b7 4,126 of 21,612 texts \u2014 mostly GHL's Texas SMS safeguard (3,237)",
+    "big": "Seg 3 texts not delivered: 19.2%",
+    "sub": "Above the 5% line \u00b7 5,487 of 28,519 texts \u2014 mostly GHL's Texas SMS safeguard (4,289)",
     "rule": "furthest past its red line"
    }
   },
@@ -3879,8 +3820,8 @@
     "none": 0
    }
   },
-  "report": "WarriorCon 6 Replay \u2014 report for Mon Dec 21 (updated Dec 22, 7:37am ET)\n\nSUMMARY\n\u2022 0 replay sign-ups yesterday (0 to date, 11 days to go)\n\u2022 Win: Seg 1 clicks best: 4.89% \u2014 WC6 ticket holders \u00b7 60 clicks of 1,227 delivered emails \u00b7 38.0% opened\n\u2022 Watch: Seg 3 texts not delivered: 19.1% \u2014 Above the 5% line \u00b7 4,126 of 21,612 texts \u2014 mostly GHL's Texas SMS safeguard (3,237)\n\nLEFT TO SEND (until Jan 2)\nSeg 1: 11 emails \u00b7 11 texts \u2014 next: Wed Dec 23, 7:00 AM ET\nSeg 2: 11 emails \u00b7 11 texts \u2014 next: Wed Dec 23, 7:00 AM ET\nSeg 3: 11 emails \u00b7 11 texts \u2014 next: Wed Dec 23, 7:00 AM ET\n\nSIGN-UPS (30-day free trial): 0 yesterday \u00b7 0 to date \u2014 Seg 2: 0 \u00b7 Seg 3: 0 \u00b7 not in a segment: 0\n\nSEG 1 \u00b7 WC6 TICKET HOLDERS (341) \u2014 link to the One Pivot app, sign-ups not tracked\nEmail: 927 sent \u00b7 44.1% opened \u00b7 6.31% clicked \u00b7 Text: 694 delivered \u00b7 clicks pending \u00b7 texts not delivered 10.1% (48 Texas safeguard)\n\nSEG 2 \u00b7 ONE PIVOT, NO WC6 (108) \u2014 0 sign-ups to date\nEmail: 273 sent \u00b7 26.0% opened \u00b7 4.40% clicked \u00b7 Text: 169 delivered \u00b7 clicks pending \u00b7 texts not delivered 9.5% (18 Texas safeguard)\n\nSEG 3 \u00b7 GENERAL DATABASE (230,037) \u2014 0 sign-ups to date\nEmail: 325,201 sent \u00b7 7.4% opened \u00b7 0.13% clicked \u00b7 Text: 17,103 delivered \u00b7 clicks pending \u00b7 texts not delivered 19.1% (3,198 Texas safeguard)\n(About 857 of these contacts are tagged spam. They're still in the segment (not removed).)\n\n(To date = through the end of yesterday, Pacific. Opens include Apple Mail auto-opens, so clicks are the better signal.)"
+  "report": "WarriorCon 6 Replay \u2014 report for Tue Dec 22 (updated Dec 23, 7:14am ET)\n\nSUMMARY\n\u2022 0 replay sign-ups yesterday (0 to date, 10 days to go)\n\u2022 Win: Seg 1 clicks best: 4.30% \u2014 WC6 ticket holders \u00b7 66 clicks of 1,534 delivered emails \u00b7 37.0% opened\n\u2022 Watch: Seg 3 texts not delivered: 19.2% \u2014 Above the 5% line \u00b7 5,487 of 28,519 texts \u2014 mostly GHL's Texas SMS safeguard (4,289)\n\nLEFT TO SEND (until Jan 2)\nSeg 1: 10 emails \u00b7 10 texts \u2014 next: Thu Dec 24, 7:00 AM ET\nSeg 2: 10 emails \u00b7 10 texts \u2014 next: Thu Dec 24, 7:00 AM ET\nSeg 3: 10 emails \u00b7 10 texts \u2014 next: Thu Dec 24, 7:00 AM ET\n\nSIGN-UPS (30-day free trial): 0 yesterday \u00b7 0 to date \u2014 Seg 2: 0 \u00b7 Seg 3: 0 \u00b7 not in a segment: 0\n\nSEG 1 \u00b7 WC6 TICKET HOLDERS (341) \u2014 link to the One Pivot app, sign-ups not tracked\nEmail: 1,236 sent \u00b7 42.8% opened \u00b7 5.30% clicked \u00b7 Text: 924 delivered \u00b7 clicks pending \u00b7 texts not delivered 10.0% (64 Texas safeguard)\n\nSEG 2 \u00b7 ONE PIVOT, NO WC6 (108) \u2014 0 sign-ups to date\nEmail: 364 sent \u00b7 26.7% opened \u00b7 3.58% clicked \u00b7 Text: 228 delivered \u00b7 clicks pending \u00b7 texts not delivered 9.5% (24 Texas safeguard)\n\nSEG 3 \u00b7 GENERAL DATABASE (230,037) \u2014 0 sign-ups to date\nEmail: 433,334 sent \u00b7 7.4% opened \u00b7 0.13% clicked \u00b7 Text: 22,784 delivered \u00b7 clicks pending \u00b7 texts not delivered 19.2% (4,264 Texas safeguard)\n(About 857 of these contacts are tagged spam. They're still in the segment (not removed).)\n\n(To date = through the end of yesterday, Pacific. Opens include Apple Mail auto-opens, so clicks are the better signal.)"
  },
- "report": "WarriorCon 6 Replay \u2014 report for Mon Dec 21 (updated Dec 22, 7:37am ET)\n\nSUMMARY\n\u2022 0 replay sign-ups yesterday (0 to date, 11 days to go)\n\u2022 Win: Seg 1 clicks best: 4.89% \u2014 WC6 ticket holders \u00b7 60 clicks of 1,227 delivered emails \u00b7 38.0% opened\n\u2022 Watch: Seg 3 texts not delivered: 19.1% \u2014 Above the 5% line \u00b7 4,126 of 21,612 texts \u2014 mostly GHL's Texas SMS safeguard (3,237)\n\nLEFT TO SEND (until Jan 2)\nSeg 1: 11 emails \u00b7 11 texts \u2014 next: Wed Dec 23, 7:00 AM ET\nSeg 2: 11 emails \u00b7 11 texts \u2014 next: Wed Dec 23, 7:00 AM ET\nSeg 3: 11 emails \u00b7 11 texts \u2014 next: Wed Dec 23, 7:00 AM ET\n\nSIGN-UPS (30-day free trial): 0 yesterday \u00b7 0 to date \u2014 Seg 2: 0 \u00b7 Seg 3: 0 \u00b7 not in a segment: 0\n\nSEG 1 \u00b7 WC6 TICKET HOLDERS (341) \u2014 link to the One Pivot app, sign-ups not tracked\nEmail: 927 sent \u00b7 44.1% opened \u00b7 6.31% clicked \u00b7 Text: 694 delivered \u00b7 clicks pending \u00b7 texts not delivered 10.1% (48 Texas safeguard)\n\nSEG 2 \u00b7 ONE PIVOT, NO WC6 (108) \u2014 0 sign-ups to date\nEmail: 273 sent \u00b7 26.0% opened \u00b7 4.40% clicked \u00b7 Text: 169 delivered \u00b7 clicks pending \u00b7 texts not delivered 9.5% (18 Texas safeguard)\n\nSEG 3 \u00b7 GENERAL DATABASE (230,037) \u2014 0 sign-ups to date\nEmail: 325,201 sent \u00b7 7.4% opened \u00b7 0.13% clicked \u00b7 Text: 17,103 delivered \u00b7 clicks pending \u00b7 texts not delivered 19.1% (3,198 Texas safeguard)\n(About 857 of these contacts are tagged spam. They're still in the segment (not removed).)\n\n(To date = through the end of yesterday, Pacific. Opens include Apple Mail auto-opens, so clicks are the better signal.)",
- "report_as_of": "Dec 22, 7:37am ET"
+ "report": "WarriorCon 6 Replay \u2014 report for Tue Dec 22 (updated Dec 23, 7:14am ET)\n\nSUMMARY\n\u2022 0 replay sign-ups yesterday (0 to date, 10 days to go)\n\u2022 Win: Seg 1 clicks best: 4.30% \u2014 WC6 ticket holders \u00b7 66 clicks of 1,534 delivered emails \u00b7 37.0% opened\n\u2022 Watch: Seg 3 texts not delivered: 19.2% \u2014 Above the 5% line \u00b7 5,487 of 28,519 texts \u2014 mostly GHL's Texas SMS safeguard (4,289)\n\nLEFT TO SEND (until Jan 2)\nSeg 1: 10 emails \u00b7 10 texts \u2014 next: Thu Dec 24, 7:00 AM ET\nSeg 2: 10 emails \u00b7 10 texts \u2014 next: Thu Dec 24, 7:00 AM ET\nSeg 3: 10 emails \u00b7 10 texts \u2014 next: Thu Dec 24, 7:00 AM ET\n\nSIGN-UPS (30-day free trial): 0 yesterday \u00b7 0 to date \u2014 Seg 2: 0 \u00b7 Seg 3: 0 \u00b7 not in a segment: 0\n\nSEG 1 \u00b7 WC6 TICKET HOLDERS (341) \u2014 link to the One Pivot app, sign-ups not tracked\nEmail: 1,236 sent \u00b7 42.8% opened \u00b7 5.30% clicked \u00b7 Text: 924 delivered \u00b7 clicks pending \u00b7 texts not delivered 10.0% (64 Texas safeguard)\n\nSEG 2 \u00b7 ONE PIVOT, NO WC6 (108) \u2014 0 sign-ups to date\nEmail: 364 sent \u00b7 26.7% opened \u00b7 3.58% clicked \u00b7 Text: 228 delivered \u00b7 clicks pending \u00b7 texts not delivered 9.5% (24 Texas safeguard)\n\nSEG 3 \u00b7 GENERAL DATABASE (230,037) \u2014 0 sign-ups to date\nEmail: 433,334 sent \u00b7 7.4% opened \u00b7 0.13% clicked \u00b7 Text: 22,784 delivered \u00b7 clicks pending \u00b7 texts not delivered 19.2% (4,264 Texas safeguard)\n(About 857 of these contacts are tagged spam. They're still in the segment (not removed).)\n\n(To date = through the end of yesterday, Pacific. Opens include Apple Mail auto-opens, so clicks are the better signal.)",
+ "report_as_of": "Dec 23, 7:14am ET"
 }

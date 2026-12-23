@@ -1,25 +1,25 @@
-WarriorCon 6 Replay — report for Mon Dec 21 (updated Dec 22, 7:37am ET)
+WarriorCon 6 Replay — report for Tue Dec 22 (updated Dec 23, 7:14am ET)
 
 SUMMARY
-• 0 replay sign-ups yesterday (0 to date, 11 days to go)
-• Win: Seg 1 clicks best: 4.89% — WC6 ticket holders · 60 clicks of 1,227 delivered emails · 38.0% opened
-• Watch: Seg 3 texts not delivered: 19.1% — Above the 5% line · 4,126 of 21,612 texts — mostly GHL's Texas SMS safeguard (3,237)
+• 0 replay sign-ups yesterday (0 to date, 10 days to go)
+• Win: Seg 1 clicks best: 4.30% — WC6 ticket holders · 66 clicks of 1,534 delivered emails · 37.0% opened
+• Watch: Seg 3 texts not delivered: 19.2% — Above the 5% line · 5,487 of 28,519 texts — mostly GHL's Texas SMS safeguard (4,289)
 
 LEFT TO SEND (until Jan 2)
-Seg 1: 11 emails · 11 texts — next: Wed Dec 23, 7:00 AM ET
-Seg 2: 11 emails · 11 texts — next: Wed Dec 23, 7:00 AM ET
-Seg 3: 11 emails · 11 texts — next: Wed Dec 23, 7:00 AM ET
+Seg 1: 10 emails · 10 texts — next: Thu Dec 24, 7:00 AM ET
+Seg 2: 10 emails · 10 texts — next: Thu Dec 24, 7:00 AM ET
+Seg 3: 10 emails · 10 texts — next: Thu Dec 24, 7:00 AM ET
 
 SIGN-UPS (30-day free trial): 0 yesterday · 0 to date — Seg 2: 0 · Seg 3: 0 · not in a segment: 0
 
 SEG 1 · WC6 TICKET HOLDERS (341) — link to the One Pivot app, sign-ups not tracked
-Email: 927 sent · 44.1% opened · 6.31% clicked · Text: 694 delivered · clicks pending · texts not delivered 10.1% (48 Texas safeguard)
+Email: 1,236 sent · 42.8% opened · 5.30% clicked · Text: 924 delivered · clicks pending · texts not delivered 10.0% (64 Texas safeguard)
 
 SEG 2 · ONE PIVOT, NO WC6 (108) — 0 sign-ups to date
-Email: 273 sent · 26.0% opened · 4.40% clicked · Text: 169 delivered · clicks pending · texts not delivered 9.5% (18 Texas safeguard)
+Email: 364 sent · 26.7% opened · 3.58% clicked · Text: 228 delivered · clicks pending · texts not delivered 9.5% (24 Texas safeguard)
 
 SEG 3 · GENERAL DATABASE (230,037) — 0 sign-ups to date
-Email: 325,201 sent · 7.4% opened · 0.13% clicked · Text: 17,103 delivered · clicks pending · texts not delivered 19.1% (3,198 Texas safeguard)
+Email: 433,334 sent · 7.4% opened · 0.13% clicked · Text: 22,784 delivered · clicks pending · texts not delivered 19.2% (4,264 Texas safeguard)
 (About 857 of these contacts are tagged spam. They're still in the segment (not removed).)
 
 (To date = through the end of yesterday, Pacific. Opens include Apple Mail auto-opens, so clicks are the better signal.)
