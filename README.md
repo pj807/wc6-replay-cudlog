@@ -19,6 +19,9 @@ segment per day, links wc-replayN-decDD. 1.6 (auto-remove buyers) and the TEST w
 
 - **4 times a day:** the GitHub Action "Daily refresh" puts fresh numbers on the page by 7am, 1pm, 7pm and 1am Eastern
   (7am ET = 8pm Manila). Each run starts 45 minutes early (11:15, 17:15, 23:15, 05:15 UTC). If a pull stops, it waits 3 minutes and tries once more.
+- **Backup:** if an update hasn't produced fresh data 30 minutes later (1:30am, 7:30am, 1:30pm, 7:30pm ET), the Action "Backup check" starts it again,
+  and once more 30 minutes after that. GitHub starts timed runs late, so it looks about every 10 minutes and can itself be late.
+  It stops by itself after the Jan 3, 7:00 AM ET report.
 - **Any time:** on GitHub, Actions tab → Daily refresh → Run workflow.
 - **From your Mac:** `./refresh.sh` in this folder (`FULL=1 ./refresh.sh` re-reads every text since Dec 19).
 

@@ -1,0 +1,29 @@
+# Backup for "Daily refresh": if an update (1am, 7am, 1pm, 7pm ET) hasn't produced fresh data 30 minutes later, start it again,
+# and once more 30 minutes after that. Rules and tests: scripts/backup_check.py. GitHub starts timed runs hours late, so this
+# looks every 10 minutes (whenever GitHub lets it) instead of only at :30 and :00. It never reads GHL or changes data itself.
+# Stops by itself after the Jan 3, 7:00 AM ET report. Off switch:  gh workflow disable "Backup check" -R pj807/wc6-replay-cudlog
+name: Backup check
+
+on:
+  schedule:
+    - cron: "3-59/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write   # only to start "Daily refresh"
+
+concurrency:
+  group: backup-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start the update again if it's missing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I scripts/backup_check.py
