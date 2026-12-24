@@ -1,25 +1,26 @@
-WarriorCon 6 Replay — report for Tue Dec 22 (updated Dec 23, 7:14am ET)
+WarriorCon 6 Replay — report for Wed Dec 23 (updated Dec 24, 7:22am ET)
 
 SUMMARY
-• 0 replay sign-ups yesterday (0 to date, 10 days to go)
-• Win: Seg 1 clicks best: 4.30% — WC6 ticket holders · 66 clicks of 1,534 delivered emails · 37.0% opened
-• Watch: Seg 3 texts not delivered: 19.2% — Above the 5% line · 5,487 of 28,519 texts — mostly GHL's Texas SMS safeguard (4,289)
+• 16 replay sign-ups yesterday (16 to date, 9 days to go)
+• Win: Seg 1 clicks best: 3.80% — WC6 ticket holders · 70 clicks of 1,841 delivered emails · 36.7% opened
+• Watch: Seg 3 texts not delivered: 19.3% — Above the 5% line · 6,826 of 35,444 texts — mostly GHL's Texas SMS safeguard (5,330)
 
 LEFT TO SEND (until Jan 2)
-Seg 1: 10 emails · 10 texts — next: Thu Dec 24, 7:00 AM ET
-Seg 2: 10 emails · 10 texts — next: Thu Dec 24, 7:00 AM ET
-Seg 3: 10 emails · 10 texts — next: Thu Dec 24, 7:00 AM ET
+Seg 1: 9 emails · 9 texts — next: Fri Dec 25, 7:00 AM ET
+Seg 2: 9 emails · 9 texts — next: Fri Dec 25, 7:00 AM ET
+Seg 3: 9 emails · 10 texts — next: Thu Dec 24, 7:00 AM ET
 
-SIGN-UPS (30-day free trial): 0 yesterday · 0 to date — Seg 2: 0 · Seg 3: 0 · not in a segment: 0
+SIGN-UPS (30-day free trial): 16 yesterday · 16 to date — Seg 1: 2 · Seg 2: 3 · Seg 3: 10 · not in a segment: 1
+(16 of these were tagged together on Dec 23, 8:28pm ET, so their real sign-up days may be earlier.)
 
-SEG 1 · WC6 TICKET HOLDERS (341) — link to the One Pivot app, app sign-ups not tracked
-Email: 1,236 sent · 42.8% opened · 5.30% clicked · Text: 924 delivered · clicks pending · texts not delivered 10.0% (64 Texas safeguard)
+SEG 1 · WC6 TICKET HOLDERS (341) — link to the One Pivot app, app sign-ups not tracked · 2 replay sign-ups to date
+Email: 1,544 sent · 41.1% opened · 4.56% clicked · Text: 1,154 delivered · clicks pending · texts not delivered 10.0% (80 Texas safeguard)
 
-SEG 2 · ONE PIVOT, NO WC6 (108) — 0 sign-ups to date
-Email: 364 sent · 26.7% opened · 3.58% clicked · Text: 228 delivered · clicks pending · texts not delivered 9.5% (24 Texas safeguard)
+SEG 2 · ONE PIVOT, NO WC6 (108) — 3 sign-ups to date
+Email: 455 sent · 26.0% opened · 3.53% clicked · Text: 285 delivered · clicks pending · texts not delivered 9.5% (30 Texas safeguard)
 
-SEG 3 · GENERAL DATABASE (230,037) — 0 sign-ups to date
-Email: 433,334 sent · 7.4% opened · 0.13% clicked · Text: 22,784 delivered · clicks pending · texts not delivered 19.2% (4,264 Texas safeguard)
+SEG 3 · GENERAL DATABASE (230,037) — 10 sign-ups to date
+Email: 541,404 sent · 7.2% opened · 0.12% clicked · Text: 28,461 delivered · clicks pending · texts not delivered 19.3% (5,330 Texas safeguard)
 (From Dec 24, Seg 3 emails go to the 110,348 reachable contacts (1.14) and texts to 6,876 (1.13). Contacts tagged spam (about 857) are left out from then on.)
 
 (To date = through the end of yesterday, Pacific. Opens include Apple Mail auto-opens, so clicks are the better signal.)
