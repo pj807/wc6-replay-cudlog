@@ -64,7 +64,7 @@
       "link": "warriorcon6.com/on-demand#invitation",
       "sms_code": "wc-replay3",
       "signups_tracked": true,
-      "note": "About 857 of these contacts are tagged spam. They're still in the segment (not removed).",
+      "note": "From Dec 24, Seg 3 emails go to the 110,348 reachable contacts (1.14) and texts to 6,876 (1.13). Contacts tagged spam (about 857) are left out from then on.",
       "email_note": "Why the Dec 19 email reached 108,487 of 230,037: GHL skips contacts it can't email. Seg 3 is nearly the whole account, and account-wide about 98,600 contacts have email DND on (unsubscribed or turned off) and about 20,500 have an email GHL marked invalid; ~450 have no email. That leaves about 110,000 reachable, so the 108,487 sends are close to everyone GHL could email (the execution log shows the rest as 'Skipped \u2014 DND is on for Email'). Read-only check, Dec 20.",
       "email_reachable_approx": 110450
     }
@@ -135,13 +135,29 @@
       "id": "494205d9-a7b4-4e34-9448-6cdf1d6998f8",
       "seg": "s3",
       "ch": "email",
-      "label": "1.11 Email"
+      "label": "1.11 Email",
+      "retired_after": "2026-12-23",
+      "replaced_by": "1.14 Email"
     },
     {
       "id": "a4d1d866-173a-475d-a9ce-90c1481795a0",
       "seg": "s3",
       "ch": "sms",
-      "label": "1.12 Text"
+      "label": "1.12 Text",
+      "retired_after": "2026-12-23",
+      "replaced_by": "1.13 Text"
+    },
+    {
+      "id": "e6b788e8-19ce-4ee5-a186-60cacd930c5c",
+      "seg": "s3",
+      "ch": "sms",
+      "label": "1.13 Text"
+    },
+    {
+      "id": "d852b129-770a-486b-89dd-8661b3d9368b",
+      "seg": "s3",
+      "ch": "email",
+      "label": "1.14 Email"
     }
   ],
   "_workflows": "To add a new workflow PJ has labelled: python3 -I scripts/plan_build.py <read> --write --new <id>=<seg>:<email|sms>:\"<label>\". A new segment needs its own entry in 'segments' first. 1.7-1.12 published Dec 20: 14 sends each, Dec 20 9:00 AM ET then Dec 21 - Jan 2 7:00 AM ET (Seg 3 enrolled by 2 bulk actions from ~8:35 AM ET).",
@@ -197,5 +213,6 @@
   "exclude_name_prefix": "TEST",
   "_exclude_name_prefix": "Any workflow whose name starts with TEST is left out (test sends only), even if its ID isn't listed in 'excluded'. All TEST workflows were deleted Dec 20; the rule stays.",
   "stale_after_min": 45,
-  "_stale_after_min": "The page shows the 'data out of date' banner when the newest data is older than the last scheduled update (1am/7am/1pm/7pm ET) and that update is this many minutes late."
+  "_stale_after_min": "The page shows the 'data out of date' banner when the newest data is older than the last scheduled update (1am/7am/1pm/7pm ET) and that update is this many minutes late.",
+  "_retired": "retired_after = last send day of a workflow that was replaced (set to Draft in GHL). plan_build.py keeps its steps up to that day and drops the later ones; pull.py flags it if it's ever published again (contacts are still parked in it = double sends)."
 }

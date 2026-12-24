@@ -1,5 +1,5 @@
 {
- "read_at_utc": "2026-12-22T13:33:28.624Z",
+ "read_at_utc": "2026-12-24T07:28:30.719Z",
  "folder_id": "38050eff-931e-4dbb-a82a-6931d52d02fa",
  "folder_name": "2.0 - New Campaign",
  "folder_ids": [
@@ -15,7 +15,9 @@
   "b2304db4-bd7a-4c55-b801-8bcd0ed3aae6",
   "cf480a96-8071-436b-a21c-fcd9b31835d4",
   "d354e527-7d5e-4f7a-ba98-23416d5e404e",
-  "e4336638-1183-40dd-8919-afc95b84c75f"
+  "d852b129-770a-486b-89dd-8661b3d9368b",
+  "e4336638-1183-40dd-8919-afc95b84c75f",
+  "e6b788e8-19ce-4ee5-a186-60cacd930c5c"
  ],
  "workflows": [
   {
@@ -764,9 +766,9 @@
    "label": "1.11 Email",
    "seg": "s3",
    "ch": "email",
-   "version": 10,
-   "updated_at": "2026-12-20T13:31:57.819Z",
-   "status": "published",
+   "version": 11,
+   "updated_at": "2026-12-24T07:08:09.193Z",
+   "status": "draft",
    "steps": [
     {
      "id": "e9aeac4a-c4bd-444a-81c7-bf6bcb5cde1f",
@@ -803,96 +805,6 @@
      "time": "07:00",
      "on_enroll": false,
      "subject": "The most expensive thing you can't see."
-    },
-    {
-     "id": "e5f8823f-8297-49f3-bd53-8250f4b62187",
-     "name": "Email - Dec 24 - Seg 3",
-     "ch": "email",
-     "date": "2026-12-24",
-     "time": "07:00",
-     "on_enroll": false,
-     "subject": "I can't get yesterday back."
-    },
-    {
-     "id": "7c2cbafe-4ca2-4204-bef5-e474114972d4",
-     "name": "Email - Dec 25 - Seg 3",
-     "ch": "email",
-     "date": "2026-12-25",
-     "time": "07:00",
-     "on_enroll": false,
-     "subject": "You are living inside of an answered prayer."
-    },
-    {
-     "id": "ba394d8e-fc77-4af1-9620-8910fca72fad",
-     "name": "Email - Dec 26 - Seg 3",
-     "ch": "email",
-     "date": "2026-12-26",
-     "time": "07:00",
-     "on_enroll": false,
-     "subject": "When did you stop dreaming?"
-    },
-    {
-     "id": "0bb454c9-2c34-4c4e-a397-074cc75a647a",
-     "name": "Email - Dec 27 - Seg 3",
-     "ch": "email",
-     "date": "2026-12-27",
-     "time": "07:00",
-     "on_enroll": false,
-     "subject": "It's December 31, 2027. What happened?"
-    },
-    {
-     "id": "d80ce970-16e5-4bdf-92cc-e6ef84cc853a",
-     "name": "Email - Dec 28 - Seg 3",
-     "ch": "email",
-     "date": "2026-12-28",
-     "time": "07:00",
-     "on_enroll": false,
-     "subject": "Why you keep changing everything and changing nothing."
-    },
-    {
-     "id": "aa8c3dbf-42cf-440f-b565-8a794a260720",
-     "name": "Email - Dec 29 - Seg 3",
-     "ch": "email",
-     "date": "2026-12-29",
-     "time": "07:00",
-     "on_enroll": false,
-     "subject": "\"Give Warrior back to Me.\""
-    },
-    {
-     "id": "38a14551-5d7b-436c-91f5-64303cc38938",
-     "name": "Email - Dec 30 - Seg 3",
-     "ch": "email",
-     "date": "2026-12-30",
-     "time": "07:00",
-     "on_enroll": false,
-     "subject": "January 1st is the easy part."
-    },
-    {
-     "id": "6d7841c3-dc77-49fc-b31a-fae19d2174b3",
-     "name": "Email - Dec 31 - Seg 3",
-     "ch": "email",
-     "date": "2026-12-31",
-     "time": "07:00",
-     "on_enroll": false,
-     "subject": "My final letter of 2026."
-    },
-    {
-     "id": "24cd2a80-e7a9-4015-80c0-b11239af81b1",
-     "name": "Email - Jan 1 - Seg 3",
-     "ch": "email",
-     "date": "2027-01-01",
-     "time": "07:00",
-     "on_enroll": false,
-     "subject": "365 days. One life. What are you going to do with it?"
-    },
-    {
-     "id": "bedb3316-9b78-4432-b519-f95802df1e8f",
-     "name": "Email - Jan 2 - Seg 3",
-     "ch": "email",
-     "date": "2027-01-02",
-     "time": "07:00",
-     "on_enroll": false,
-     "subject": "You didn't get around to it, did you?"
     }
    ]
   },
@@ -902,9 +814,9 @@
    "label": "1.12 Text",
    "seg": "s3",
    "ch": "sms",
-   "version": 8,
-   "updated_at": "2026-12-20T13:27:39.644Z",
-   "status": "published",
+   "version": 9,
+   "updated_at": "2026-12-24T06:41:35.319Z",
+   "status": "draft",
    "steps": [
     {
      "id": "a38ede87-cd25-4617-96d6-60423f142eac",
@@ -949,9 +861,21 @@
      "text": "Brother, one of the most valuable things men have paid me $100K a year for is a mirror. Someone to help them see what they couldn't. Now we've built something p",
      "key": "brother, one of the most valuable things men have ",
      "code": "wc-replay3-dec23"
-    },
+    }
+   ]
+  },
+  {
+   "id": "e6b788e8-19ce-4ee5-a186-60cacd930c5c",
+   "name": "1.13 - WC6 Replay Dec 24 - Jan 2 - Seg 3 Text (Reachable Only)",
+   "label": "1.13 Text",
+   "seg": "s3",
+   "ch": "sms",
+   "version": 6,
+   "updated_at": "2026-12-24T06:41:37.646Z",
+   "status": "published",
+   "steps": [
     {
-     "id": "eb72648e-1603-48fd-9e2c-689b1d90c543",
+     "id": "ea8f3a4d-86e1-4490-abea-ad86c7b580ac",
      "name": "SMS - Dec 24 - Seg 3",
      "ch": "sms",
      "date": "2026-12-24",
@@ -962,7 +886,7 @@
      "code": "wc-replay3-dec24"
     },
     {
-     "id": "9345e639-0777-457e-9702-eb049893eeb3",
+     "id": "bd1f260d-e274-4ab6-8f96-87c7a6fbdbbf",
      "name": "SMS - Dec 25 - Seg 3",
      "ch": "sms",
      "date": "2026-12-25",
@@ -973,7 +897,7 @@
      "code": "wc-replay3-dec25"
     },
     {
-     "id": "d2035c7e-ad65-4946-9121-9a3becc3e261",
+     "id": "68212822-4256-45e6-a64c-4c9139b7468f",
      "name": "SMS - Dec 26 - Seg 3",
      "ch": "sms",
      "date": "2026-12-26",
@@ -984,7 +908,7 @@
      "code": "wc-replay3-dec26"
     },
     {
-     "id": "69d46c43-ea86-4695-a1b2-f0fd73950919",
+     "id": "0d8a821d-928a-4114-8426-34e340f1498b",
      "name": "SMS - Dec 27 - Seg 3",
      "ch": "sms",
      "date": "2026-12-27",
@@ -995,7 +919,7 @@
      "code": "wc-replay3-dec27"
     },
     {
-     "id": "b6ee676e-77c5-4762-a834-a6218d0c8a4a",
+     "id": "a6b71802-4900-43b9-bab0-706d05687b27",
      "name": "SMS - Dec 28 - Seg 3",
      "ch": "sms",
      "date": "2026-12-28",
@@ -1006,7 +930,7 @@
      "code": "wc-replay3-dec28"
     },
     {
-     "id": "5a996175-7271-4b57-b28c-74ba7a97e2c0",
+     "id": "5648c51b-5013-4708-bbd3-e9ece6c6d631",
      "name": "SMS - Dec 29 - Seg 3",
      "ch": "sms",
      "date": "2026-12-29",
@@ -1017,7 +941,7 @@
      "code": "wc-replay3-dec29"
     },
     {
-     "id": "dc24d967-cdd3-4db9-a44e-ec24c93ed560",
+     "id": "694efb7f-f841-4478-b9db-257815d5016c",
      "name": "SMS - Dec 30 - Seg 3",
      "ch": "sms",
      "date": "2026-12-30",
@@ -1028,7 +952,7 @@
      "code": "wc-replay3-dec30"
     },
     {
-     "id": "026893a5-3ea0-43c9-8b25-883479dca187",
+     "id": "5316e948-2ad2-45b4-929f-8950768cfbd3",
      "name": "SMS - Dec 31 - Seg 3",
      "ch": "sms",
      "date": "2026-12-31",
@@ -1039,7 +963,7 @@
      "code": "wc-replay3-dec31"
     },
     {
-     "id": "6272fea0-4082-4d6f-ace3-27520a04a65b",
+     "id": "2b971592-0149-4984-95df-41c1630004c3",
      "name": "SMS - Jan 1 - Seg 3",
      "ch": "sms",
      "date": "2027-01-01",
@@ -1050,7 +974,7 @@
      "code": "wc-replay3-jan01"
     },
     {
-     "id": "0b319781-0b53-47a5-a9f2-ac8c707d6469",
+     "id": "652176e0-d96c-4d22-9f5e-a8326cff2f2e",
      "name": "SMS - Jan 2 - Seg 3",
      "ch": "sms",
      "date": "2027-01-02",
@@ -1059,6 +983,108 @@
      "text": "Brother, never got around to mapping your 2027 over the holidays? You've still got the weekend. Before Monday takes over, give yourself a few hours to begin. I'",
      "key": "brother, never got around to mapping your 2027 ove",
      "code": "wc-replay3-jan02"
+    }
+   ]
+  },
+  {
+   "id": "d852b129-770a-486b-89dd-8661b3d9368b",
+   "name": "1.14 - WC6 Replay Dec 24 - Jan 2 - Seg 3 Email (Reachable Only)",
+   "label": "1.14 Email",
+   "seg": "s3",
+   "ch": "email",
+   "version": 3,
+   "updated_at": "2026-12-24T07:08:12.355Z",
+   "status": "published",
+   "steps": [
+    {
+     "id": "bd8023fa-3735-467c-9639-fef016461234",
+     "name": "Email - Dec 24 - Seg 3",
+     "ch": "email",
+     "date": "2026-12-24",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "I can't get yesterday back."
+    },
+    {
+     "id": "54eaeac8-cc44-4246-a55a-7368c60dd669",
+     "name": "Email - Dec 25 - Seg 3",
+     "ch": "email",
+     "date": "2026-12-25",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "You are living inside of an answered prayer."
+    },
+    {
+     "id": "ec193714-91cd-43b3-a592-bf9f5baba202",
+     "name": "Email - Dec 26 - Seg 3",
+     "ch": "email",
+     "date": "2026-12-26",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "When did you stop dreaming?"
+    },
+    {
+     "id": "048a87f8-b3cb-4aca-bd84-faaaf3894f6a",
+     "name": "Email - Dec 27 - Seg 3",
+     "ch": "email",
+     "date": "2026-12-27",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "It's December 31, 2027. What happened?"
+    },
+    {
+     "id": "4f9bb40c-a6f4-4d96-b847-19840ed056ed",
+     "name": "Email - Dec 28 - Seg 3",
+     "ch": "email",
+     "date": "2026-12-28",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "Why you keep changing everything and changing nothing."
+    },
+    {
+     "id": "136f224b-a107-411d-8868-aa0911f47035",
+     "name": "Email - Dec 29 - Seg 3",
+     "ch": "email",
+     "date": "2026-12-29",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "\"Give Warrior back to Me.\""
+    },
+    {
+     "id": "4f206eda-d360-4024-8dc8-87e0e07271ea",
+     "name": "Email - Dec 30 - Seg 3",
+     "ch": "email",
+     "date": "2026-12-30",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "January 1st is the easy part."
+    },
+    {
+     "id": "9cee8aa9-5b02-4088-85e2-26fe69a02c26",
+     "name": "Email - Dec 31 - Seg 3",
+     "ch": "email",
+     "date": "2026-12-31",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "My final letter of 2026."
+    },
+    {
+     "id": "e2b7880d-1387-451f-8d29-dd91265c5005",
+     "name": "Email - Jan 1 - Seg 3",
+     "ch": "email",
+     "date": "2027-01-01",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "365 days. One life. What are you going to do with it?"
+    },
+    {
+     "id": "792d64ec-8b07-432b-93b7-356da90a3da4",
+     "name": "Email - Jan 2 - Seg 3",
+     "ch": "email",
+     "date": "2027-01-02",
+     "time": "07:00",
+     "on_enroll": false,
+     "subject": "You didn't get around to it, did you?"
     }
    ]
   }

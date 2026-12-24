@@ -534,7 +534,7 @@
 
 <script>
 // The version of THIS page. Bump it (and changelog.json) whenever the page changes; daily data refreshes never change it.
-const PAGE_VERSION = '1.1.2';
+const PAGE_VERSION = '1.2';
 
 const $ = id => document.getElementById(id);
 const N = n => n == null ? '—' : Math.round(n).toLocaleString('en-US');
@@ -693,8 +693,8 @@ function signupRows(short) {
   $('suIntro').textContent = `${D.signup_offer}. A sign-up is a contact whose ${S.tag} tag was added since the first send (Weston's checkout adds it). Each man counts once.`;
   const none = S.to_date ? 'none' : 'none yet';
   const cell = (l, v) => v ? `<td data-l="${esc(l)}"><b>${N(v)}</b></td>` : `<td data-l="${esc(l)}" class="none">${none}</td>`;
-  const rows = D.segments.map(s => s.signups_tracked
-    ? `<tr data-for="all ${s.key}"><td>${esc(s.short)} · ${esc(s.name)}<span class="sn">link: ${esc(s.link)}</span></td>${cell(rl, suIn(s.key))}${cell('To date', S.by_seg[s.key] || 0)}</tr>`
+  const rows = D.segments.map(s => s.signups_tracked || S.by_seg[s.key]
+    ? `<tr data-for="all ${s.key}"><td>${esc(s.short)} · ${esc(s.name)}<span class="sn">link: ${esc(s.link)}${s.signups_tracked ? '' : ' · app sign-ups aren\'t tracked, only the replay tag'}</span></td>${cell(rl, suIn(s.key))}${cell('To date', S.by_seg[s.key] || 0)}</tr>`
     : `<tr data-for="all ${s.key}"><td>${esc(s.short)} · ${esc(s.name)}<span class="sn">link: ${esc(s.link)}</span></td><td class="na" colspan="2">Sign-ups happen in the app — not tracked</td></tr>`).join('')
     + `<tr data-for="all"><td>Not in a segment<span class="sn">signed up without getting a replay email or text</span></td>${cell(rl, suIn('none'))}${cell('To date', S.by_seg.none || 0)}</tr>`
     + `<tr class="tot" data-for="all"><td><b>All replay sign-ups</b></td>${cell(rl, suAll(range))}${cell('To date', S.to_date)}</tr>`;
@@ -703,6 +703,7 @@ function signupRows(short) {
   $('suNote').textContent = `Dated by the first "How to open your WarriorCon 6 Home Study" access email (3.0 workflow), sent when the tag is added`
     + `${db['first run that saw the tag'] ? '; without one, by the update that first saw the tag' : ''}${how ? ` (${how})` : ''}. `
     + `Segment = the replay emails and texts the man got. Team test sign-ups are left out${S.team_tests_left_out ? ` (${N(S.team_tests_left_out)})` : ''}. `
+    + (S.batch ? `${N(S.batch.n)} of them were tagged together on ${S.batch.label}, so their real sign-up days may be earlier. ` : '')
     + `Cross-check: the 3.0 access email has gone out ${N(S.access_emails_sent)} times (incl. 2 test sends on Dec 19). $0 is billed until the 30-day trials end (from mid-January), so there's no revenue tile yet.`;
 }
 
@@ -710,7 +711,7 @@ function signupRows(short) {
 function tiles(short) {
   const rl = range.preset === 'all' ? 'to date' : range.preset === 'yday' ? 'yesterday' : short;
   const e = sumSegs('email', range), s = sumSegs('sms', range);
-  const tracked = selSegs().filter(k => SG(k).signups_tracked);
+  const tracked = selSegs().filter(k => SG(k).signups_tracked || D.signups.by_seg[k]);
   const su = SEL === 'all' ? suAll(range) : tracked.length ? suIn(SEL) : null;
   const tc = selSegs().map(textClicks), tcOk = tc.every(v => v != null), tcSum = tc.reduce((a, v) => a + (v || 0), 0);
   const clicksTxt = range.preset !== 'all' ? 'text clicks: to date only' : tcOk ? `${N(e.clicked)} email + ${N(tcSum)} text` : `${N(e.clicked)} email · text clicks pending`;

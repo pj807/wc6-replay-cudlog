@@ -99,7 +99,7 @@ def name_date(name, near):
 def build(read, cfg):
     known = {w["id"]: w for w in cfg["workflows"]}
     excluded = cfg["excluded"]
-    wfs, check, unknown = [], [], []
+    wfs, check, unknown, dropped = [], [], [], collections.Counter()
     start_et = datetime.fromisoformat(cfg["campaign_start_utc"].replace("Z", "+00:00")).astimezone(ET)
     for f in read.get("folder", []):
         if f.get("type") == "directory":
@@ -130,6 +130,9 @@ def build(read, cfg):
                 continue
             if t["type"] not in MSG:
                 continue
+            if meta.get("retired_after") and date and date > meta["retired_after"]:
+                dropped[meta["label"]] += 1   # replaced by another workflow from the next day on
+                continue
             row = {"id": t["id"], "name": t["name"], "ch": t["type"], "date": date, "time": hm, "on_enroll": on_enroll}
             nd = name_date(t["name"], date or start_et.date().isoformat())
             if nd and date and nd != date:
@@ -151,6 +154,8 @@ def build(read, cfg):
                 check.append(f"CHECK BY HAND: {w['name']} · '{x['name']}' has no link code and starts like another text: texts may be matched to the wrong day.")
         wfs.append({"id": wid, "name": w["name"], "label": meta["label"], "seg": meta["seg"], "ch": meta["ch"],
                     "version": w.get("version"), "updated_at": w.get("updatedAt"), "status": w.get("status"), "steps": steps})
+    for lab, n in dropped.items():
+        print(f"{lab}: {n} later steps left out (retired; replaced by another workflow)")
     plan = {"read_at_utc": read["read_at_utc"], "folder_id": read.get("folder_id"), "folder_name": read.get("folder_name"),
             "folder_ids": sorted(f["id"] for f in read.get("folder", [])), "workflows": wfs}
     return plan, check, unknown

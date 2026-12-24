@@ -4,6 +4,12 @@ The version only changes when the page itself changes. Daily data refreshes keep
 New features go up a minor number (1.1, 1.2). Fixes go up a patch number (1.0.1).
 The "What's new" panel on the page reads `changelog.json`, so update both files together.
 
+## v1.2 · Seg 3 on 1.13 / 1.14 · Dec 24, 2026
+
+- **Seg 3 moved to new workflows:** from Dec 24, Seg 3 emails come from 1.14 (reachable contacts only) and texts from 1.13. Dec 20 – 23 numbers from 1.11 / 1.12 are unchanged.
+- **No double counting:** 1.11 / 1.12's later steps are gone from What's left. If either is published again, or men get the same text twice, the amber box and a GitHub issue say so.
+- **Sign-ups:** Seg 1 men who have the replay tag now show in the table and report, so the rows add up to the total. Sign-ups tagged all at once are pointed out, since their real day may be earlier.
+
 ## v1.1.2 · Text matching fix · Dec 22, 2026
 
 - Texts are matched by each step's own link code alone, so editing a text's wording never drops it. GHL gives no step ID on a text.

@@ -10,7 +10,7 @@ schedule, safety checks and privacy scan. The WC6 KPI dashboard, its repo and it
 |---|---|---|---|---|---|
 | Seg 1 | WC6 ticket holders | 341 | 1.0, 1.7 | 1.1, 1.8 | One Pivot app (App Store); text link wc-replay1 |
 | Seg 2 | One Pivot subscribers, no WC6 | 108 | 1.2, 1.9 | 1.3, 1.10 | warriorcon6.com/on-demand#invitation; wc-replay2 |
-| Seg 3 | General database | 230,037 | 1.4, 1.11 | 1.5, 1.12 | warriorcon6.com/on-demand#invitation; wc-replay3 |
+| Seg 3 | General database | 230,037 | 1.4, 1.11 (to Dec 23), 1.14 (from Dec 24) | 1.5, 1.12 (to Dec 23), 1.13 (from Dec 24) | warriorcon6.com/on-demand#invitation; wc-replay3 |
 
 All in the GHL folder **"2.0 - New Campaign"** (Wake Up Warrior sub-account). 1.0 – 1.5 sent Dec 19, 2:00 PM ET; 1.7 – 1.12 send Dec 20 (9:30 AM ET) to Dec 29 (7:00 AM ET), one email + one text per
 segment per day, links wc-replayN-decDD. 1.6 (auto-remove buyers) and the TEST workflows send nothing to the campaign and are left out. Workflow IDs are in `config.json`; step IDs in `plan.json`.
@@ -86,6 +86,8 @@ the wait step before it; a step with no wait sends on enrollment (Dec 19, 2:00 P
   isn't in `config.json` → `workflows` or `excluded`. Shows name, status, created date and a suggested segment from its name.
   Never counted until PJ confirms the segment. TEST workflows are left out by ID and by any name starting with "TEST".
   The official API has no folders, so this is by name/date; the Chrome re-read checks the folder itself.
+- **Replaced workflows** (`config.json` → `retired_after`: 1.11 and 1.12, Draft since Dec 24): the plan keeps their steps up to that day only.
+  If one is published again (its ~230,000 contacts are still parked in it), or 10+ men get the same text twice, it's flagged as double sends.
 - **Drafts:** steps of a workflow that's still Draft show "Draft — not sending yet" (never "missed"). Numbers start when contacts are enrolled.
 
 ### Data out of date + failed runs

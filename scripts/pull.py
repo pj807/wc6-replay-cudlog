@@ -34,6 +34,8 @@ REPORT_FORMAT = 1
 STOP_WORDS = {"stop", "stopall", "stop all", "unsubscribe", "cancel", "end", "quit", "optout", "opt out", "revoke"}
 KEEP = "Nothing published; the page keeps the last good numbers."
 FLAGS = []
+RETIRED = {w["id"]: w for w in CFG["workflows"] if w.get("retired_after")}   # replaced workflows: must stay Draft
+BATCH_MIN, BATCH_GAP_S = 5, 60   # 5+ sign-ups tagged under a minute apart = added together, so the day may not be the sign-up day
 
 
 def log(*a):
@@ -338,6 +340,29 @@ def sms_days(rows):
     return per, unplanned
 
 
+def double_texts(rows):
+    """{step id: men who got the same planned text twice}, only for steps with 10+ such men. Two workflows share the Seg 3
+    link codes (1.12 and 1.13), so this is the only way to see both sending. Counted in memory; no contact is written anywhere."""
+    seen = collections.Counter()
+    for m in rows:
+        if m.get("direction") == "outbound" and m.get("contactId") and m.get("dateAdded", "") >= START_UTC:
+            s = sms_step(m.get("body") or "")
+            if s:
+                seen[(s["id"], m["contactId"])] += 1
+    out = collections.Counter(sid for (sid, _), n in seen.items() if n > 1)
+    return {sid: n for sid, n in out.items() if n >= CFG["sent_min"]}
+
+
+def tag_batch(times):
+    """The biggest group of sign-ups whose access emails went out under a minute apart, if it's 5+ men; else None."""
+    best, cur = [], []
+    for t in sorted(times):
+        cur = cur + [t] if cur and (ts(t) - ts(cur[-1])).total_seconds() <= BATCH_GAP_S else [t]
+        if len(cur) > len(best):
+            best = cur
+    return {"n": len(best), "day": pt_day(best[0]), "label": et_stamp(ts(best[0]))} if len(best) >= BATCH_MIN else None
+
+
 # ---------------------------------------------------------------- sign-ups
 def signups(api, prev_state, today, yday, first_run_of_day):
     """Totals only. Returns (summary dict, new state). Sign-up day = first 3.0 access email on/after the campaign start;
@@ -349,7 +374,7 @@ def signups(api, prev_state, today, yday, first_run_of_day):
     acc = norm(SU["access_subject"])
     out = {"by_day": collections.Counter(), "by_seg": collections.Counter(), "by_day_seg": collections.defaultdict(collections.Counter),
            "dated_by": collections.Counter(), "before_start": 0, "team_tests": 0}
-    local_list = []
+    local_list, access_times = [], []
     for c in tagged:
         if c["email"] in tests:
             out["team_tests"] += 1
@@ -372,7 +397,7 @@ def signups(api, prev_state, today, yday, first_run_of_day):
             out["before_start"] += 1
             continue
         if firsts:
-            day = pt_day(firsts[0]); out["dated_by"]["access email"] += 1
+            day = pt_day(firsts[0]); access_times.append(firsts[0]); out["dated_by"]["access email"] += 1
         else:
             day = seen.get(h) or (yday if first_run_of_day else today)
             out["dated_by"]["first run that saw the tag"] += 1
@@ -400,7 +425,7 @@ def signups(api, prev_state, today, yday, first_run_of_day):
         "yesterday_by_seg": {k: out["by_day_seg"].get(yday, {}).get(k, 0) for k in [s["key"] for s in SEGS] + ["none"]},
         "by_day": {d: {"n": n, **dict(out["by_day_seg"][d])} for d, n in sorted(out["by_day"].items())},
         "dated_by": dict(out["dated_by"]), "team_tests_left_out": out["team_tests"], "tagged_before_start": out["before_start"],
-        "access_emails_sent": acc_stats.get("sent"),
+        "access_emails_sent": acc_stats.get("sent"), "batch": tag_batch(access_times),
     }
     log(f"Sign-ups: {total} to date · {res['yesterday']} yesterday · by segment {res['by_seg']} · team tests left out {out['team_tests']} · "
         f"3.0 access emails sent {res['access_emails_sent']} (cross-check; includes the 2 Dec 19 test sends to PJ and Garrett)")
@@ -440,13 +465,21 @@ def not_on_dashboard(wfs):
     return out
 
 
-def check_workflows(api, wfs, email_extra, unplanned_sms, step_rows, now):
+def check_workflows(api, wfs, email_extra, unplanned_sms, double_texts, step_rows, now):
     items = []
     by_id = {w["id"]: w for w in wfs}
     for pw in PLAN["workflows"]:
         w = by_id.get(pw["id"])
         if not w:
             items.append({"kind": "missing", "id": pw["id"], "name": pw["name"], "text": f"{pw['name']} is no longer in GoHighLevel"})
+            continue
+        if pw["id"] in RETIRED:   # edits to a retired draft don't matter; publishing it again does (its contacts are still parked in it)
+            rt = RETIRED[pw["id"]]
+            if w.get("status") == "published":
+                n = email_extra.get(pw["id"], 0)
+                items.append({"kind": "republished", "id": pw["id"], "name": w["name"], "count": n,
+                              "text": f"DOUBLE SENDS RISK: {w['name']} is published again. It was replaced by {rt['replaced_by']} after {day_label(rt['retired_after'], False)}"
+                                      + (" and it's sending" if n else "") + ". Set it back to Draft"})
             continue
         newer_v = isinstance(w.get("version"), int) and isinstance(pw.get("version"), int) and w["version"] > pw["version"]
         newer_u = bool(w.get("updatedAt") and pw.get("updated_at") and ts(w["updatedAt"]) > ts(pw["updated_at"]))
@@ -463,6 +496,10 @@ def check_workflows(api, wfs, email_extra, unplanned_sms, step_rows, now):
         to = f"sent to {SEG[seg]['short']}, {SEG[seg]['name']}" if seg else "segment unknown"
         items.append({"kind": "unplanned_sms", "id": None, "name": code, "seg": seg,
                       "count": n, "text": f"Replay texts ({code}) that don't match a planned step are going out, {to} (not counted until the plan is re-read)"})
+    for sid, n in sorted(double_texts.items()):
+        s = next(x for x in STEPS if x["id"] == sid)
+        items.append({"kind": "double_texts", "id": s["wf"], "name": s["wf_label"],
+                      "text": f"DOUBLE SENDS: {day_label(s['date'])} text ({SEG[s['seg']]['short']}) went to some men twice. Is a replaced workflow live again?"})
     for r in step_rows:
         if r["status"] == "scheduled" and r.get("date") and not r.get("on_enroll") and now > send_at(r["date"], r.get("time")) + timedelta(hours=3):
             items.append({"kind": "not_sent", "id": r["wf"], "name": r["wf_label"],
@@ -547,7 +584,7 @@ def main():
         else:
             r["status"] = "scheduled"
 
-    plan_items = check_workflows(api, wfs, email_extra, unplanned_sms, rows, now)
+    plan_items = check_workflows(api, wfs, email_extra, unplanned_sms, double_texts(sms_rows), rows, now)
     new_wfs = not_on_dashboard(wfs)
     for n in new_wfs:
         log(f"! Not on the dashboard yet: {n['name']} ({n['status']}, created {n['created_label']}) — suggested {n['suggested_label'] or 'segment unclear'}")
@@ -575,7 +612,7 @@ def main():
     if frozen.get("yesterday") != yday or frozen.get("format") != REPORT_FORMAT:
         frozen = {"format": REPORT_FORMAT, "at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "as_of": et_stamp(now), "yesterday": yday,
                   "yesterday_totals": ytot, "to_yday": to_yday, "left": left, "summary": summary, "clicks": clicks,
-                  "signups": {k: su[k] for k in ("to_date", "yesterday", "to_yday", "by_seg_yday", "yesterday_by_seg")}}
+                  "signups": {k: su[k] for k in ("to_date", "yesterday", "to_yday", "by_seg_yday", "yesterday_by_seg", "batch")}}
         log("Morning snapshot set: today's report is fixed until tomorrow's 7am run.")
     frozen["report"] = render_report(frozen, today_et)
 
@@ -763,11 +800,16 @@ def day_list(rows, su, today):
 
 
 # ---------------------------------------------------------------- summary (fixed rules, no AI)
+def batch_note(su):
+    b = su.get("batch")
+    return f"{b['n']} of these were tagged together on {b['label']}, so their real sign-up days may be earlier." if b else ""
+
+
 def pick_summary(todate, ytot, su, yday):
     y, total = su["yesterday"], su["to_date"]
     head = {"big": f"{pl(y, 'replay sign-up')} yesterday",
             "sub": f"{fmt(total)} to date (30-day free trial, then ${SU['price_per_month']}/month) · {day_label(yday)}",
-            "cmp": "Seg 1 signs up inside the One Pivot app, so it isn't counted here." if y or total else
+            "cmp": batch_note(su) or "Sign-ups inside the One Pivot app (Seg 1's link) aren't counted here." if y or total else
                    "No one has the wc6_home_study_course tag yet. Seg 1 signs up inside the app (not tracked)."}
     # Win: best segment by email click rate (to date)
     mn = SR["win"]["min_sends"]
@@ -833,14 +875,17 @@ def render_report(F, today_et):
         nx = x["next"]
         lines.append(f"{s['short']}: " + (f"{pl(e, 'email')} · {pl(t, 'text')} — next: {nx['label']}" + (" (Draft — not sending yet)" if nx.get("draft") else "")
                                           if nx else "no more sends scheduled yet"))
-    parts = " · ".join(f"{s['short']}: {fmt(su['by_seg_yday'].get(s['key'], 0))}" for s in SEGS if s.get("signups_tracked"))
+    parts = " · ".join(f"{s['short']}: {fmt(su['by_seg_yday'].get(s['key'], 0))}" for s in SEGS if s.get("signups_tracked") or su["by_seg_yday"].get(s["key"]))
     lines += ["", f"SIGN-UPS (30-day free trial): {fmt(su['yesterday'])} yesterday · {fmt(su['to_yday'])} to date — {parts} · "
                   f"not in a segment: {fmt(su['by_seg_yday'].get('none', 0))}"]
+    if su.get("batch") and su["batch"]["day"] <= F["yesterday"]:
+        lines.append(f"({batch_note(su)})")
     for s in SEGS:
         e, t = T[s["key"]]["email"], T[s["key"]]["sms"]
         head = f"{s['report_title']} ({fmt(s['contacts'])})"
         if not s.get("signups_tracked"):
-            head += " — link to the One Pivot app, sign-ups not tracked"
+            n1 = su["by_seg_yday"].get(s["key"], 0)
+            head += " — link to the One Pivot app, app sign-ups not tracked" + (f" · {pl(n1, 'replay sign-up')} to date" if n1 else "")
         else:
             head += f" — {fmt(su['by_seg_yday'].get(s['key'], 0))} sign-up{'s' if su['by_seg_yday'].get(s['key'], 0) != 1 else ''} to date"
         el = (f"Email: {fmt(e['sent'])} sent · {pct(e['opened'], e['delivered'])}% opened · {pct(e['clicked'], e['delivered'], 2)}% clicked"
