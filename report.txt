@@ -12,7 +12,7 @@ Seg 3: 10 emails · 10 texts — next: Thu Dec 24, 7:00 AM ET
 
 SIGN-UPS (30-day free trial): 0 yesterday · 0 to date — Seg 2: 0 · Seg 3: 0 · not in a segment: 0
 
-SEG 1 · WC6 TICKET HOLDERS (341) — link to the One Pivot app, sign-ups not tracked
+SEG 1 · WC6 TICKET HOLDERS (341) — link to the One Pivot app, app sign-ups not tracked
 Email: 1,236 sent · 42.8% opened · 5.30% clicked · Text: 924 delivered · clicks pending · texts not delivered 10.0% (64 Texas safeguard)
 
 SEG 2 · ONE PIVOT, NO WC6 (108) — 0 sign-ups to date
@@ -20,6 +20,6 @@ Email: 364 sent · 26.7% opened · 3.58% clicked · Text: 228 delivered · click
 
 SEG 3 · GENERAL DATABASE (230,037) — 0 sign-ups to date
 Email: 433,334 sent · 7.4% opened · 0.13% clicked · Text: 22,784 delivered · clicks pending · texts not delivered 19.2% (4,264 Texas safeguard)
-(About 857 of these contacts are tagged spam. They're still in the segment (not removed).)
+(From Dec 24, Seg 3 emails go to the 110,348 reachable contacts (1.14) and texts to 6,876 (1.13). Contacts tagged spam (about 857) are left out from then on.)
 
 (To date = through the end of yesterday, Pacific. Opens include Apple Mail auto-opens, so clicks are the better signal.)
