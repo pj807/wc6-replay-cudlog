@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T07:17:55Z",
- "as_of": "Dec 26, 2:17am ET",
- "today": "2026-12-25",
- "yesterday": "2026-12-24",
+ "generated_at": "2026-12-26T11:38:23Z",
+ "as_of": "Dec 26, 6:38am ET",
+ "today": "2026-12-26",
+ "yesterday": "2026-12-25",
  "campaign_start": "2026-12-19",
  "campaign_end": "2027-01-02",
  "days_to_go": 7,
@@ -77,7 +77,7 @@
     "sent": 2160,
     "rated": 2160,
     "delivered": 2148,
-    "opened": 849,
+    "opened": 850,
     "clicked": 78,
     "unsub": 1,
     "bounced": 12,
@@ -121,9 +121,9 @@
     "sent": 757308,
     "rated": 757308,
     "delivered": 749545,
-    "opened": 53043,
-    "clicked": 834,
-    "unsub": 488,
+    "opened": 53230,
+    "clicked": 836,
+    "unsub": 491,
     "bounced": 7658,
     "ghl_sent": 757308,
     "emails": 7,
@@ -131,7 +131,7 @@
    },
    "sms": {
     "sent": 49180,
-    "delivered": 39485,
+    "delivered": 39486,
     "failed": 9538,
     "blocked_tx": 7438,
     "optouts": 69,
@@ -145,8 +145,8 @@
     "sent": 308,
     "rated": 308,
     "delivered": 307,
-    "opened": 94,
-    "clicked": 4,
+    "opened": 106,
+    "clicked": 3,
     "unsub": 0,
     "bounced": 1,
     "ghl_sent": 308,
@@ -154,11 +154,11 @@
     "whole": 1
    },
    "sms": {
-    "sent": 254,
-    "delivered": 229,
+    "sent": 252,
+    "delivered": 226,
     "failed": 25,
     "blocked_tx": 16,
-    "optouts": 2,
+    "optouts": 0,
     "texts": 1
    }
   },
@@ -166,11 +166,11 @@
    "email": {
     "sent": 88,
     "rated": 88,
-    "delivered": 87,
-    "opened": 17,
-    "clicked": 1,
+    "delivered": 86,
+    "opened": 24,
+    "clicked": 0,
     "unsub": 0,
-    "bounced": 1,
+    "bounced": 2,
     "ghl_sent": 88,
     "emails": 1,
     "whole": 1
@@ -186,23 +186,23 @@
   },
   "s3": {
    "email": {
-    "sent": 107968,
-    "rated": 107968,
-    "delivered": 106846,
-    "opened": 6470,
-    "clicked": 102,
-    "unsub": 21,
-    "bounced": 1101,
-    "ghl_sent": 107968,
+    "sent": 107936,
+    "rated": 107936,
+    "delivered": 106815,
+    "opened": 6607,
+    "clicked": 80,
+    "unsub": 20,
+    "bounced": 1109,
+    "ghl_sent": 107936,
     "emails": 1,
     "whole": 1
    },
    "sms": {
-    "sent": 6873,
-    "delivered": 5508,
-    "failed": 1327,
+    "sent": 6863,
+    "delivered": 5505,
+    "failed": 1323,
     "blocked_tx": 1054,
-    "optouts": 7,
+    "optouts": 4,
     "texts": 1
    }
   }
@@ -271,9 +271,9 @@
    "on_enroll": true,
    "sent": 108487,
    "delivered": 107387,
-   "opened": 7834,
+   "opened": 7837,
    "clicked": 149,
-   "unsub": 77,
+   "unsub": 78,
    "bounced": 1096,
    "complaints": 2,
    "days": {
@@ -421,7 +421,7 @@
    "on_enroll": false,
    "sent": 308,
    "delivered": 307,
-   "opened": 105,
+   "opened": 106,
    "clicked": 3,
    "unsub": 0,
    "bounced": 1,
@@ -964,8 +964,8 @@
    "on_enroll": false,
    "sent": 108390,
    "delivered": 107297,
-   "opened": 7338,
-   "clicked": 130,
+   "opened": 7345,
+   "clicked": 131,
    "unsub": 86,
    "bounced": 1081,
    "complaints": 0,
@@ -990,9 +990,9 @@
    "on_enroll": false,
    "sent": 108323,
    "delivered": 107213,
-   "opened": 10848,
+   "opened": 10854,
    "clicked": 155,
-   "unsub": 173,
+   "unsub": 174,
    "bounced": 1085,
    "complaints": 2,
    "days": {
@@ -1015,9 +1015,9 @@
    "on_enroll": false,
    "sent": 108134,
    "delivered": 107023,
-   "opened": 7215,
+   "opened": 7225,
    "clicked": 120,
-   "unsub": 62,
+   "unsub": 63,
    "bounced": 1086,
    "complaints": 1,
    "days": {
@@ -1041,7 +1041,7 @@
    "on_enroll": false,
    "sent": 108070,
    "delivered": 106966,
-   "opened": 6530,
+   "opened": 6542,
    "clicked": 96,
    "unsub": 44,
    "bounced": 1098,
@@ -1066,7 +1066,7 @@
    "on_enroll": false,
    "sent": 107968,
    "delivered": 106844,
-   "opened": 6798,
+   "opened": 6820,
    "clicked": 105,
    "unsub": 26,
    "bounced": 1103,
@@ -1091,8 +1091,8 @@
    "on_enroll": false,
    "sent": 107936,
    "delivered": 106815,
-   "opened": 6480,
-   "clicked": 79,
+   "opened": 6607,
+   "clicked": 80,
    "unsub": 20,
    "bounced": 1109,
    "complaints": 1,
@@ -2259,14 +2259,14 @@
    "time": "07:00",
    "on_enroll": false,
    "sent": 6863,
-   "delivered": 5504,
+   "delivered": 5505,
    "failed": 1323,
    "blocked_tx": 1054,
    "optouts": 4,
    "days": {
     "2026-12-25": [
      6863,
-     5504,
+     5505,
      1323,
      1054,
      4
@@ -2465,7 +2465,7 @@
    "d": "2026-12-20",
    "e": 108788,
    "t": 9684,
-   "c": 148,
+   "c": 149,
    "su": 0
   },
   {
@@ -2500,17 +2500,24 @@
    "d": "2026-12-25",
    "e": 108332,
    "t": 7175,
-   "c": 82,
+   "c": 83,
    "su": 1
+  },
+  {
+   "d": "2026-12-26",
+   "e": 0,
+   "t": 0,
+   "c": 0,
+   "su": 0
   }
  ],
  "signups": {
   "status": "ok",
   "tag": "wc6_home_study_course",
   "to_date": 20,
-  "yesterday": 3,
-  "today": 1,
-  "to_yday": 19,
+  "yesterday": 1,
+  "today": 0,
+  "to_yday": 20,
   "by_seg": {
    "s1": 2,
    "s2": 3,
@@ -2520,14 +2527,14 @@
   "by_seg_yday": {
    "s1": 2,
    "s2": 3,
-   "s3": 12,
+   "s3": 13,
    "none": 2
   },
   "yesterday_by_seg": {
    "s1": 0,
    "s2": 0,
-   "s3": 2,
-   "none": 1
+   "s3": 1,
+   "none": 0
   },
   "by_day": {
    "2026-12-23": {
@@ -2565,14 +2572,14 @@
  },
  "summary": {
   "headline": {
-   "big": "3 replay sign-ups yesterday",
-   "sub": "20 to date (30-day free trial, then $95/month) \u00b7 Thu Dec 24",
+   "big": "1 replay sign-up yesterday",
+   "sub": "20 to date (30-day free trial, then $95/month) \u00b7 Fri Dec 25",
    "cmp": "16 of these were tagged together on Dec 23, 8:28pm ET, so their real sign-up days may be earlier."
   },
   "win": {
    "big": "Seg 1 clicks best: 3.63%",
    "rule": "best segment by email click rate",
-   "sub": "WC6 ticket holders \u00b7 78 clicks of 2,148 delivered emails \u00b7 39.5% opened"
+   "sub": "WC6 ticket holders \u00b7 78 clicks of 2,148 delivered emails \u00b7 39.6% opened"
   },
   "watch": {
    "big": "Seg 3 texts not delivered: 19.4%",
@@ -3052,9 +3059,9 @@
   }
  },
  "today_so_far": {
-  "signups": 1,
-  "emails": 108332,
-  "texts": 7175
+  "signups": 0,
+  "emails": 0,
+  "texts": 0
  },
  "not_on_dashboard": {
   "count": 0,
@@ -3087,17 +3094,17 @@
  "flags": [],
  "frozen": {
   "format": 1,
-  "at": "2026-12-25T12:08:19Z",
-  "as_of": "Dec 25, 7:08am ET",
-  "yesterday": "2026-12-24",
+  "at": "2026-12-26T11:38:23Z",
+  "as_of": "Dec 26, 6:38am ET",
+  "yesterday": "2026-12-25",
   "yesterday_totals": {
    "s1": {
     "email": {
      "sent": 308,
      "rated": 308,
      "delivered": 307,
-     "opened": 94,
-     "clicked": 4,
+     "opened": 106,
+     "clicked": 3,
      "unsub": 0,
      "bounced": 1,
      "ghl_sent": 308,
@@ -3105,11 +3112,11 @@
      "whole": 1
     },
     "sms": {
-     "sent": 254,
-     "delivered": 229,
+     "sent": 252,
+     "delivered": 226,
      "failed": 25,
      "blocked_tx": 16,
-     "optouts": 2,
+     "optouts": 0,
      "texts": 1
     }
    },
@@ -3117,11 +3124,11 @@
     "email": {
      "sent": 88,
      "rated": 88,
-     "delivered": 87,
-     "opened": 17,
-     "clicked": 1,
+     "delivered": 86,
+     "opened": 24,
+     "clicked": 0,
      "unsub": 0,
-     "bounced": 1,
+     "bounced": 2,
      "ghl_sent": 88,
      "emails": 1,
      "whole": 1
@@ -3137,23 +3144,23 @@
    },
    "s3": {
     "email": {
-     "sent": 107968,
-     "rated": 107968,
-     "delivered": 106846,
-     "opened": 6470,
-     "clicked": 102,
-     "unsub": 21,
-     "bounced": 1101,
-     "ghl_sent": 107968,
+     "sent": 107936,
+     "rated": 107936,
+     "delivered": 106815,
+     "opened": 6607,
+     "clicked": 80,
+     "unsub": 20,
+     "bounced": 1109,
+     "ghl_sent": 107936,
      "emails": 1,
      "whole": 1
     },
     "sms": {
-     "sent": 6873,
-     "delivered": 5508,
-     "failed": 1327,
+     "sent": 6863,
+     "delivered": 5505,
+     "failed": 1323,
      "blocked_tx": 1054,
-     "optouts": 7,
+     "optouts": 4,
      "texts": 1
     }
    }
@@ -3161,68 +3168,68 @@
   "to_yday": {
    "s1": {
     "email": {
-     "sent": 1852,
-     "rated": 1852,
-     "delivered": 1841,
-     "opened": 731,
-     "clicked": 75,
+     "sent": 2160,
+     "rated": 2160,
+     "delivered": 2148,
+     "opened": 850,
+     "clicked": 78,
      "unsub": 1,
-     "bounced": 11,
-     "ghl_sent": 1852,
-     "emails": 6,
-     "whole": 6
+     "bounced": 12,
+     "ghl_sent": 2160,
+     "emails": 7,
+     "whole": 7
     },
     "sms": {
-     "sent": 1536,
-     "delivered": 1383,
-     "failed": 153,
-     "blocked_tx": 96,
+     "sent": 1788,
+     "delivered": 1609,
+     "failed": 178,
+     "blocked_tx": 112,
      "optouts": 5,
-     "texts": 6
+     "texts": 7
     }
    },
    "s2": {
     "email": {
-     "sent": 543,
-     "rated": 543,
-     "delivered": 540,
-     "opened": 135,
+     "sent": 631,
+     "rated": 631,
+     "delivered": 626,
+     "opened": 160,
      "clicked": 17,
      "unsub": 0,
-     "bounced": 3,
-     "ghl_sent": 543,
-     "emails": 6,
-     "whole": 6
+     "bounced": 5,
+     "ghl_sent": 631,
+     "emails": 7,
+     "whole": 7
     },
     "sms": {
-     "sent": 375,
-     "delivered": 339,
-     "failed": 36,
-     "blocked_tx": 36,
+     "sent": 435,
+     "delivered": 393,
+     "failed": 42,
+     "blocked_tx": 42,
      "optouts": 0,
-     "texts": 6
+     "texts": 7
     }
    },
    "s3": {
     "email": {
-     "sent": 649372,
-     "rated": 649372,
-     "delivered": 642732,
-     "opened": 45952,
-     "clicked": 746,
-     "unsub": 445,
-     "bounced": 6547,
-     "ghl_sent": 649372,
-     "emails": 6,
-     "whole": 6
+     "sent": 757308,
+     "rated": 757308,
+     "delivered": 749545,
+     "opened": 53230,
+     "clicked": 836,
+     "unsub": 491,
+     "bounced": 7658,
+     "ghl_sent": 757308,
+     "emails": 7,
+     "whole": 7
     },
     "sms": {
-     "sent": 42317,
-     "delivered": 33974,
-     "failed": 8183,
-     "blocked_tx": 6384,
-     "optouts": 65,
-     "texts": 6
+     "sent": 49180,
+     "delivered": 39486,
+     "failed": 9538,
+     "blocked_tx": 7438,
+     "optouts": 69,
+     "texts": 7
     }
    }
   },
@@ -3550,29 +3557,21 @@
      },
      "sms": {
       "planned": 15,
-      "sent": 6,
-      "left": 9,
+      "sent": 7,
+      "left": 8,
       "draft": 0,
       "last": "2027-01-02"
      },
      "next": {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "time": "07:00",
-      "label": "Fri Dec 25, 7:00 AM ET",
-      "ch": "sms",
-      "text": "Merry Christmas, brother. Somewhere inside the life you're living today is something you o",
-      "step": "1.13 Text",
+      "label": "Sat Dec 26, 7:00 AM ET",
+      "ch": "email",
+      "text": "When did you stop dreaming?",
+      "step": "1.14 Email",
       "draft": false
      },
      "upcoming": [
-      {
-       "date": "2026-12-25",
-       "label": "Fri Dec 25, 7:00 AM ET",
-       "ch": "sms",
-       "text": "Merry Christmas, brother. Somewhere inside the life you're living today is something you o",
-       "step": "1.13 Text",
-       "draft": false
-      },
       {
        "date": "2026-12-26",
        "label": "Sat Dec 26, 7:00 AM ET",
@@ -3707,18 +3706,18 @@
   },
   "summary": {
    "headline": {
-    "big": "3 replay sign-ups yesterday",
-    "sub": "19 to date (30-day free trial, then $95/month) \u00b7 Thu Dec 24",
+    "big": "1 replay sign-up yesterday",
+    "sub": "20 to date (30-day free trial, then $95/month) \u00b7 Fri Dec 25",
     "cmp": "16 of these were tagged together on Dec 23, 8:28pm ET, so their real sign-up days may be earlier."
    },
    "win": {
-    "big": "Seg 1 clicks best: 3.49%",
+    "big": "Seg 1 clicks best: 3.63%",
     "rule": "best segment by email click rate",
-    "sub": "WC6 ticket holders \u00b7 75 clicks of 2,148 delivered emails \u00b7 35.8% opened"
+    "sub": "WC6 ticket holders \u00b7 78 clicks of 2,148 delivered emails \u00b7 39.6% opened"
    },
    "watch": {
-    "big": "Seg 3 texts not delivered: 19.3%",
-    "sub": "Above the 5% line \u00b7 8,183 of 42,317 texts \u2014 mostly GHL's Texas SMS safeguard (6,384)",
+    "big": "Seg 3 texts not delivered: 19.4%",
+    "sub": "Above the 5% line \u00b7 9,538 of 49,180 texts \u2014 mostly GHL's Texas SMS safeguard (7,438)",
     "rule": "furthest past its red line"
    }
   },
@@ -3727,20 +3726,20 @@
    "why": "The read-only key needs the GHL permission funnels/redirect.readonly (HTTP 401)."
   },
   "signups": {
-   "to_date": 19,
-   "yesterday": 3,
-   "to_yday": 19,
+   "to_date": 20,
+   "yesterday": 1,
+   "to_yday": 20,
    "by_seg_yday": {
     "s1": 2,
     "s2": 3,
-    "s3": 12,
+    "s3": 13,
     "none": 2
    },
    "yesterday_by_seg": {
     "s1": 0,
     "s2": 0,
-    "s3": 2,
-    "none": 1
+    "s3": 1,
+    "none": 0
    },
    "batch": {
     "n": 16,
@@ -3748,8 +3747,8 @@
     "label": "Dec 23, 8:28pm ET"
    }
   },
-  "report": "WarriorCon 6 Replay \u2014 report for Thu Dec 24 (updated Dec 25, 7:08am ET)\n\nSUMMARY\n\u2022 3 replay sign-ups yesterday (19 to date, 8 days to go)\n\u2022 Win: Seg 1 clicks best: 3.49% \u2014 WC6 ticket holders \u00b7 75 clicks of 2,148 delivered emails \u00b7 35.8% opened\n\u2022 Watch: Seg 3 texts not delivered: 19.3% \u2014 Above the 5% line \u00b7 8,183 of 42,317 texts \u2014 mostly GHL's Texas SMS safeguard (6,384)\n\nLEFT TO SEND (until Jan 2)\nSeg 1: 8 emails \u00b7 8 texts \u2014 next: Sat Dec 26, 7:00 AM ET\nSeg 2: 8 emails \u00b7 8 texts \u2014 next: Sat Dec 26, 7:00 AM ET\nSeg 3: 8 emails \u00b7 9 texts \u2014 next: Fri Dec 25, 7:00 AM ET\n\nSIGN-UPS (30-day free trial): 3 yesterday \u00b7 19 to date \u2014 Seg 1: 2 \u00b7 Seg 2: 3 \u00b7 Seg 3: 12 \u00b7 not in a segment: 2\n(16 of these were tagged together on Dec 23, 8:28pm ET, so their real sign-up days may be earlier.)\n\nSEG 1 \u00b7 WC6 TICKET HOLDERS (341) \u2014 link to the One Pivot app, app sign-ups not tracked \u00b7 2 replay sign-ups to date\nEmail: 1,852 sent \u00b7 39.7% opened \u00b7 4.07% clicked \u00b7 Text: 1,383 delivered \u00b7 clicks pending \u00b7 texts not delivered 10.0% (96 Texas safeguard)\n\nSEG 2 \u00b7 ONE PIVOT, NO WC6 (108) \u2014 3 sign-ups to date\nEmail: 543 sent \u00b7 25.0% opened \u00b7 3.15% clicked \u00b7 Text: 339 delivered \u00b7 clicks pending \u00b7 texts not delivered 9.6% (36 Texas safeguard)\n\nSEG 3 \u00b7 GENERAL DATABASE (230,037) \u2014 12 sign-ups to date\nEmail: 649,372 sent \u00b7 7.1% opened \u00b7 0.12% clicked \u00b7 Text: 33,974 delivered \u00b7 clicks pending \u00b7 texts not delivered 19.3% (6,384 Texas safeguard)\n(From Dec 24, Seg 3 emails go to the 110,348 reachable contacts (1.14) and texts to 6,876 (1.13). Contacts tagged spam (about 857) are left out from then on.)\n\n(To date = through the end of yesterday, Pacific. Opens include Apple Mail auto-opens, so clicks are the better signal.)"
+  "report": "WarriorCon 6 Replay \u2014 report for Fri Dec 25 (updated Dec 26, 6:38am ET)\n\nSUMMARY\n\u2022 1 replay sign-up yesterday (20 to date, 7 days to go)\n\u2022 Win: Seg 1 clicks best: 3.63% \u2014 WC6 ticket holders \u00b7 78 clicks of 2,148 delivered emails \u00b7 39.6% opened\n\u2022 Watch: Seg 3 texts not delivered: 19.4% \u2014 Above the 5% line \u00b7 9,538 of 49,180 texts \u2014 mostly GHL's Texas SMS safeguard (7,438)\n\nLEFT TO SEND (until Jan 2)\nSeg 1: 8 emails \u00b7 8 texts \u2014 next: Sat Dec 26, 7:00 AM ET\nSeg 2: 8 emails \u00b7 8 texts \u2014 next: Sat Dec 26, 7:00 AM ET\nSeg 3: 8 emails \u00b7 8 texts \u2014 next: Sat Dec 26, 7:00 AM ET\n\nSIGN-UPS (30-day free trial): 1 yesterday \u00b7 20 to date \u2014 Seg 1: 2 \u00b7 Seg 2: 3 \u00b7 Seg 3: 13 \u00b7 not in a segment: 2\n(16 of these were tagged together on Dec 23, 8:28pm ET, so their real sign-up days may be earlier.)\n\nSEG 1 \u00b7 WC6 TICKET HOLDERS (341) \u2014 link to the One Pivot app, app sign-ups not tracked \u00b7 2 replay sign-ups to date\nEmail: 2,160 sent \u00b7 39.6% opened \u00b7 3.63% clicked \u00b7 Text: 1,609 delivered \u00b7 clicks pending \u00b7 texts not delivered 10.0% (112 Texas safeguard)\n\nSEG 2 \u00b7 ONE PIVOT, NO WC6 (108) \u2014 3 sign-ups to date\nEmail: 631 sent \u00b7 25.6% opened \u00b7 2.72% clicked \u00b7 Text: 393 delivered \u00b7 clicks pending \u00b7 texts not delivered 9.7% (42 Texas safeguard)\n\nSEG 3 \u00b7 GENERAL DATABASE (230,037) \u2014 13 sign-ups to date\nEmail: 757,308 sent \u00b7 7.1% opened \u00b7 0.11% clicked \u00b7 Text: 39,486 delivered \u00b7 clicks pending \u00b7 texts not delivered 19.4% (7,438 Texas safeguard)\n(From Dec 24, Seg 3 emails go to the 110,348 reachable contacts (1.14) and texts to 6,876 (1.13). Contacts tagged spam (about 857) are left out from then on.)\n\n(To date = through the end of yesterday, Pacific. Opens include Apple Mail auto-opens, so clicks are the better signal.)"
  },
- "report": "WarriorCon 6 Replay \u2014 report for Thu Dec 24 (updated Dec 25, 7:08am ET)\n\nSUMMARY\n\u2022 3 replay sign-ups yesterday (19 to date, 8 days to go)\n\u2022 Win: Seg 1 clicks best: 3.49% \u2014 WC6 ticket holders \u00b7 75 clicks of 2,148 delivered emails \u00b7 35.8% opened\n\u2022 Watch: Seg 3 texts not delivered: 19.3% \u2014 Above the 5% line \u00b7 8,183 of 42,317 texts \u2014 mostly GHL's Texas SMS safeguard (6,384)\n\nLEFT TO SEND (until Jan 2)\nSeg 1: 8 emails \u00b7 8 texts \u2014 next: Sat Dec 26, 7:00 AM ET\nSeg 2: 8 emails \u00b7 8 texts \u2014 next: Sat Dec 26, 7:00 AM ET\nSeg 3: 8 emails \u00b7 9 texts \u2014 next: Fri Dec 25, 7:00 AM ET\n\nSIGN-UPS (30-day free trial): 3 yesterday \u00b7 19 to date \u2014 Seg 1: 2 \u00b7 Seg 2: 3 \u00b7 Seg 3: 12 \u00b7 not in a segment: 2\n(16 of these were tagged together on Dec 23, 8:28pm ET, so their real sign-up days may be earlier.)\n\nSEG 1 \u00b7 WC6 TICKET HOLDERS (341) \u2014 link to the One Pivot app, app sign-ups not tracked \u00b7 2 replay sign-ups to date\nEmail: 1,852 sent \u00b7 39.7% opened \u00b7 4.07% clicked \u00b7 Text: 1,383 delivered \u00b7 clicks pending \u00b7 texts not delivered 10.0% (96 Texas safeguard)\n\nSEG 2 \u00b7 ONE PIVOT, NO WC6 (108) \u2014 3 sign-ups to date\nEmail: 543 sent \u00b7 25.0% opened \u00b7 3.15% clicked \u00b7 Text: 339 delivered \u00b7 clicks pending \u00b7 texts not delivered 9.6% (36 Texas safeguard)\n\nSEG 3 \u00b7 GENERAL DATABASE (230,037) \u2014 12 sign-ups to date\nEmail: 649,372 sent \u00b7 7.1% opened \u00b7 0.12% clicked \u00b7 Text: 33,974 delivered \u00b7 clicks pending \u00b7 texts not delivered 19.3% (6,384 Texas safeguard)\n(From Dec 24, Seg 3 emails go to the 110,348 reachable contacts (1.14) and texts to 6,876 (1.13). Contacts tagged spam (about 857) are left out from then on.)\n\n(To date = through the end of yesterday, Pacific. Opens include Apple Mail auto-opens, so clicks are the better signal.)",
- "report_as_of": "Dec 25, 7:08am ET"
+ "report": "WarriorCon 6 Replay \u2014 report for Fri Dec 25 (updated Dec 26, 6:38am ET)\n\nSUMMARY\n\u2022 1 replay sign-up yesterday (20 to date, 7 days to go)\n\u2022 Win: Seg 1 clicks best: 3.63% \u2014 WC6 ticket holders \u00b7 78 clicks of 2,148 delivered emails \u00b7 39.6% opened\n\u2022 Watch: Seg 3 texts not delivered: 19.4% \u2014 Above the 5% line \u00b7 9,538 of 49,180 texts \u2014 mostly GHL's Texas SMS safeguard (7,438)\n\nLEFT TO SEND (until Jan 2)\nSeg 1: 8 emails \u00b7 8 texts \u2014 next: Sat Dec 26, 7:00 AM ET\nSeg 2: 8 emails \u00b7 8 texts \u2014 next: Sat Dec 26, 7:00 AM ET\nSeg 3: 8 emails \u00b7 8 texts \u2014 next: Sat Dec 26, 7:00 AM ET\n\nSIGN-UPS (30-day free trial): 1 yesterday \u00b7 20 to date \u2014 Seg 1: 2 \u00b7 Seg 2: 3 \u00b7 Seg 3: 13 \u00b7 not in a segment: 2\n(16 of these were tagged together on Dec 23, 8:28pm ET, so their real sign-up days may be earlier.)\n\nSEG 1 \u00b7 WC6 TICKET HOLDERS (341) \u2014 link to the One Pivot app, app sign-ups not tracked \u00b7 2 replay sign-ups to date\nEmail: 2,160 sent \u00b7 39.6% opened \u00b7 3.63% clicked \u00b7 Text: 1,609 delivered \u00b7 clicks pending \u00b7 texts not delivered 10.0% (112 Texas safeguard)\n\nSEG 2 \u00b7 ONE PIVOT, NO WC6 (108) \u2014 3 sign-ups to date\nEmail: 631 sent \u00b7 25.6% opened \u00b7 2.72% clicked \u00b7 Text: 393 delivered \u00b7 clicks pending \u00b7 texts not delivered 9.7% (42 Texas safeguard)\n\nSEG 3 \u00b7 GENERAL DATABASE (230,037) \u2014 13 sign-ups to date\nEmail: 757,308 sent \u00b7 7.1% opened \u00b7 0.11% clicked \u00b7 Text: 39,486 delivered \u00b7 clicks pending \u00b7 texts not delivered 19.4% (7,438 Texas safeguard)\n(From Dec 24, Seg 3 emails go to the 110,348 reachable contacts (1.14) and texts to 6,876 (1.13). Contacts tagged spam (about 857) are left out from then on.)\n\n(To date = through the end of yesterday, Pacific. Opens include Apple Mail auto-opens, so clicks are the better signal.)",
+ "report_as_of": "Dec 26, 6:38am ET"
 }
