@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T13:28:34Z",
- "as_of": "Dec 29, 8:28am ET",
+ "generated_at": "2026-12-29T18:52:14Z",
+ "as_of": "Dec 29, 1:52pm ET",
  "today": "2026-12-29",
  "yesterday": "2026-12-28",
  "campaign_start": "2026-12-19",
@@ -77,8 +77,8 @@
     "sent": 3392,
     "rated": 3392,
     "delivered": 3374,
-    "opened": 1275,
-    "clicked": 93,
+    "opened": 1309,
+    "clicked": 97,
     "unsub": 2,
     "bounced": 17,
     "ghl_sent": 3392,
@@ -87,7 +87,7 @@
    },
    "sms": {
     "sent": 2794,
-    "delivered": 2510,
+    "delivered": 2512,
     "failed": 278,
     "blocked_tx": 176,
     "optouts": 7,
@@ -99,9 +99,9 @@
     "sent": 980,
     "rated": 980,
     "delivered": 968,
-    "opened": 248,
+    "opened": 253,
     "clicked": 21,
-    "unsub": 0,
+    "unsub": 1,
     "bounced": 12,
     "ghl_sent": 980,
     "emails": 11,
@@ -109,7 +109,7 @@
    },
    "sms": {
     "sent": 672,
-    "delivered": 600,
+    "delivered": 602,
     "failed": 66,
     "blocked_tx": 66,
     "optouts": 0,
@@ -118,24 +118,24 @@
   },
   "s3": {
    "email": {
-    "sent": 1166370,
-    "rated": 1166370,
-    "delivered": 1154330,
-    "opened": 78369,
-    "clicked": 1209,
-    "unsub": 685,
-    "bounced": 11830,
-    "ghl_sent": 1166370,
+    "sent": 1188628,
+    "rated": 1188628,
+    "delivered": 1176408,
+    "opened": 80890,
+    "clicked": 1248,
+    "unsub": 706,
+    "bounced": 12029,
+    "ghl_sent": 1188628,
     "emails": 11,
     "whole": 11
    },
    "sms": {
-    "sent": 69707,
-    "delivered": 55909,
-    "failed": 13583,
-    "blocked_tx": 10600,
-    "optouts": 100,
-    "texts": 10
+    "sent": 76522,
+    "delivered": 61345,
+    "failed": 14922,
+    "blocked_tx": 11654,
+    "optouts": 107,
+    "texts": 11
    }
   }
  },
@@ -271,8 +271,8 @@
    "on_enroll": true,
    "sent": 108487,
    "delivered": 107387,
-   "opened": 7916,
-   "clicked": 150,
+   "opened": 7926,
+   "clicked": 151,
    "unsub": 86,
    "bounced": 1096,
    "complaints": 2,
@@ -322,7 +322,7 @@
    "sent": 309,
    "delivered": 307,
    "opened": 124,
-   "clicked": 11,
+   "clicked": 12,
    "unsub": 0,
    "bounced": 2,
    "complaints": 0,
@@ -371,7 +371,7 @@
    "on_enroll": false,
    "sent": 308,
    "delivered": 307,
-   "opened": 102,
+   "opened": 103,
    "clicked": 6,
    "unsub": 0,
    "bounced": 1,
@@ -396,8 +396,8 @@
    "on_enroll": false,
    "sent": 308,
    "delivered": 307,
-   "opened": 108,
-   "clicked": 4,
+   "opened": 109,
+   "clicked": 5,
    "unsub": 0,
    "bounced": 1,
    "complaints": 0,
@@ -421,7 +421,7 @@
    "on_enroll": false,
    "sent": 308,
    "delivered": 307,
-   "opened": 125,
+   "opened": 127,
    "clicked": 3,
    "unsub": 0,
    "bounced": 1,
@@ -446,7 +446,7 @@
    "on_enroll": false,
    "sent": 308,
    "delivered": 307,
-   "opened": 106,
+   "opened": 107,
    "clicked": 2,
    "unsub": 0,
    "bounced": 1,
@@ -496,7 +496,7 @@
    "on_enroll": false,
    "sent": 308,
    "delivered": 307,
-   "opened": 116,
+   "opened": 119,
    "clicked": 5,
    "unsub": 0,
    "bounced": 1,
@@ -521,8 +521,8 @@
    "on_enroll": false,
    "sent": 308,
    "delivered": 305,
-   "opened": 61,
-   "clicked": 0,
+   "opened": 87,
+   "clicked": 2,
    "unsub": 1,
    "bounced": 2,
    "complaints": 0,
@@ -863,9 +863,9 @@
    "on_enroll": false,
    "sent": 87,
    "delivered": 86,
-   "opened": 11,
+   "opened": 16,
    "clicked": 0,
-   "unsub": 0,
+   "unsub": 1,
    "bounced": 1,
    "complaints": 0,
    "days": {
@@ -980,7 +980,7 @@
    "on_enroll": false,
    "sent": 108390,
    "delivered": 107297,
-   "opened": 7429,
+   "opened": 7435,
    "clicked": 132,
    "unsub": 93,
    "bounced": 1081,
@@ -1006,9 +1006,9 @@
    "on_enroll": false,
    "sent": 108323,
    "delivered": 107213,
-   "opened": 11009,
+   "opened": 11016,
    "clicked": 155,
-   "unsub": 192,
+   "unsub": 193,
    "bounced": 1085,
    "complaints": 2,
    "days": {
@@ -1031,7 +1031,7 @@
    "on_enroll": false,
    "sent": 108134,
    "delivered": 107023,
-   "opened": 7356,
+   "opened": 7364,
    "clicked": 120,
    "unsub": 71,
    "bounced": 1086,
@@ -1057,8 +1057,8 @@
    "on_enroll": false,
    "sent": 108070,
    "delivered": 106966,
-   "opened": 6732,
-   "clicked": 99,
+   "opened": 6740,
+   "clicked": 100,
    "unsub": 53,
    "bounced": 1098,
    "complaints": 2,
@@ -1082,7 +1082,7 @@
    "on_enroll": false,
    "sent": 107968,
    "delivered": 106844,
-   "opened": 7191,
+   "opened": 7206,
    "clicked": 108,
    "unsub": 34,
    "bounced": 1103,
@@ -1107,7 +1107,7 @@
    "on_enroll": false,
    "sent": 107936,
    "delivered": 106813,
-   "opened": 7409,
+   "opened": 7432,
    "clicked": 88,
    "unsub": 39,
    "bounced": 1111,
@@ -1132,7 +1132,7 @@
    "on_enroll": false,
    "sent": 107906,
    "delivered": 106768,
-   "opened": 6934,
+   "opened": 6964,
    "clicked": 86,
    "unsub": 42,
    "bounced": 1128,
@@ -1157,9 +1157,9 @@
    "on_enroll": false,
    "sent": 107856,
    "delivered": 106731,
-   "opened": 6933,
-   "clicked": 111,
-   "unsub": 36,
+   "opened": 6997,
+   "clicked": 112,
+   "unsub": 37,
    "bounced": 1117,
    "complaints": 1,
    "days": {
@@ -1182,9 +1182,9 @@
    "on_enroll": false,
    "sent": 107820,
    "delivered": 106697,
-   "opened": 6472,
+   "opened": 6618,
    "clicked": 99,
-   "unsub": 34,
+   "unsub": 35,
    "bounced": 1105,
    "complaints": 3,
    "days": {
@@ -1205,15 +1205,15 @@
    "date": "2026-12-29",
    "time": "07:00",
    "on_enroll": false,
-   "sent": 85480,
-   "delivered": 84591,
-   "opened": 2988,
-   "clicked": 61,
-   "unsub": 5,
-   "bounced": 820,
+   "sent": 107738,
+   "delivered": 106669,
+   "opened": 5192,
+   "clicked": 97,
+   "unsub": 23,
+   "bounced": 1019,
    "complaints": 1,
    "days": {
-    "2026-12-29": 85480
+    "2026-12-29": 107738
    },
    "day": "2026-12-29",
    "wf_status": "published",
@@ -1691,14 +1691,14 @@
    "time": "07:00",
    "on_enroll": false,
    "sent": 250,
-   "delivered": 221,
+   "delivered": 223,
    "failed": 25,
    "blocked_tx": 16,
    "optouts": 0,
    "days": {
     "2026-12-29": [
      250,
-     221,
+     223,
      25,
      16,
      0
@@ -2079,14 +2079,14 @@
    "time": "07:00",
    "on_enroll": false,
    "sent": 59,
-   "delivered": 50,
+   "delivered": 52,
    "failed": 6,
    "blocked_tx": 6,
    "optouts": 0,
    "days": {
     "2026-12-29": [
      59,
-     50,
+     52,
      6,
      6,
      0
@@ -2377,15 +2377,15 @@
    "time": "07:00",
    "on_enroll": false,
    "sent": 6855,
-   "delivered": 5500,
-   "failed": 1330,
+   "delivered": 5501,
+   "failed": 1349,
    "blocked_tx": 1054,
    "optouts": 10,
    "days": {
     "2026-12-26": [
      6855,
-     5500,
-     1330,
+     5501,
+     1349,
      1054,
      10
     ]
@@ -2407,15 +2407,15 @@
    "time": "07:00",
    "on_enroll": false,
    "sent": 6843,
-   "delivered": 5485,
-   "failed": 1324,
+   "delivered": 5488,
+   "failed": 1325,
    "blocked_tx": 1054,
    "optouts": 13,
    "days": {
     "2026-12-27": [
      6843,
-     5485,
-     1324,
+     5488,
+     1325,
      1054,
      13
     ]
@@ -2437,15 +2437,15 @@
    "time": "07:00",
    "on_enroll": false,
    "sent": 6829,
-   "delivered": 5427,
-   "failed": 1318,
+   "delivered": 5432,
+   "failed": 1320,
    "blocked_tx": 1054,
    "optouts": 8,
    "days": {
     "2026-12-28": [
      6829,
-     5427,
-     1318,
+     5432,
+     1320,
      1054,
      8
     ]
@@ -2466,15 +2466,23 @@
    "date": "2026-12-29",
    "time": "07:00",
    "on_enroll": false,
-   "sent": 0,
-   "delivered": 0,
-   "failed": 0,
-   "blocked_tx": 0,
-   "optouts": 0,
-   "days": {},
+   "sent": 6815,
+   "delivered": 5427,
+   "failed": 1317,
+   "blocked_tx": 1054,
+   "optouts": 7,
+   "days": {
+    "2026-12-29": [
+     6815,
+     5427,
+     1317,
+     1054,
+     7
+    ]
+   },
    "day": "2026-12-29",
    "wf_status": "published",
-   "status": "scheduled"
+   "status": "sent"
   },
   {
    "id": "694efb7f-f841-4478-b9db-257815d5016c",
@@ -2570,7 +2578,7 @@
    "d": "2026-12-19",
    "e": 108887,
    "t": 5190,
-   "c": 193,
+   "c": 194,
    "su": 0
   },
   {
@@ -2584,7 +2592,7 @@
    "d": "2026-12-21",
    "e": 108726,
    "t": 7404,
-   "c": 289,
+   "c": 290,
    "su": 0
   },
   {
@@ -2598,14 +2606,14 @@
    "d": "2026-12-23",
    "e": 108469,
    "t": 7377,
-   "c": 108,
+   "c": 109,
    "su": 16
   },
   {
    "d": "2026-12-24",
    "e": 108364,
    "t": 7187,
-   "c": 113,
+   "c": 114,
    "su": 3
   },
   {
@@ -2626,7 +2634,7 @@
    "d": "2026-12-27",
    "e": 108251,
    "t": 7154,
-   "c": 117,
+   "c": 118,
    "su": 4
   },
   {
@@ -2638,21 +2646,21 @@
   },
   {
    "d": "2026-12-29",
-   "e": 85875,
-   "t": 309,
-   "c": 61,
-   "su": 2
+   "e": 108133,
+   "t": 7124,
+   "c": 99,
+   "su": 3
   }
  ],
  "signups": {
   "status": "ok",
   "tag": "wc6_home_study_course",
-  "to_date": 36,
+  "to_date": 37,
   "yesterday": 5,
-  "today": 2,
+  "today": 3,
   "to_yday": 34,
   "by_seg": {
-   "s1": 2,
+   "s1": 3,
    "s2": 4,
    "s3": 28,
    "none": 2
@@ -2700,17 +2708,18 @@
     "s3": 5
    },
    "2026-12-29": {
-    "n": 2,
-    "s3": 2
+    "n": 3,
+    "s3": 2,
+    "s1": 1
    }
   },
   "dated_by": {
-   "access email": 34,
+   "access email": 35,
    "first run that saw the tag": 2
   },
   "team_tests_left_out": 0,
   "tagged_before_start": 0,
-  "access_emails_sent": 36,
+  "access_emails_sent": 37,
   "batch": {
    "n": 16,
    "day": "2026-12-23",
@@ -2724,17 +2733,17 @@
  "summary": {
   "headline": {
    "big": "5 replay sign-ups yesterday",
-   "sub": "36 to date (30-day free trial, then $95/month) \u00b7 Mon Dec 28",
+   "sub": "37 to date (30-day free trial, then $95/month) \u00b7 Mon Dec 28",
    "cmp": "16 of these were tagged together on Dec 23, 8:28pm ET, so their real sign-up days may be earlier."
   },
   "win": {
-   "big": "Seg 1 clicks best: 2.76%",
+   "big": "Seg 1 clicks best: 2.87%",
    "rule": "best segment by email click rate",
-   "sub": "WC6 ticket holders \u00b7 93 clicks of 3,374 delivered emails \u00b7 37.8% opened"
+   "sub": "WC6 ticket holders \u00b7 97 clicks of 3,374 delivered emails \u00b7 38.8% opened"
   },
   "watch": {
    "big": "Seg 3 texts not delivered: 19.5%",
-   "sub": "Above the 5% line \u00b7 13,583 of 69,707 texts \u2014 mostly GHL's Texas SMS safeguard (10,600)",
+   "sub": "Above the 5% line \u00b7 14,922 of 76,522 texts \u2014 mostly GHL's Texas SMS safeguard (11,654)",
    "rule": "furthest past its red line"
   }
  },
@@ -2934,29 +2943,21 @@
     },
     "sms": {
      "planned": 15,
-     "sent": 10,
-     "left": 5,
+     "sent": 11,
+     "left": 4,
      "draft": 0,
      "last": "2027-01-02"
     },
     "next": {
-     "date": "2026-12-29",
+     "date": "2026-12-30",
      "time": "07:00",
-     "label": "Tue Dec 29, 7:00 AM ET",
-     "ch": "sms",
-     "text": "Brother, in 2022 I heard God say, \"Give Warrior back to Me.\" Five words that changed my li",
-     "step": "1.13 Text",
+     "label": "Wed Dec 30, 7:00 AM ET",
+     "ch": "email",
+     "text": "January 1st is the easy part.",
+     "step": "1.14 Email",
      "draft": false
     },
     "upcoming": [
-     {
-      "date": "2026-12-29",
-      "label": "Tue Dec 29, 7:00 AM ET",
-      "ch": "sms",
-      "text": "Brother, in 2022 I heard God say, \"Give Warrior back to Me.\" Five words that changed my li",
-      "step": "1.13 Text",
-      "draft": false
-     },
      {
       "date": "2026-12-30",
       "label": "Wed Dec 30, 7:00 AM ET",
@@ -3026,9 +3027,9 @@
   }
  },
  "today_so_far": {
-  "signups": 2,
-  "emails": 85875,
-  "texts": 309
+  "signups": 3,
+  "emails": 108133,
+  "texts": 7124
  },
  "not_on_dashboard": {
   "count": 0,
