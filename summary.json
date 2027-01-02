@@ -1,14 +1,14 @@
 {
- "as_of": "Jan 1, 8:36am ET",
- "yesterday": "2026-12-31",
+ "as_of": "Jan 2, 7:08am ET",
+ "yesterday": "2027-01-01",
  "yesterday_totals": {
   "s1": {
    "email": {
     "sent": 306,
     "rated": 306,
     "delivered": 304,
-    "opened": 126,
-    "clicked": 14,
+    "opened": 110,
+    "clicked": 4,
     "unsub": 0,
     "bounced": 2,
     "ghl_sent": 306,
@@ -17,7 +17,7 @@
    },
    "sms": {
     "sent": 250,
-    "delivered": 225,
+    "delivered": 224,
     "failed": 25,
     "blocked_tx": 16,
     "optouts": 0,
@@ -29,8 +29,8 @@
     "sent": 85,
     "rated": 85,
     "delivered": 84,
-    "opened": 24,
-    "clicked": 2,
+    "opened": 22,
+    "clicked": 4,
     "unsub": 0,
     "bounced": 1,
     "ghl_sent": 85,
@@ -48,23 +48,23 @@
   },
   "s3": {
    "email": {
-    "sent": 107667,
-    "rated": 107667,
-    "delivered": 106561,
-    "opened": 6439,
-    "clicked": 127,
-    "unsub": 35,
-    "bounced": 1095,
-    "ghl_sent": 107667,
+    "sent": 107616,
+    "rated": 107616,
+    "delivered": 106507,
+    "opened": 6231,
+    "clicked": 94,
+    "unsub": 42,
+    "bounced": 1100,
+    "ghl_sent": 107616,
     "emails": 1,
     "whole": 1
    },
    "sms": {
-    "sent": 6771,
-    "delivered": 5380,
-    "failed": 1312,
-    "blocked_tx": 1050,
-    "optouts": 4,
+    "sent": 6786,
+    "delivered": 5383,
+    "failed": 1321,
+    "blocked_tx": 1054,
+    "optouts": 9,
     "texts": 1
    }
   }
@@ -72,85 +72,85 @@
  "to_yday": {
   "s1": {
    "email": {
-    "sent": 4004,
-    "rated": 4004,
-    "delivered": 3983,
-    "opened": 1579,
-    "clicked": 120,
+    "sent": 4310,
+    "rated": 4310,
+    "delivered": 4287,
+    "opened": 1698,
+    "clicked": 126,
     "unsub": 2,
-    "bounced": 21,
-    "ghl_sent": 4004,
-    "emails": 13,
-    "whole": 13
+    "bounced": 23,
+    "ghl_sent": 4310,
+    "emails": 14,
+    "whole": 14
    },
    "sms": {
-    "sent": 3294,
-    "delivered": 2964,
-    "failed": 328,
-    "blocked_tx": 208,
+    "sent": 3544,
+    "delivered": 3188,
+    "failed": 353,
+    "blocked_tx": 224,
     "optouts": 7,
-    "texts": 13
+    "texts": 14
    }
   },
   "s2": {
    "email": {
-    "sent": 1150,
-    "rated": 1150,
-    "delivered": 1136,
-    "opened": 308,
-    "clicked": 23,
+    "sent": 1235,
+    "rated": 1235,
+    "delivered": 1220,
+    "opened": 332,
+    "clicked": 27,
     "unsub": 2,
-    "bounced": 14,
-    "ghl_sent": 1150,
-    "emails": 13,
-    "whole": 13
+    "bounced": 15,
+    "ghl_sent": 1235,
+    "emails": 14,
+    "whole": 14
    },
    "sms": {
-    "sent": 790,
-    "delivered": 706,
-    "failed": 81,
-    "blocked_tx": 78,
+    "sent": 849,
+    "delivered": 758,
+    "failed": 88,
+    "blocked_tx": 84,
     "optouts": 0,
-    "texts": 13
+    "texts": 14
    }
   },
   "s3": {
    "email": {
-    "sent": 1404022,
-    "rated": 1404022,
-    "delivered": 1389494,
-    "opened": 97447,
-    "clicked": 1496,
-    "unsub": 851,
-    "bounced": 14328,
-    "ghl_sent": 1404022,
-    "emails": 13,
-    "whole": 13
+    "sent": 1511638,
+    "rated": 1511638,
+    "delivered": 1496000,
+    "opened": 104477,
+    "clicked": 1593,
+    "unsub": 919,
+    "bounced": 15429,
+    "ghl_sent": 1511638,
+    "emails": 14,
+    "whole": 14
    },
    "sms": {
-    "sent": 90098,
-    "delivered": 72197,
-    "failed": 17615,
-    "blocked_tx": 13758,
-    "optouts": 125,
-    "texts": 13
+    "sent": 96884,
+    "delivered": 77587,
+    "failed": 18953,
+    "blocked_tx": 14812,
+    "optouts": 134,
+    "texts": 14
    }
   }
  },
  "signups": {
-  "to_date": 44,
-  "yesterday": 4,
-  "to_yday": 44,
+  "to_date": 47,
+  "yesterday": 3,
+  "to_yday": 47,
   "by_seg_yday": {
    "s1": 3,
-   "s2": 4,
-   "s3": 34,
+   "s2": 6,
+   "s3": 35,
    "none": 3
   },
   "yesterday_by_seg": {
    "s1": 0,
-   "s2": 0,
-   "s3": 4,
+   "s2": 2,
+   "s3": 1,
    "none": 0
   },
   "batch": {
@@ -161,18 +161,18 @@
  },
  "summary": {
   "headline": {
-   "big": "4 replay sign-ups yesterday",
-   "sub": "44 to date (30-day free trial, then $95/month) \u00b7 Thu Dec 31",
+   "big": "3 replay sign-ups yesterday",
+   "sub": "47 to date (30-day free trial, then $95/month) \u00b7 Fri Jan 1",
    "cmp": "16 of these were tagged together on Dec 23, 8:28pm ET, so their real sign-up days may be earlier."
   },
   "win": {
    "big": "Seg 1 clicks best: 2.80%",
    "rule": "best segment by email click rate",
-   "sub": "WC6 ticket holders \u00b7 120 clicks of 4,287 delivered emails \u00b7 38.3% opened"
+   "sub": "WC6 ticket holders \u00b7 126 clicks of 4,499 delivered emails \u00b7 38.4% opened"
   },
   "watch": {
    "big": "Seg 3 texts not delivered: 19.6%",
-   "sub": "Above the 5% line \u00b7 17,615 of 90,098 texts \u2014 mostly GHL's Texas SMS safeguard (13,758)",
+   "sub": "Above the 5% line \u00b7 18,953 of 96,884 texts \u2014 mostly GHL's Texas SMS safeguard (14,812)",
    "rule": "furthest past its red line"
   }
  }
